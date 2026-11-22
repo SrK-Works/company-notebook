@@ -1,10 +1,14 @@
 {
-  "summary": "Refex helps coal-fired power plants manage coal before it is burned and remove ash afterwards. It also has wind-turbine and smaller solar businesses.",
-  "description": "A coal-fired power plant burns coal to make electricity. Coal must be unloaded, stored and moved to where it is needed; the ash left after burning must be collected and taken to a suitable reuse or disposal location. Refex takes on work along this chain under customer contracts.",
-  "money": "Refex earns fees for the work covered by its contracts and can also earn from supplying materials such as coal or ash. It pays for workers, fuel, vehicles, machines, repairs and other business costs; the customer’s entire payment is not profit.",
-  "customers": "Power plants that need coal and ash services, and businesses that buy materials such as coal or usable ash. In its other businesses, customers buy wind equipment, solar equipment or electricity. The contract determines who pays for each job or delivery.",
-  "drivers": "How much work customers give it, the price agreed, transport distance, fuel and repair costs, and whether customers pay on time. Wind and solar activities have different costs from the coal and ash work.",
+  "summary": "Refex moves coal and clears ash for power plants, supplies wind turbines and has solar activities. Its Refex Mobility cab service carries employees and other passengers; a plan to separate that business needs its own checks.",
+  "description": "A power plant burns coal to make electricity. Refex unloads and moves coal, then collects and carries away the ash. In another line of work, Refex Mobility arranges cars and drivers for employee travel, airport trips and other bookings. These services have different customers and costs.",
+  "money": "Power plants pay for coal and ash work, and buyers pay for equipment or materials. Mobility customers pay for transport services. Moving ash costs fuel, wages and repairs; running cabs also costs drivers, vehicle ownership or hire, charging or fuel, maintenance and trip coordination.",
+  "customers": "Power plants and material buyers use the coal and ash services. Employers arrange staff transport through Refex Mobility, while passengers use its airport and other travel services. Wind and solar customers buy equipment or electricity.",
+  "drivers": "Coal and ash earnings depend on contract prices, transport costs and customer payments. Cab earnings depend on paid trips, time spent waiting, driver and vehicle costs. Read the mobility restructuring separately.",
   "products": [
+    [
+      "Refex Mobility cab services",
+      "Employee transport, airport trips and other bookings · restructuring in progress"
+    ],
     [
       "Fly ash collection and reuse",
       "Collecting fine ash and arranging a suitable destination"
@@ -46,8 +50,13 @@
       "Buying and selling solar panels"
     ]
   ],
-  "productNote": "Selected offerings within the issuer’s reported business boundary, including solar generation and solar-module trading in its audited annual segment disclosure. Refrigerants, power trading and green mobility are identified as discontinued in that disclosure; this does not establish completion of every legal transfer.",
+  "productNote": "Selected offerings and connected businesses. Refex Mobility is the transport brand operated by Refex Green Mobility. The financial accounts present green mobility as discontinued operations in connection with a proposed demerger; this label alone does not establish that the cab service closed or that the legal separation has completed.",
   "groups": [
+    {
+      "title": "Refex Mobility: cars and drivers for booked journeys",
+      "examples": "Employee transport, business travel and airport transfers.",
+      "explanation": "Refex Green Mobility operates the Refex Mobility brand, previously called Refex eVeelz. It arranges cars, drivers, maintenance and trip coordination. The service includes electric vehicles and other cleaner-fuel vehicles. An employer can arrange staff travel and receive an invoice for the service."
+    },
     {
       "title": "Coal: getting fuel to where the plant needs it",
       "examples": "Coal supply, unloading, storage and movement within the plant.",
@@ -115,8 +124,8 @@
       "text": "Refex may have to pay wages and fuel bills before a customer pays its invoice. Money customers still owe is called receivables. If payment is delayed, Refex needs more money to keep the work going, even if it has recorded a profit."
     },
     {
-      "title": "Separate the present businesses from older ones",
-      "text": "The audited annual accounts mark refrigerant gases, power trading and green mobility as discontinued operations: activities presented separately from the continuing business. That reporting label alone does not mean every legal transfer is complete. These older activities should not be mixed into today’s main service explanation."
+      "title": "Why can a Refex cab still operate during restructuring?",
+      "text": "Refex proposed separating its mobility business into Refex Mobility Limited. Its accounts put green mobility under discontinued operations, a separate accounting category connected with that plan. A cab can still carry passengers while this process runs. Check the scheme filings for legal completion and which company owns the business."
     },
     {
       "title": "A wind-equipment order still has to become a delivery",
@@ -145,9 +154,9 @@
       "Start with the dated order disclosure, then look for later delivery and payment updates. A scheduled completion date passing does not prove completion. Check what customers have paid in advance, what remains unpaid and who funds the subsidiary or promised repairs."
     ],
     [
-      "Which businesses are included in the accounts?",
-      "An old website page may still describe a business that has changed.",
-      "Use the latest signed accounts to separate continuing businesses from discontinued ones. Check which companies the group controls and any later transfer announcements; sharing the Refex name does not mean every business belongs to Refex Industries."
+      "What happens to the mobility business as the separation progresses?",
+      "The brand on a cab and the name of the listed company can differ.",
+      "Read the scheme notices and subsequent signed results. Check the legal effective date, ownership after the separation and which accounts include cab earnings. A rebranding announcement or an accounting category alone does not establish completion."
     ]
   ],
   "risks": [
@@ -169,8 +178,8 @@
     ]
   ],
   "context": [
-    "Use the latest accounts to check what has changed",
-    "Older Refex pages may describe businesses that the audited annual accounts now show separately as discontinued. Start with the signed accounts for the period, then check later announcements. Use the wider group’s website as a starting point, not as proof that every activity sits inside Refex Industries."
+    "Recognise the cab, then check the company connection",
+    "The official mobility website identifies the operator as Refex Green Mobility, a subsidiary of Refex Industries. Refex Mobility is its public brand. A separate company named Refex Mobility Limited is involved in the proposed demerger. Those names describe different roles."
   ],
   "sources": [
     [
@@ -186,20 +195,32 @@
       "https://refex.co.in/venwind-refex"
     ],
     [
-      "January 2026 interim results and discontinued-operation notes",
-      "https://refex.co.in/wp-content/uploads/2026/01/RIL_Outcome-of-the-BM_21.01.2026-1.pdf"
-    ],
-    [
-      "Interim management explanation of business changes",
-      "https://refex.co.in/wp-content/uploads/2026/01/RIL_Media_Release_Q3FY26_sd.pdf"
-    ],
-    [
       "Audited FY2026 results and segment reporting",
       "https://nsearchives.nseindia.com/corporate/REFEX2002_26052026125311_RIL_Outcome_26052026_sd.pdf"
     ],
     [
       "Wind-turbine supply contract and scheduled completion · 18 December 2025",
       "https://refex.co.in/wp-content/uploads/2025/12/RIL_VRPL_WTG_sd.pdf"
+    ],
+    [
+      "Refex Mobility operator, fleet and services",
+      "https://refexmobility.com/"
+    ],
+    [
+      "Employee transport bookings, invoicing and fleet upkeep",
+      "https://refexmobility.com/business-commute"
+    ],
+    [
+      "Refex eVeelz rebranding announcement · 11 August 2025",
+      "https://refex.co.in/wp-content/uploads/2025/08/RIL-announcement-RGML-Rebranding-Intimation_11.08.2025.pdf"
+    ],
+    [
+      "Mobility separation proposal · 22 September 2025",
+      "https://refex.co.in/wp-content/uploads/2025/09/RIL_STXIntimationforCompositeScheme_F_22092025_sd.pdf"
+    ],
+    [
+      "Scheme notices and approval documents",
+      "https://refex.co.in/investors/scheme-of-amalgamation-arrangement"
     ]
   ],
   "financialNotes": [
@@ -210,26 +231,30 @@
     {
       "title": "Read operating cash and subsidiary obligations",
       "text": "Contract receivables, equipment investment, energy-business funding and guarantees can require cash despite accounting earnings. The segment table explains the source’s reported operating groups; it does not establish the cash return or profit of each customer contract."
+    },
+    {
+      "title": "Where are the cab earnings in these figures?",
+      "text": "The figures labelled continuing operations cover that reporting scope. Green mobility is presented separately as discontinued operations under the restructuring plan. Do not read the continuing total as revenue or profit for every Refex-branded activity. Check the discontinued-operation notes for the mobility results."
     }
   ],
-  "checked": "29 October 2026",
+  "checked": "22 November 2026",
   "stepsTitle": "From a job at the plant to a paid invoice.",
   "quick": [
     {
       "title": "What it does",
-      "text": "Refex handles coal for coal-fired power plants before it is burned and removes the ash afterwards. It also has wind-turbine and smaller solar businesses."
+      "text": "It moves coal and clears ash at power plants, supplies wind turbines and has solar activities. Refex Mobility also arranges cabs for employees and other passengers."
     },
     {
       "title": "Who pays",
-      "text": "Power plants pay for coal and ash work. Businesses buy materials such as coal or usable ash. Wind and solar customers buy equipment or electricity."
+      "text": "Power plants and material or equipment buyers pay for the industrial work. Businesses and travel customers pay for cab services."
     },
     {
       "title": "How it earns",
-      "text": "Fees for the work in its contracts, plus sales of materials such as coal or ash."
+      "text": "It receives service fees and payments for materials or equipment. Mobility earns from transport bookings and contracts; its results are reported separately during restructuring."
     },
     {
       "title": "What it spends on",
-      "text": "Workers, fuel, trucks, machines and repairs. It often pays wages and fuel before the customer pays."
+      "text": "Industrial work needs workers, trucks, fuel and repairs. Cabs need drivers, vehicles, charging or fuel, maintenance and staff to organise trips."
     }
   ],
   "helps": [

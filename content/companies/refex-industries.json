@@ -21,10 +21,14 @@
     ],
     "productSource": "https://refex.co.in/",
     "checked": "27 Oct 2026",
-    "reviewed": "27 October 2026",
+    "reviewed": "22 November 2026",
     "aliases": [
       "Refex",
-      "Venwind Refex"
+      "Venwind Refex",
+      "Refex Mobility",
+      "Refex Green Mobility",
+      "Refex eVeelz",
+      "Refex cabs"
     ],
     "logo": "assets/logos/refex-industries.svg"
   },
@@ -36,6 +40,14 @@
       "url": "https://refex.co.in/ash-utilization",
       "kind": "photo",
       "alt": "Collecting and reusing fly ash — image from the official company website"
+    },
+    {
+      "name": "Refex Mobility cabs",
+      "category": "Cars and drivers for employee travel and airport trips · business under restructuring",
+      "image": "assets/products/refex-industries-mobility-cab.webp",
+      "url": "https://refexmobility.com/business-commute",
+      "kind": "pack",
+      "alt": "Official Refex Mobility promotional image showing a white car with orange Refex Mobility branding"
     },
     {
       "name": "Supplying and moving coal",
