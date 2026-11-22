@@ -85,6 +85,22 @@
       [
         "Government banking",
         "Services for government"
+      ],
+      [
+        "SBI Life",
+        "Life insurance through a group business"
+      ],
+      [
+        "SBI General",
+        "General insurance through a group business"
+      ],
+      [
+        "SBI Card",
+        "Credit cards through SBI Cards and Payment Services"
+      ],
+      [
+        "SBI Mutual Fund",
+        "Investment fund management through a group business"
       ]
     ],
     "sources": [

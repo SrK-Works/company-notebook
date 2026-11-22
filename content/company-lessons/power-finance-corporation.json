@@ -42,6 +42,11 @@
       "title": "Loans outside the power network",
       "examples": "Selected infrastructure and projects that move or store goods.",
       "explanation": "Read what the loan finances and who has to repay it. A project outside electricity can have different customers, costs and sources of repayment."
+    },
+    {
+      "title": "Preparing power projects",
+      "examples": "PFC Consulting helps arrange bids and prepare electricity projects.",
+      "explanation": "An electricity company can hire the subsidiary to help select a supplier or project developer. This work earns service fees, separate from loan interest."
     }
   ],
   "basics": [
@@ -179,6 +184,10 @@
     [
       "November 2026 exchange filing, status of the proposed REC merger",
       "https://nsearchives.nseindia.com/corporate/PFC2023_04112026165511_Intimation04112026signedoutcome.pdf"
+    ],
+    [
+      "PFC Consulting activities and ownership",
+      "https://www.dpe.gov.in/static/uploads/2025/08/3d0391d154282e0f5c9dd48c927fbcac.pdf"
     ]
   ],
   "financialNotes": [
@@ -187,7 +196,7 @@
       "text": "These are combined accounts for Power Finance Corporation and its controlled companies, including REC Limited. Profit after tax includes a share belonging to outside owners of those companies. This year a reduction in amounts allowed for possible losses on financial items lowered reported expenses; it does not show how much cash borrowers paid. A separate one-time charge set aside money for a claim over a historic project-company transfer. The results report one lending business, so they do not show which kinds of power projects earned the most."
     }
   ],
-  "checked": "15 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "Power companies borrow from Power Finance Corporation to build projects such as fuel-burning power stations.",
   "financialCue": "Start with Total income, then look below for the interest the group paid and received."
 }

@@ -27,8 +27,8 @@
     },
     {
       "title": "Funds, broking and apps",
-      "examples": "Bajaj Finserv Asset Management, Bajaj Financial Securities, Bajaj Markets and Bajaj Finserv Health.",
-      "explanation": "A mutual fund manager, a share-trading app, a marketplace that connects customers with financial products, and a health app linking customers, doctors and hospitals."
+      "examples": "Mutual funds, Bajaj Broking, Bajaj Markets and Bajaj Finserv Health, including Vidal Health.",
+      "explanation": "These businesses manage funds, place share trades, connect customers with financial products and arrange healthcare services. Vidal Health helps insurers and employers process health claims and arrange hospital payments; it is an administrator, not the insurer that promises the cover."
     }
   ],
   "basics": [
@@ -138,6 +138,10 @@
     [
       "Bajaj Finserv investor relations",
       "https://www.bajajfinserv.in/finserv-investor-relations"
+    ],
+    [
+      "Bajaj Finance Q1 FY27 group structure and businesses",
+      "https://cms-assets.bajajfinserv.in/is/content/bajajfinance/bajaj-finance-q1-fy27-investor-presentation-international?fmt=pdf&scl=1"
     ]
   ],
   "financialNotes": [
@@ -193,7 +197,7 @@
       "text": "The report says more frequent natural disasters make its businesses, especially insurance, more exposed to climate risk than before."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "Borrowers pay interest on loans arranged by the group’s lending companies.",
   "financialCue": "Compare Retail financing with Life insurance and General insurance before tax."
 }

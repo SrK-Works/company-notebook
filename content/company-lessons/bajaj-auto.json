@@ -24,6 +24,11 @@
       "title": "Overseas sales and brand relationships",
       "examples": "Exports and activities involving KTM and Triumph.",
       "explanation": "Shipping Bajaj vehicles overseas, making vehicles under a partner agreement and controlling another company are different roles. The terms determine which work, costs and sales belong to Bajaj."
+    },
+    {
+      "title": "Loans to vehicle buyers",
+      "examples": "Bajaj Auto Credit, a wholly owned vehicle-finance subsidiary.",
+      "explanation": "It lends to buyers of vehicles made or marketed by Bajaj Auto and its subsidiaries or associates. Borrowers repay the loan with interest. The lender pays for its funding and bears losses if borrowers cannot repay. Bajaj Auto Credit is a different company from Bajaj Finance."
     }
   ],
   "basics": [
@@ -129,6 +134,10 @@
     [
       "July–September 2026 standalone results release · 27 October 2026",
       "https://www.bajajauto.com/-/media/images/bajajauto/media-kit/quarterly-results/2026/press-release-q2-fy27.pdf"
+    ],
+    [
+      "Bajaj Auto Credit: company identity, ownership and vehicle-lending purpose",
+      "https://www.bajajautocredit.com/content/view/company-profile"
     ]
   ],
   "financialNotes": [
@@ -137,7 +146,7 @@
       "text": "The reported segments are Automotive, Investments and Financing, rather than one segment for each familiar vehicle brand. Segment income includes sales and other income; segment earnings come before the remaining financing and tax deductions. Read the reconciliation and the post-control KTM consolidation period before comparing years."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "22 November 2026",
   "stepsTitle": "From parts to a vehicle on the road.",
   "quick": [
     {
@@ -168,7 +177,7 @@
     },
     {
       "title": "Its own loan company",
-      "text": "Bajaj’s own finance company lends to people buying its two- and three-wheelers, which supports its sales."
+      "text": "Bajaj Auto Credit, its wholly owned finance subsidiary, lends to buyers of group vehicles. Offering a loan can help a buyer afford the vehicle, but missed repayments cost the lending business money."
     }
   ],
   "hurts": [

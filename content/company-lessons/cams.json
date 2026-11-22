@@ -47,6 +47,11 @@
       "title": "Private investment funds",
       "examples": "Recordkeeping and fund accounting for privately pooled funds.",
       "explanation": "CAMS can collect forms, keep track of investors and help the fund prepare its books and reports."
+    },
+    {
+      "title": "Sharing records and building financial software",
+      "examples": "CAMSfinserv, Think360.ai and Fintuple subsidiaries.",
+      "explanation": "With a customer’s permission, CAMSfinserv passes financial records between institutions. Think360 helps firms analyse data, while Fintuple builds software for investment firms. Customers pay for the agreed services; these businesses do not own the investments they process."
     }
   ],
   "basics": [
@@ -215,5 +220,5 @@
   ],
   "financialCue": "The annual row combines mutual fund servicing, payments and other work. Check the company’s business updates for service revenue trends.",
   "photoCaption": "For a fund that CAMS services, an investor can view holdings and send requests through myCAMS.",
-  "checked": "18 November 2026"
+  "checked": "22 November 2026"
 }

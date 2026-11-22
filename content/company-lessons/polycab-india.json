@@ -21,9 +21,9 @@
       "explanation": "The report says special-purpose cables serve railways, defence and automotive customers, including electric vehicle makers. Solar cables, communication and data cables and optical-fibre cables are listed separately."
     },
     {
-      "title": "Fans, lights, switches and conduits",
-      "examples": "A ceiling fan, a home LED light, a wall switch and a protective plastic tube for wires.",
-      "explanation": "The report calls these FMEG (fast-moving electrical goods): products bought often and sold through dealers, online and stores. It also lists switchgear and solar products in this group."
+      "title": "Home electrical goods and circuit protection",
+      "examples": "Fans, lights, switches, water heaters, conduits and protective circuit switches.",
+      "explanation": "These are sold through dealers, shops and online. Conduits are protective tubes around wiring. Water heaters warm household water; circuit-protection switches cut off electricity in specified faults. The report groups these goods as fast-moving electrical goods (FMEG)."
     },
     {
       "title": "Solar inverters",
@@ -151,6 +151,14 @@
     [
       "Polycab India Limited press release, 6 May 2026, results for the quarter and year ended 31 March 2026",
       "https://cms.polycab.com/media/b3ol53lo/press-release-q4fy26.pdf"
+    ],
+    [
+      "Current consumer electrical products",
+      "https://polycab.com/consumer"
+    ],
+    [
+      "Current launches including circuit-protection switches",
+      "https://polycab.com/new-launches"
     ]
   ],
   "financialNotes": [
@@ -206,47 +214,5 @@
       "text": "The press release says the cables business's margin fell year on year because of a shift towards higher institutional sales, which are large direct orders, and operating deleverage, meaning costs that do not fall when sales slow."
     }
   ],
-  "checked": "14 November 2026",
-  "products": [
-    [
-      "Building wires",
-      "Wire that runs inside walls to lights and sockets"
-    ],
-    [
-      "Power cables",
-      "Thick cables for factories, substations and grids"
-    ],
-    [
-      "Special-purpose cables",
-      "Cables for railways, defence and electric vehicles"
-    ],
-    [
-      "Optical-fibre cables",
-      "Cables that carry data as light"
-    ],
-    [
-      "Ceiling fans",
-      "Energy-saving ceiling fans"
-    ],
-    [
-      "Lights",
-      "LED bulbs and luminaires"
-    ],
-    [
-      "Switches and sockets",
-      "Wall switches and sockets for homes"
-    ],
-    [
-      "Conduits and pipes",
-      "Plastic tubes that protect wiring"
-    ],
-    [
-      "Solar inverters",
-      "Inverters for solar power plants"
-    ],
-    [
-      "Power and network projects",
-      "Contract work to design and build power and fibre networks"
-    ]
-  ]
+  "checked": "22 November 2026"
 }

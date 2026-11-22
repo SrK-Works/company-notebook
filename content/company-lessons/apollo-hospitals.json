@@ -79,6 +79,10 @@
     {
       "title": "A pharmacy shop behaves differently from a hospital",
       "text": "Most of each pharmacy sale goes on buying the medicine, so profit depends on volume and on private-label and generic products, which the report says it is growing."
+    },
+    {
+      "title": "The pharmacy and digital business has a proposed separation",
+      "text": "Apollo plans to move pharmacy distribution, Apollo 24|7 and remote telehealth into a separately listed company. Its November 2026 filing still describes a scheme requiring approvals. A proposed separation does not mean those services have already left this business."
     }
   ],
   "watch": [
@@ -138,6 +142,10 @@
     [
       "Apollo Hospitals annual report 2025-26, original version filed with NSE on 1 August 2026",
       "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_01082026125623_SE_AR_25-26.pdf"
+    ],
+    [
+      "Apollo Hospitals Q2 FY27 investor presentation, 4 November 2026: proposed HealthCo scheme",
+      "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_04112026184717_SE_Investors_Presentation.pdf"
     ]
   ],
   "financialNotes": [
@@ -193,7 +201,7 @@
       "text": "Much of its income is received in cash, but the report says what is owed by insurance companies, corporate customers and governments carries credit risk, so cash can arrive late or fall short."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "A hospital stay like this can be paid for by the patient or their insurer.",
   "financialCue": "Find hospital earnings under Healthcare services and compare them with pharmacy distribution."
 }

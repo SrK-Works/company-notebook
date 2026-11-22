@@ -1,5 +1,5 @@
 {
-  "summary": "Max Healthcare runs hospitals mainly in and around Delhi, where doctors and nurses treat patients for operations, cancer, heart and brain problems. It also runs a home care service and a network of blood-test labs.",
+  "summary": "Max Healthcare runs hospitals in the Delhi region and other Indian cities. Doctors and nurses treat patients, while Max@Home provides care at home and Max Lab tests blood and other samples.",
   "description": "A hospital is a building where patients are admitted to a bed, operated on, nursed and sent home. Max Healthcare runs a network of 21 healthcare facilities with over 6,000 beds, mostly in Delhi and nearby cities, plus others in Punjab, Uttarakhand, Maharashtra, Uttar Pradesh and Odisha. Doctors see patients in outpatient clinics, perform surgeries in operating theatres and treat serious cases in intensive care. Outside hospitals, Max@Home sends nurses and equipment to patients' homes, and Max Lab collects blood and other samples and tests them. Some hospitals are owned by Max, and some are run by Max for other owners.",
   "money": "A hospital earns by billing for each patient: the bed, doctors' procedures, operating theatre time, medicines and tests. Max also earns income from running hospitals owned by others, and from its labs and home care. Big costs are medicines, surgical items and implants, fees paid to doctors, nurses and staff, building and equipment costs, and interest on borrowing for new hospitals. What a patient pays is mostly spent on care, so it is not profit.",
   "customers": "Patients are the users, but who pays differs: some pay themselves, many are covered by health insurers, and others by government schemes for officials and ex-servicemen, where the scheme fixes the rates. Some patients travel from abroad for treatment. The report calls this split the payor mix and says changes in it affect margins.",
@@ -7,7 +7,7 @@
   "groups": [
     {
       "title": "Hospitals",
-      "examples": "Super-speciality hospitals such as those in Saket, Shalimar Bagh and Vaishali in Delhi region.",
+      "examples": "Max hospitals in the Delhi region, Nanavati-Max in Mumbai and Alexis in Nagpur.",
       "explanation": "A super-speciality hospital treats complex problems such as cancer, heart and brain disease. Patients pay for the bed, procedure, medicines and tests."
     },
     {
@@ -142,6 +142,10 @@
     [
       "NSE Indices Limited, NIFTY 50 constituent list (Max Healthcare, symbol MAXHEALTH)",
       "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv"
+    ],
+    [
+      "Current Max hospital network and business history",
+      "https://www.maxhealthcare.in/about-us"
     ]
   ],
   "financialNotes": [
@@ -197,7 +201,7 @@
       "text": "The report says newly bought hospitals still need integration and a ramp-up in use before they reach target returns."
     }
   ],
-  "checked": "13 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "At hospitals like this, patients and insurers pay Max for treatment, tests and stays.",
   "financialCue": "Start with group revenue, then find healthcare services and drug sales in the notes."
 }

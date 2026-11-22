@@ -24,6 +24,11 @@
       "title": "Investments and products supplied by others",
       "examples": "Bank investments and distribution of financial products.",
       "explanation": "The bank invests some money and can help customers buy products from other providers. A fee for arranging an insurance or investment product is different from receiving all the money that provider earns."
+    },
+    {
+      "title": "Insurance, investments and loans through subsidiaries",
+      "examples": "HDFC Life and HDFC ERGO insurance; HDFC Asset Management Company investment funds; HDFC Securities share trading; HDB Financial Services lending.",
+      "explanation": "Separate group companies sell life or general insurance, manage investment funds, arrange share trades or lend. They earn premiums, management fees, trading fees or interest and have their own costs. The bank earning a fee to sell a policy is different from the insurer earning from that policy."
     }
   ],
   "basics": [
@@ -133,6 +138,10 @@
     [
       "July–September 2026 results release · 17 October 2026",
       "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/press-release/2026/q4-oct-dec/october/press-release-september-2026.pdf"
+    ],
+    [
+      "March 2026 results release: key subsidiaries and their activities",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2025-2026/quarter-4/press-release-march-2026.pdf"
     ]
   ],
   "financialNotes": [
@@ -141,7 +150,7 @@
       "text": "The table pairs consolidated group total income with profit after tax attributable to owners. Total income is before funding, insurance, operating and credit-loss costs, and is different from net interest income. Deposit and loan balances are not revenue. Use the standalone bank accounts separately when investigating lending spreads and provisions."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "22 November 2026",
   "stepsTitle": "From a deposit to a repaid loan.",
   "quick": [
     {

@@ -22,8 +22,8 @@
     },
     {
       "title": "Investments and other financial products",
-      "examples": "Investment distribution, wealth services and wider group businesses.",
-      "explanation": "The bank may arrange a product supplied by another company or have an ownership stake in a financial business. Arranging a sale and owning that business are different ways of earning money."
+      "examples": "ICICI Life insurance, ICICI Lombard general insurance, ICICI Prudential funds and ICICIdirect share trading.",
+      "explanation": "These group businesses sell insurance, manage investment funds or arrange share trades. Insurance customers pay premiums; fund and trading customers pay relevant fees. Claims, investing, staff and technology create different costs. Selling a policy at a bank branch is not the same as the bank keeping the whole premium."
     }
   ],
   "basics": [
@@ -133,6 +133,10 @@
     [
       "July–September 2026 performance review · 17 October 2026",
       "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/about-us/2027/performance-review-for-quarter-ended-sep-30-2026.pdf"
+    ],
+    [
+      "Official group directory: insurance, fund management, trading and housing finance",
+      "https://www.icici.bank.in/about-us/group-comp"
     ]
   ],
   "financialNotes": [
@@ -141,7 +145,7 @@
       "text": "The audited figures cover the consolidated group, including insurance businesses. Gross total income, net interest income and profit after tax measure different stages of the business. Deposits, advances and assets are balance-sheet amounts. The table does not allocate profit to each card, account or loan product."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "22 November 2026",
   "stepsTitle": "From a deposit to a repaid loan.",
   "quick": [
     {

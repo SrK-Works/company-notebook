@@ -18,7 +18,10 @@
     "aliases": [
       "Concord Control Systems",
       "Concord Control",
-      "543619"
+      "543619",
+      "Progota",
+      "Kavach",
+      "Fusion Electronics"
     ],
     "products": [
       [
@@ -48,6 +51,14 @@
       [
         "Signalling control panels",
         "Electrical panels that support train signalling and protection"
+      ],
+      [
+        "Kavach through Progota India",
+        "Train-protection equipment supplied by a part-owned associate."
+      ],
+      [
+        "Fusion Electronics flexible circuit boards",
+        "Thin boards carrying electrical connections inside equipment."
       ]
     ]
   },

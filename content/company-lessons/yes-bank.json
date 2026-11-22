@@ -42,6 +42,11 @@
       "title": "Investments and market services",
       "examples": "Government securities and services that turn one currency into another.",
       "explanation": "The bank invests some funds and can help firms manage payments in foreign currencies. In the accounts these activities can fall under Treasury."
+    },
+    {
+      "title": "Share trading through YES Securities",
+      "examples": "Brokerage and investment services from subsidiary YES Securities.",
+      "explanation": "Customers can place share orders and pay the applicable brokerage or service fees. The shares and trading money belong to customers, not to the bank."
     }
   ],
   "basics": [
@@ -186,8 +191,8 @@
       "https://nsearchives.nseindia.com/corporate/YESBANK_18042026135748_YBL_SE_Intimation_Outcome_BM_signed.pdf"
     ],
     [
-      "September 2026 consolidated filing",
-      "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_BANKING_203953_24102026174832_iXBRL_WEB.html"
+      "September 2026 group filing identifying YES Securities",
+      "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_BANKING_202172_17102026211804_iXBRL_WEB.html"
     ]
   ],
   "financialNotes": [
@@ -201,5 +206,5 @@
     }
   ],
   "financialCue": "Compare retail and corporate banking on the same reported measure, then read the bank group’s profit after tax.",
-  "checked": "18 November 2026"
+  "checked": "22 November 2026"
 }

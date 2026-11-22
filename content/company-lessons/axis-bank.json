@@ -27,8 +27,8 @@
     },
     {
       "title": "Group companies",
-      "examples": "A mutual fund from Axis Asset Management, a share-trading account with Axis Securities, a loan from Axis Finance or advice from Axis Capital.",
-      "explanation": "These companies earn a yearly fee for managing investors’ money, a fee on each share trade, interest on loans and fees for helping companies raise money. Fund and broking fees rise and fall with how busy the stock market is."
+      "examples": "Axis mutual funds, Axis Securities share trading, Axis Finance loans, Axis Capital advice and Freecharge payments.",
+      "explanation": "These companies earn a yearly fee for managing investors’ money, a fee on each share trade, interest on loans and fees for helping companies raise money. Fund and broking fees rise and fall with how busy the stock market is. Freecharge also helps customers pay bills and businesses accept digital payments."
     }
   ],
   "basics": [
@@ -142,6 +142,10 @@
     [
       "Press release for the quarter ended 30 September 2026 · 17 October 2026",
       "https://www.axis.bank.in/docs/default-source/shareholders/financial-results-and-other-information/quarterly-result/2026-2027/axis-bank-announces-financial-results-for-the-quarter-ended-30th-september-2026.pdf?sfvrsn=eae3df8c_8"
+    ],
+    [
+      "Axis Bank official subsidiary businesses",
+      "https://www.axis.bank.in/corporate/our-subsidiaries"
     ]
   ],
   "financialNotes": [
@@ -201,7 +205,7 @@
       "text": "Banks are closely supervised by the RBI. New rules on lending, digital services or provisions, or findings from inspections, can force extra provisions or slow growth."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "Businesses can borrow from Axis Bank to buy machines or pay for stock.",
   "financialCue": "Compare Retail Banking and Corporate/Wholesale Banking across both columns."
 }

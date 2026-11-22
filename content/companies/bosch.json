@@ -23,6 +23,44 @@
       "Bosch Limited",
       "Bosch Ltd",
       "Bosch India"
+    ],
+    "products": [
+      [
+        "Engine fuel systems",
+        "Parts that control how fuel enters a vehicle engine"
+      ],
+      [
+        "Two-wheeler exhaust sensors",
+        "Sensors that check the exhaust gas of motorcycles and scooters"
+      ],
+      [
+        "Spare parts for repair shops",
+        "Replacement parts, engine oil and tools for vehicle workshops"
+      ],
+      [
+        "Power tools",
+        "Grinders, cutters and other tools for tradespeople and industry"
+      ],
+      [
+        "Power tool accessories",
+        "Add-ons sold for use with power tools"
+      ],
+      [
+        "Fire safety systems",
+        "Detectors, alarm panels and design tools for buildings"
+      ],
+      [
+        "Engineering projects for vehicle makers",
+        "Engineering and testing work done for Indian vehicle makers"
+      ],
+      [
+        "Hydrogen and electric vehicle systems",
+        "Battery packs, battery software and hydrogen-engine development"
+      ],
+      [
+        "Braking and vehicle safety systems",
+        "Anti-lock brakes, skid-control and airbag electronics through Bosch Chassis Systems India"
+      ]
     ]
   },
   "offerings": [

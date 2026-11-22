@@ -47,6 +47,11 @@
       "title": "Personal banking by phone",
       "examples": "PNB ONE.",
       "explanation": "A customer can use their mobile phone for account services and transfers. The money moved is generally the customer’s; a fee only arises where the service charges one."
+    },
+    {
+      "title": "Other financial businesses",
+      "examples": "PNB Gilts and PNB Investment Services; part-owned PNB MetLife and PNB Housing Finance.",
+      "explanation": "Gilts trades government bonds, while Investment Services helps firms raise money. MetLife sells life insurance and Housing Finance lends for homes. The latter two are associates: PNB owns a stake, rather than controlling the whole company."
     }
   ],
   "basics": [
@@ -193,6 +198,14 @@
     [
       "PNB audited FY 2025–26 annual report",
       "https://www.pnb.bank.in/downloadprocess.aspx?fid=Tu2CTLp4Jkpden7I4IUmiQ%3D%3D"
+    ],
+    [
+      "PNB subsidiaries and joint ventures",
+      "https://pnb.bank.in/subsidiaries-and-JVs.html"
+    ],
+    [
+      "September 2026 signed group results and associate list",
+      "https://www.pnb.bank.in/downloadprocess.aspx?fid=56r%2FFN+wMBKdm1IfuyXckQ%3D%3D"
     ]
   ],
   "financialNotes": [
@@ -205,7 +218,7 @@
       "text": "The bank subtracts tax, adds its share of earnings from associates and removes the share belonging to outside owners of controlled companies to reach the profit attributable to PNB shareholders. The results do not show the profit from any single loan, account or app."
     }
   ],
-  "checked": "15 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "Punjab National Bank holds customers’ savings and lets them pay using cards like this.",
   "financialCue": "Compare Retail Banking with Treasury, the part that manages investments and funding."
 }

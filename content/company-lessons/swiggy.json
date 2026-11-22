@@ -1,5 +1,5 @@
 {
-  "summary": "Swiggy helps people order restaurant meals, receive groceries through Instamart, and use dining or event services. The group also provides storage and distribution services to businesses.",
+  "summary": "Swiggy helps people order restaurant meals, receive groceries through Instamart, and use dining or event services. The group also provides storage and delivery services for businesses.",
   "description": "A customer choosing dinner needs a restaurant to cook and a delivery worker to bring it. A customer ordering groceries needs stocked goods, picking and delivery. Swiggy arranges these different jobs through its services; an app order still requires people and physical work behind the screen.",
   "money": "The group earns under each service’s terms, including fees for arranging orders, delivery-related charges, advertising, memberships and goods or distribution sales. It pays for workers and partners, storage sites, technology and promotions. It does not keep every amount collected from customers.",
   "customers": "People order meals, groceries and experiences. Restaurants and sellers use services to reach buyers. Businesses also pay for storage, distribution or related services that move goods through the buying and selling chain.",
@@ -21,9 +21,9 @@
       "explanation": "These services help customers arrange dining or events away from home. Reservations, payments and venue arrangements are different from picking and delivering groceries."
     },
     {
-      "title": "Storage, distribution and newer services",
-      "examples": "Services for merchants and brands, plus newer offerings being developed.",
-      "explanation": "Distribution means getting goods from suppliers towards the businesses that sell or use them. Storage and movement can create a large goods-sales total but also involve buying goods, running warehouses and transporting them. In September 2026 Swiggy agreed to sell the part that distributed brands’ goods to shops; other storage and delivery services for sellers continue. A new app feature is not automatically a separate profitable business."
+      "title": "Storage and delivery for businesses",
+      "examples": "Remaining services for merchants and brands, distinct from the sold Lynks distribution business.",
+      "explanation": "Businesses can pay to store and move their goods. Warehouses, staff and transport cost money. Swiggy sold Lynks, the business supplying brands’ goods to shops; it stopped being a group company on 15 September 2026. That sale does not mean all the group’s storage and delivery activities closed."
     }
   ],
   "basics": [
@@ -114,8 +114,8 @@
     ]
   ],
   "context": [
-    "September 2026: Swiggy agreed to sell one distribution business",
-    "Authorised distribution means supplying a brand’s goods to shops and wholesalers on the brand’s behalf. Swiggy’s 7 September 2026 disclosure says this business-to-business activity would be moved into a subsidiary called Lynks and sold to Trustroot Internet, the parent of the wholesale-trading business Udaan. Swiggy is paid in Trustroot shares rather than cash. The October 2026 shareholders’ letter says this business stops being part of Swiggy’s reported results from the October–December 2026 quarter. Other storage and delivery services for sellers remain, so read what customers pay for in each remaining activity rather than assuming earlier sales will repeat."
+    "Lynks left the group; other business services remain",
+    "Swiggy’s signed September-quarter financial results state that Lynks stopped being a subsidiary on 15 September 2026 after the transfer and sale of its authorised distribution business. This work supplied brands’ goods to shops and wholesalers. The consideration was shares in Trustroot Internet, Udaan’s parent, rather than cash. Other storage and delivery services for sellers remain. Compare continuing activities separately from the sold business; a business leaving group accounts is not the same as all its services shutting down."
   ],
   "sources": [
     [
@@ -141,6 +141,10 @@
     [
       "FY 2025–26 annual report (strategy and risks)",
       "https://www.swiggy.com/corporate/wp-content/uploads/2026/07/annual-report-2025-26.pdf"
+    ],
+    [
+      "Signed September 2026 results, note 6: Lynks sale and deconsolidation effective 15 September",
+      "https://www.swiggy.com/corporate/wp-content/uploads/2026/10/SE_intimation_Financials_Signed.pdf"
     ]
   ],
   "financialNotes": [
@@ -153,7 +157,7 @@
       "text": "The verified snapshot shows different outcomes across food delivery, out-of-home, quick commerce, supply chain and innovations. Segment results still require the source’s reconciliation for other income, share-based payments, finance, depreciation and other items before group net profit. Exceptional items (unusual one-time costs on their own line) and the Labour Codes (new wage and labour rules) also appear there."
     }
   ],
-  "checked": "11 November 2026",
+  "checked": "22 November 2026",
   "stepsTitle": "From an order in the app to the doorstep.",
   "quick": [
     {

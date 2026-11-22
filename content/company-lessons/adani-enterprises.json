@@ -92,6 +92,10 @@
     {
       "title": "Government is a major customer",
       "text": "Road agencies, state power companies and the armed forces pay for much of the work, so contract awards and payment timing matter."
+    },
+    {
+      "title": "Fruit and water-treatment work also belong here",
+      "text": "Adani Agri Fresh buys, sorts, stores and sells Farm-Pik fruit to wholesalers and retailers. Cold storage, transport and spoiled fruit cost money. Adani Water builds and runs facilities that clean sewage or move irrigation water. Government agencies pay under those project contracts. These businesses sit beside the better-known airports and mining work."
     }
   ],
   "watch": [
@@ -151,6 +155,14 @@
     [
       "Adani Enterprises investor downloads",
       "https://www.adanienterprises.com/investors/investor-downloads"
+    ],
+    [
+      "Adani Enterprises official Agri Fresh business",
+      "https://www.adanienterprises.com/businesses/direct-to-consumers/agri-fresh"
+    ],
+    [
+      "Adani Enterprises official water business",
+      "https://www.adanienterprises.com/businesses/energy-and-utility/water"
     ]
   ],
   "financialNotes": [
@@ -206,7 +218,7 @@
       "text": "The report lists reputational and legal risks, including penalties or loss of licences in sectors such as airports, mining services and defence if rules are not met."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "An airport terminal earns the operator fees from airlines and rent from shops.",
   "financialCue": "Find Airport, then compare the sales and result columns for Copper."
 }

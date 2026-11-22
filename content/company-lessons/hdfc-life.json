@@ -29,6 +29,11 @@
       "title": "Retirement and group plans",
       "examples": "Pension plans, and group plans for employers and lenders.",
       "explanation": "A pension plan collects money during working years to pay an income later. A group plan covers many people under one contract, such as a lender's borrowers."
+    },
+    {
+      "title": "Pension management and reinsurance subsidiaries",
+      "examples": "HDFC Pension and HDFC International Life & Re.",
+      "explanation": "HDFC Pension manages retirement money in the National Pension System for fees. The overseas reinsurance business takes part of other insurers’ life and medical risks in return for premiums. These are separate from selling an individual life policy in India."
     }
   ],
   "basics": [
@@ -142,6 +147,10 @@
     [
       "NSE Indices Limited, NIFTY 50 constituent list (HDFC Life, symbol HDFCLIFE)",
       "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv"
+    ],
+    [
+      "HDFC Bank FY26 Form 20-F: HDFC Life subsidiaries and activities",
+      "https://www.sec.gov/Archives/edgar/data/1144967/000119312526322004/d88195d20f.htm"
     ]
   ],
   "financialNotes": [
@@ -197,7 +206,7 @@
       "text": "A policy earns its keep only if the customer keeps paying. Lapses reduce the profit expected from the sale."
     }
   ],
-  "checked": "13 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "Customers pay for life cover that pays their family if the insured person dies.",
   "financialCue": "Read the note to separate what customers pay from what the insurer earns on investments."
 }

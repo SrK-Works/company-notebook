@@ -1,5 +1,5 @@
 {
-  "summary": "Parag turns milk into products such as Gowardhan ghee and paneer, Go cheese, Pride of Cows dairy, Topp Up milk drinks and Avvatar products made using the liquid left from cheese-making.",
+  "summary": "Parag turns milk into Gowardhan ghee and paneer, Go cheese, Pride of Cows dairy and Topp Up drinks. It also sells sports-nutrition products under Avvatar.",
   "description": "The company arranges milk supply, checks it and processes it into products people can buy. Making cheese, selling fresh milk and supplying a restaurant with dairy ingredients need different equipment, storage and delivery arrangements.",
   "money": "Households and business buyers pay for dairy products or ingredients. Parag pays for milk, processing, packaging, storage, transport, staff and advertising. Selling a premium product can bring a higher price, but producing and delivering it may also cost more.",
   "customers": "Shoppers buy dairy products through shops and other sales channels. Restaurants and other food businesses buy products or ingredients in formats suited to their kitchens. Some customers receive dairy through direct home delivery.",
@@ -21,9 +21,9 @@
       "explanation": "Supplying dairy directly to homes requires regular deliveries. Packaged milk drinks follow their own storage instructions and sales routes; do not assume every milk product needs the same handling."
     },
     {
-      "title": "Products made using whey",
-      "examples": "Avvatar whey-based products and related ingredients.",
-      "explanation": "Whey is the liquid left when milk is separated to make cheese. Processing it can create another product to sell. Turning it into a packaged brand still requires equipment, quality checks and paying customers; the brand name alone does not establish a health benefit."
+      "title": "Whey protein and other sports-nutrition products",
+      "examples": "Avvatar whey protein and creatine products, plus dairy ingredients.",
+      "explanation": "Whey is the liquid left when milk is separated to make cheese. Parag processes it into protein products. Avvatar also sells creatine, a separate sports-nutrition ingredient; not everything under the brand comes from whey. Equipment, ingredients, quality checks and selling costs still need to be covered."
     }
   ],
   "basics": [
@@ -133,6 +133,10 @@
     [
       "Milk costs, price increases and cheese-capacity approval · investor presentation 7 August 2026",
       "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d169b71b-4b8f-4ee8-a818-599393f514f7.pdf"
+    ],
+    [
+      "November 2026 investor presentation: dairy portfolio and Avvatar product range",
+      "https://nsearchives.nseindia.com/corporate/PARAGMILK_04112026012244_Intimation.pdf"
     ]
   ],
   "financialNotes": [
@@ -145,7 +149,7 @@
       "text": "Inventory, receivables, borrowing and investment can explain why a growing dairy business requires cash. A profit figure alone does not show how much remains after processing expansion and stock needs."
     }
   ],
-  "checked": "31 October 2026",
+  "checked": "22 November 2026",
   "stepsTitle": "From fresh milk to a packed product.",
   "quick": [
     {

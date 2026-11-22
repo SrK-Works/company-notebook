@@ -1,0 +1,1942 @@
+{
+  "reviewedAt": "2026-11-22",
+  "baseCommit": "3e8cdbe5cdf055ca3349d1d2b3ff99db8e1719e1",
+  "companyCount": 128,
+  "correctedCompanyCount": 72,
+  "scope": "Major business families, recognisable brands and services, and group ownership/current-versus-separated boundaries. Correct verified omissions with beginner-friendly descriptions and searchable product names. Financial snapshots were not reverified or changed.",
+  "limitations": "This is a targeted source-backed coverage pass, not an exhaustive SKU or subsidiary inventory. Not every page of every annual report was read. Source freshness and access limits are recorded per company; no guarantee that every useful fact has been found.",
+  "validation": {
+    "lessonCheck": "128 lessons, zero schema errors; proper-name warnings reviewed individually.",
+    "tests": "96 automated tests passed, including complete page rendering for all 128 companies.",
+    "financialRecords": "Verified financial snapshots and financialNotes retained unchanged.",
+    "productLists": "Removed duplicate legacy product overrides in five edited lessons so newly added catalogue products reach the rendered page.",
+    "browser": "All 128 local routes opened in headless Chrome with no page runtime errors or horizontal page overflow at desktop width; desktop/mobile screenshots visually inspected. Newly added Bosch catalogue item confirmed after lesson bundles load."
+  },
+  "followUps": [
+    {
+      "id": "tvs-motor",
+      "task": "Verify the exact transferred TVS EBike assets, brands and remaining operating scope; do not infer whole-business closure."
+    },
+    {
+      "id": "deepak-nitrite",
+      "task": "Confirm commercial-sale status of newer chemical lines, separate from commissioning and scale-up."
+    },
+    {
+      "id": "sai-silks-kalamandir",
+      "task": "Resolve Mangala versus Brand Mandir naming across the current directory and recent presentation."
+    },
+    {
+      "id": "thomas-scott",
+      "task": "Confirm Hammersmith current range in a retrievable latest company document."
+    },
+    {
+      "id": "eicher-motors",
+      "task": "Verify completion and current scope of the proposed VFS finance transaction before adding it as a completed acquisition."
+    }
+  ],
+  "companies": [
+    {
+      "id": "hindustan-unilever",
+      "name": "Hindustan Unilever",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing catalogue and lesson already include foods, home/personal care, Minimalist, OZiva, Liquid I.V. and the ice-cream separation. No additional business family identified in the reviewed sources.",
+      "sourceURLs": [
+        "https://www.hul.co.in/brands/",
+        "https://www.hul.co.in/files/hul-mq-26-and-fy-26-results-presentation.pdf",
+        "https://hul-performance-highlights.hul.co.in/performance-highlights-fy-2025-2026/segments/beauty/"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Brand directory and beauty page read; current results checked through primary indexed text. Not an audit of every SKU, contract or every annual-report page.",
+      "followUp": null
+    },
+    {
+      "id": "itc",
+      "name": "ITC",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing catalogue spans cigarettes, foods, personal care, stationery, agri, paper, packaging and ITC Infotech, including Prasuma/Meatigo, Mother Sparsh, 24 Mantra and Yoga Bar. Hotel separation already described.",
+      "sourceURLs": [
+        "https://itcportal.com/about-itc/our-profile.html",
+        "https://itcportal.com/media-centre/press-releases/media-statement-financial-results-for-the-quarter-ended-30th-september-2026.html",
+        "https://itcportal.com/media-centre/press-releases/media-statement-financial-results-for-the-quarter-and-year-ended-31st-march-2026.html"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Compared profile/business catalogue with official profile and indexed results text; no claim every sub-brand or variant independently reverified.",
+      "followUp": null
+    },
+    {
+      "id": "nestle-india",
+      "name": "Nestlé India",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing lesson/catalogue include packaged foods, beverages, milk/nutrition, confectionery, Professional, Nespresso and Purina; no additional material operating family established in reviewed official announcements.",
+      "sourceURLs": [
+        "https://www.nestle.in/media/specialannouncements",
+        "https://www.nestle.in/media/specialannouncements/press-release"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Official announcement excerpts and existing source-backed catalogue comparison. Health-science joint-venture product attribution was not separately established; no speculative additions.",
+      "followUp": null
+    },
+    {
+      "id": "britannia",
+      "name": "Britannia Industries",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Official company description covers bakery, dairy and adjacent snacks; existing lesson/catalogue already include biscuits, bread, cakes, rusk, croissants, snacks, Winkin Cow and The Laughing Cow cheese/joint-venture distinction.",
+      "sourceURLs": [
+        "https://www.britannia.co.in/about-us"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read official about page. No product-profit claims or promises of every individual pack/variant.",
+      "followUp": null
+    },
+    {
+      "id": "marico",
+      "name": "Marico",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Official brand directory matched existing catalogue including newer 4700BC/Cosmix/Plix, foods, male grooming, international brands and Kaya personal-care rights. Existing lesson already distinguishes brand rights from owning the clinic business.",
+      "sourceURLs": [
+        "https://marico.com/india/brands"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read brand directory; review concerns business/brand coverage, not each country-specific stock-keeping unit.",
+      "followUp": null
+    },
+    {
+      "id": "avenue-supermarts",
+      "name": "Avenue Supermarts (DMart)",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing catalogue covers food, non-food, general merchandise/apparel, own brands, physical stores and DMart Ready. No missing business family identified against the accessible category disclosure.",
+      "sourceURLs": [
+        "https://www.dmartindia.com/about-us",
+        "https://nsearchives.nseindia.in/annual_reports/AR_27036_DMART_2024_2025_A_19072025202320.pdf"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Corporate page rendered JavaScript-only; used exchange-hosted FY25 category page indexed text as corroboration. Latest FY26/quarter changes not independently fully verified; no blanket freshness assertion.",
+      "followUp": null
+    },
+    {
+      "id": "titan-company",
+      "name": "Titan Company",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Damas and Helios to searchable product catalogue; lesson already explains Damas and jewellery/watch/eyewear/clothing/accessory businesses.",
+      "sourceURLs": [
+        "https://www.titancompany.in/our-brands",
+        "https://www.titancompany.in/our-heritage",
+        "https://www.titancompany.in/sites/default/files/2026-05/Q4FY26%20-%20Financial%20results%20Uploaded_0.pdf",
+        "https://www.titancompany.in/sites/default/files/2026-05/Q4FY26%20-%20Financial%20results%20Uploaded_0.pdf"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Signed FY26 results note 8 confirms January accounting consolidation; public February completion announcement is not a reason to change that accounting date. Other coverage limits remain as recorded in scope.",
+      "followUp": null
+    },
+    {
+      "id": "asian-paints",
+      "name": "Asian Paints",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing lesson/catalogue already include paints, waterproofing, industrial/international activity and home-decor adjacencies: kitchens, bath, fabrics/rugs, lighting, uPVC, furniture and services.",
+      "sourceURLs": [
+        "https://www.asianpaints.com/content/annualreport/annual-report-25-26.html"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read official annual-report landing/business material, not every subsidiary financial statement or every SKU.",
+      "followUp": null
+    },
+    {
+      "id": "ultratech-cement",
+      "name": "UltraTech Cement",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Ultravolt wires and cables to catalogue. Lesson already described its launch in the September2026 quarter, but users searching the offering list could not find it.",
+      "sourceURLs": [
+        "https://www.ultratechcement.com/corporate/media/press-releases/financial-results-q2fy27"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Official Q2 business release checked. No financial snapshot or wires/cables profit estimated.",
+      "followUp": null
+    },
+    {
+      "id": "maruti-suzuki",
+      "name": "Maruti Suzuki India",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Subscribe catalogue entry and replaced generic channel explanation with monthly-use example, maintenance/insurance inclusion and partner collection boundary.",
+      "sourceURLs": [
+        "https://www.marutisuzuki.com/subscribe/faq/maruti-suzuki-subscribe",
+        "https://www.marutisuzuki.com/arena/buyer-guide"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Official FAQ read. Dealer, manufacturer and rental-partner income deliberately distinguished; no claim every partner/city plan identical.",
+      "followUp": null
+    },
+    {
+      "id": "bajaj-auto",
+      "name": "Bajaj Auto",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Named Bajaj Auto Credit in catalogue and dedicated group explaining vehicle loans, interest, funding and missed-repayment costs. Existing generic loan references retained with clearer identity; distinguished from Bajaj Finance.",
+      "sourceURLs": [
+        "https://www.bajajauto.com/about-us/bajaj-auto-subsidiaries",
+        "https://investors.bajajauto.com/ar26/management-discussion-analysis/",
+        "https://www.bajajautocredit.com/content/view/company-profile"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Parent subsidiary page partly dynamic; subsidiary official profile and annual business-review indexed text support ownership/purpose. Not an omission of lending altogether: old profile referenced it generically.",
+      "followUp": null
+    },
+    {
+      "id": "mahindra-and-mahindra",
+      "name": "Mahindra & Mahindra",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Replaced vague other-group examples with Mahindra Finance, Lifespaces, Club Mahindra, Logistics and Tech Mahindra; added catalogue names with group scope. Explained homes, holiday stays, software and storage/transport.",
+      "sourceURLs": [
+        "https://www.mahindra.com/our-businesses",
+        "https://www.mahindra.com/annual-report-FY2026/484/",
+        "https://www.mahindra.com/annual-report-FY2026/365/"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Official directory and annual-report entity tables checked via indexed primary text. No implication each business is wholly owned, or that all revenue belongs to M&M standalone.",
+      "followUp": null
+    },
+    {
+      "id": "bharti-airtel",
+      "name": "Bharti Airtel",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Existing catalogue named Nxtra/Xtelify but lesson did not explain their work. Rewrote organisation group to explain renting computer space, power/cooling and telecom software, alongside business links.",
+      "sourceURLs": [
+        "https://www.airtel.in/press-release/03-2026/airtel-announces-us1-billion-investment-in-nxtra-led-by-alpha-wave-global-and-existing-investor-carlyle-bharti-airtel-will-also-participate/",
+        "https://www.airtel.in/press-release/"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Nxtra announcement opened; Xtelify/Airtel Cloud official announcement index checked. India payments bank, Africa mobile money and Indus towers already present. No inferred capacity commissioned.",
+      "followUp": null
+    },
+    {
+      "id": "tcs",
+      "name": "Tata Consultancy Services",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing service and software catalogue includes BaNCS, iON, ADD, HOBS, Chroma, ignio and other systems; lesson distinguishes building/supporting software from licensing reusable software. No material gap found in reviewed lines.",
+      "sourceURLs": [
+        "https://www.tcs.com/what-we-do/products-platforms/tcs-bancs",
+        "https://www.tcs.com/what-we-do/products-platforms/tcs-bfsi-platforms"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read official banking/platform descriptions; not all27 named software products or all delivery contracts independently revalidated.",
+      "followUp": null
+    },
+    {
+      "id": "infosys",
+      "name": "Infosys",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Updated EdgeVerve AI Next to Infosys Topaz AI Next in catalogue and lesson, retaining former name for recognition. Existing Finacle, BPM, McCamish, Panaya and Stater coverage already present.",
+      "sourceURLs": [
+        "https://www.infosys.com/investors/documents/exchange-filings/2026/form20f-2026.pdf",
+        "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Official Form20-F and annual-report indexed text explicitly state renamed/subsumed platform. No changes to subsidiary ownership or financial numbers.",
+      "followUp": null
+    },
+    {
+      "id": "hdfc-bank",
+      "name": "HDFC Bank",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added named group businesses HDFC Life, ERGO, AMC, Securities and HDB Financial Services. New group explains insurance, funds, trading and subsidiary lending; separated bank distribution fees from insurer premiums.",
+      "sourceURLs": [
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2025-2026/quarter-4/press-release-march-2026.pdf",
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2025-26/reports/HDFC_Bank_IR26.pdf"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Official short results release read and primary indexed annual-report entity excerpts checked; full annual PDF exceeded fetch limit. No ownership percentages, insurance profitability or fresh financial totals added.",
+      "followUp": null
+    },
+    {
+      "id": "icici-bank",
+      "name": "ICICI Bank",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Made vague group-financial-products section concrete with ICICI Life, Lombard, Prudential funds and ICICIdirect; catalogue also names Home Finance. Explained premiums and fund/trading fees distinctly from branch distribution.",
+      "sourceURLs": [
+        "https://www.icici.bank.in/about-us/group-comp",
+        "https://www.icici.bank.in/about-us/news-room/2026/performance-review-quarter-ended-march-31-2026"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Official group directory read. Current official directory names ICICI Life; did not preserve obsolete Prudential Life as current name. No claim every brand is wholly owned.",
+      "followUp": null
+    },
+    {
+      "id": "state-bank-of-india",
+      "name": "State Bank of India",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added SBI Life, General, Card and Mutual Fund to catalogue and group explanation, showing that insurance/card/fund companies have different income and costs from YONO banking access.",
+      "sourceURLs": [
+        "https://sbi.bank.in/web/investor-relations/disclosure-under-regulation-46/financial-statements-of-subsidiaries-associates-jvs"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Official entity/account directory read across current/history lists. Used group-business wording, not uniform ownership claims; did not review every subsidiary balance sheet.",
+      "followUp": null
+    },
+    {
+      "id": "sun-pharma",
+      "name": "Sun Pharmaceutical Industries",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Current lesson and catalogue cover specialty/innovative medicines, generics, active ingredients and consumer products including Volini/Revital/Abzorb/Faringosept. No missing broad business identified.",
+      "sourceURLs": [
+        "https://sunpharma.com/products/"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Official product directory read. No clinical-benefit claims added; proposed/approved acquisitions were not treated as completed without a closing disclosure.",
+      "followUp": null
+    },
+    {
+      "id": "dr-reddys",
+      "name": "Dr. Reddy's Laboratories",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing coverage includes generics, biosimilars, active ingredients, Aurigene services/oncology, innovative medicines and consumer health including acquired nicotine-replacement brands. No additional material family identified.",
+      "sourceURLs": [
+        "https://www.drreddys.com/our-business"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read official business directory. Dr Reddys Direct is an ordering route; did not manufacture an extra revenue segment from the channel. Not every therapy brand reverified.",
+      "followUp": null
+    },
+    {
+      "id": "larsen-and-toubro",
+      "name": "Larsen & Toubro",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing catalogue already spans construction, equipment, defence, hydrocarbons, finance, IT services, property, metro, data centres, semiconductor design and hydrogen/electrolyser activity. No missing major family identified against group overview.",
+      "sourceURLs": [
+        "https://www.larsentoubro.com/corporate/about-lt-group"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read official group overview; new-project announcement versus operational status remains governed by existing lesson caveats. Not a legal audit of every subsidiary/disposal.",
+      "followUp": null
+    },
+    {
+      "id": "reliance-industries",
+      "name": "Reliance Industries",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added RCPL consumer-goods business and recognisable Campa, Campa Sure and Independence catalogue entries. Explained ingredients/packaging costs and that Dec2025 separation from Retail made RCPL a direct RIL subsidiary, not an exit from Reliance.",
+      "sourceURLs": [
+        "https://www.ril.com/ar2025-26/mda.html",
+        "https://www.ril.com/investors/investor-relations",
+        "https://www.ril.com/sites/default/files/2026-06/SE_Chairmans_Statement_signed.pdf"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Official annual business discussion and chairman statement checked. Kept six groups by combining shops/consumer goods; did not copy revenue amounts or brand-profit guesses. Other acquired RCPL brands not all enumerated.",
+      "followUp": null
+    },
+    {
+      "id": "ntpc",
+      "name": "NTPC",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing lesson/catalogue already include thermal/renewable/hydro, mining, distribution/trading, consulting, ash, mobility, hydrogen, waste, nuclear development and pumped storage. Recent official slides distinguish nuclear/battery projects under development.",
+      "sourceURLs": [
+        "https://ntpc.co.in/about-us/corporate-functions/business-development",
+        "https://ntpc.co.in/sites/default/files/conference_call/2026/NTPC_OFS_30.09.2026.pdf"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Business-development page read; September2026 investor-presentation indexed text checked. Existing programme labels are not treated as all producing electricity now. No independent commissioning audit of every project.",
+      "followUp": null
+    },
+    {
+      "id": "power-grid",
+      "name": "Power Grid Corporation of India",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added POWERTEL brand, smart metering, battery storage and solar-related catalogue entries; added concrete group explaining meters/storage and project-stage caution. Transmission/consultancy/telecom already present.",
+      "sourceURLs": [
+        "https://www.powergrid.in/en/company-overview"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read official directory including other emerging businesses. Directory is evidence of offering areas, not proof each category has commissioned assets or material earnings; wording makes that limit explicit.",
+      "followUp": null
+    },
+    {
+      "id": "rentomojo",
+      "name": "Rentomojo",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added phone and exercise-equipment rentals and broadened existing appliances group, with local availability caveat. Existing furniture/appliance/laptop and item-return economics already clear.",
+      "sourceURLs": [
+        "https://www.rentomojo.com/bangalore"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read Bangalore catalogue description. Category listing is not proof every item is currently in stock or offered in every city. No universal current availability claim.",
+      "followUp": null
+    },
+    {
+      "id": "tonbo-imaging",
+      "name": "Tonbo Imaging",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Made newer Tonbo Systems activity concrete beyond thermal cameras: remote-operated weapon stations/vehicles and sensing integration; added remotely operated ground vehicles and MGS family to catalogue.",
+      "sourceURLs": [
+        "https://tonboimaging.com/defense/products/systems/",
+        "https://tonboimaging.com/defense/products/oem/",
+        "https://tonboimaging.com/defense/products/land/"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read official Systems page and product-family navigation. Explicitly described listed offerings, not verified customer deployments or revenue. No defence specification or operational performance claims added.",
+      "followUp": null
+    },
+    {
+      "id": "bharat-coking-coal",
+      "name": "Bharat Coking Coal",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing raw/washed coking coal, non-coking coal, middlings, slurry and rejects cover the business families. Exchange-hosted signed FY26 filing confirms coal/washery-product sales and separate transport/evacuation charges.",
+      "sourceURLs": [
+        "https://www.bcclweb.in/",
+        "https://www.bcclweb.in/files/2025/08/MGT7_2425.pdf",
+        "https://nsearchives.nseindia.com/corporate/BCCL_23042026172810_Financial_OCR.pdf"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Company-hosted pages/PDF timed out. Exchange-hosted signed disclosure read successfully as fallback; not a complete review of latest operational arrangements or all FY26 report pages.",
+      "followUp": null
+    },
+    {
+      "id": "park-medi-world",
+      "name": "Park Medi World (Park Hospitals)",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Official network/service directory matches broad inpatient/outpatient, specialist, maternity/children, tests and surgery coverage. Existing lesson already explains owned versus operated hospital and projects not treating patients yet.",
+      "sourceURLs": [
+        "https://www.parkhospital.in/"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read official live directory. Did not verify identical capabilities across every hospital, every new agreement or medical outcomes; profile retains facility-specific caveat.",
+      "followUp": null
+    },
+    {
+      "id": "rainbow-childrens-medicare",
+      "name": "Rainbow Children’s Medicare",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Directory confirms child care, women/maternity, fertility, fetal medicine, intensive care and rehabilitation; these are already represented in lesson/catalogue. No missing broad operating business found.",
+      "sourceURLs": [
+        "https://www.rainbowhospitals.in/"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read current service and location directory. Did not treat a specialty listing as a promise at every location or proof of clinical benefit/profit.",
+      "followUp": null
+    },
+    {
+      "id": "parag-milk-foods",
+      "name": "Parag Milk Foods",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Avvatar creatine and corrected opening/group wording that implied Avvatar offerings all came from whey. Kept whey/cheese relationship but distinguished a separate sports-nutrition ingredient.",
+      "sourceURLs": [
+        "https://www.paragmilkfoods.com/our-brands.php",
+        "https://nsearchives.nseindia.com/corporate/PARAGMILK_04112026012244_Intimation.pdf",
+        "https://nsearchives.nseindia.com/corporate/PARAGMILK_03112026224726_Intimation.pdf"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Official brand page read; latest exchange presentation and scheme business description checked in primary indexed text. No health/performance claims added. Catalogue may contain older Topp Up brand shown on official page.",
+      "followUp": null
+    },
+    {
+      "id": "eternal",
+      "name": "Eternal",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Four businesses Zomato, Blinkit, District and Hyperpure are already present; Hyperpure kitchen setup and storage/movement services already explained in current context. No material omission identified.",
+      "sourceURLs": [
+        "https://www.eternal.com/blog/q2fy27/",
+        "https://www.eternal.com/our-businesses/hyperpure/"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Read quarterly landing page and official Hyperpure overview; full linked shareholder PDF not separately reopened in this pass. Did not infer exact subsidiary revenue from landing-page headline.",
+      "followUp": null
+    },
+    {
+      "id": "swiggy",
+      "name": "Swiggy",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Corrected Lynks from merely agreed/future sale to an actual subsidiary exit effective15Sep2026. Rewrote context and group to separate sold authorised distribution from remaining storage/delivery services.",
+      "sourceURLs": [
+        "https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf",
+        "https://www.swiggy.com/corporate/wp-content/uploads/2026/10/SE_intimation_Financials_Signed.pdf"
+      ],
+      "scope": "Business-family/recognisable-service coverage, current-vs-separated boundaries and beginner clarity; not exhaustive SKU, filing or financial verification.",
+      "limitations": "Large shareholder-letter PDF exceeded fetch limit; exact completed-sale date obtained from official signed financial-results indexed text/note6. Financial table unchanged; operational remaining-services wording not presented as closing all storage operations.",
+      "followUp": null
+    },
+    {
+      "id": "refex-industries",
+      "name": "Refex Industries",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing newly updated lesson includes Refex Mobility, employee/airport transport and pending demerger boundary; left parent’s same-day correction untouched.",
+      "sourceURLs": [
+        "https://refex.co.in/ash-utilization",
+        "https://www.refex.co.in/pdf/RIL-Annual-Report-2023-24.pdf",
+        "https://refex.co.in/venwind-refex",
+        "https://nsearchives.nseindia.com/corporate/REFEX2002_26052026125311_RIL_Outcome_26052026_sd.pdf",
+        "https://refex.co.in/wp-content/uploads/2025/12/RIL_VRPL_WTG_sd.pdf",
+        "https://refexmobility.com/",
+        "https://refexmobility.com/business-commute",
+        "https://refex.co.in/wp-content/uploads/2025/08/RIL-announcement-RGML-Rebranding-Intimation_11.08.2025.pdf",
+        "https://refex.co.in/wp-content/uploads/2025/09/RIL_STXIntimationforCompositeScheme_F_22092025_sd.pdf",
+        "https://refex.co.in/investors/scheme-of-amalgamation-arrangement"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Current Refex source work is owned by parent, not independently repeated here.",
+      "followUp": null
+    },
+    {
+      "id": "glass-wall-systems",
+      "name": "Glass Wall Systems (India)",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added ORIA brand to existing Yes Systems explanation and catalogue; this was already a subsidiary service but not recognisable by brand.",
+      "sourceURLs": [
+        "https://www.glasswallsystems.in/wp-content/uploads/2025/09/DRHP.pdf"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "DRHP is an older document; existing FY26 subsidiary boundary retained.",
+      "followUp": null
+    },
+    {
+      "id": "kanohar-electricals",
+      "name": "Kanohar Electricals",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Compared transformer, railway, reactor and substation/transmission work; existing lesson already describes the major activities.",
+      "sourceURLs": [
+        "https://www.kanohar.com/about-company",
+        "https://kanohar.com/transformers"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "No exhaustive model-level review.",
+      "followUp": null
+    },
+    {
+      "id": "ireda",
+      "name": "IREDA",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added the wholly owned GIFT City clean-energy finance subsidiary to groups and catalogue.",
+      "sourceURLs": [
+        "https://www.ireda.in/IredaWebPortal/contactus/subsidiary"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Did not claim particular foreign-currency loans are already disbursed or quantify this subsidiary.",
+      "followUp": null
+    },
+    {
+      "id": "hcg",
+      "name": "HealthCare Global Enterprises (HCG)",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Confirmed Milann fertility divestment completed June 2026; existing current-vs-sold distinction retained.",
+      "sourceURLs": [
+        "https://www.hcgoncology.com/uploads/ir/Earnings%20Call%20Transcript%20-%20Q2FY27.pdf"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "No clinical-treatment or hospital-by-hospital audit.",
+      "followUp": null
+    },
+    {
+      "id": "fredun-pharmaceuticals",
+      "name": "Fredun Pharmaceuticals",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Corrected One Pet Stop from generic pet retail description to doorstep grooming vans; separated goods and paid services.",
+      "sourceURLs": [
+        "https://freossi.com/collections/dog-products",
+        "https://bsmedia.business-standard.com/_media/bs/data/announcements/bse/30062025/fbbc2dd4-191c-447e-aaf2-bfb068337a77.pdf"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Company’s 2025 exchange filing read on a third-party mirror; no unsupported claim about 2026 ambulance rollout.",
+      "followUp": null
+    },
+    {
+      "id": "milky-mist",
+      "name": "Milky Mist Dairy Food",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Asal/Briyas ready foods, SmartChef frozen snacks, Capella chocolates and Misty Lite spreads alongside dairy.",
+      "sourceURLs": [
+        "https://www.milkymist.com/about-us",
+        "https://www.milkymist.com/products?lang=te"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Brand-level profit and full SKU/pack availability not claimed.",
+      "followUp": null
+    },
+    {
+      "id": "hfcl",
+      "name": "HFCL",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added OptiQ AI identity for existing optical-connectivity products and clarified it is not an AI software service.",
+      "sourceURLs": [
+        "https://www.hfcl.com/optiq-ai",
+        "https://www.hfcl.com/insights/news/press-release---hfcl-introduces-the-optiq-ai-tm-brand-for-its-end-to-end-optical-connectivity-portfolio"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "No claim that proposed aerospace purchase or ammunition factory has completed.",
+      "followUp": null
+    },
+    {
+      "id": "genus-power",
+      "name": "Genus Power Infrastructures",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added missing electricity-network construction: substations, power lines and rural connections.",
+      "sourceURLs": [
+        "https://genuspower.com/about-us/company-overview/"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Metering remains the main explanation; construction revenue share not invented.",
+      "followUp": null
+    },
+    {
+      "id": "delhivery",
+      "name": "Delhivery",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing lesson includes parcel/shared truck/full truck/warehouse/local/international work, Ecom Express acquisition and newer Rapid services.",
+      "sourceURLs": [
+        "https://www.delhivery.com/company/press-release",
+        "https://www.delhivery.com/uploads/2026/01/OutcomeofBMsd.pdf"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "No claim about current service availability in every city; Local/Direct brand naming may warrant a separate latest-product-page refresh.",
+      "followUp": null
+    },
+    {
+      "id": "kotak-mahindra-bank",
+      "name": "Kotak Mahindra Bank",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Zurich Kotak general insurance with minority investment/control distinction; avoided treating its whole results as bank-owned.",
+      "sourceURLs": [
+        "https://www.kotak.bank.in/en/about-us/our-business/our-businesses-config.html"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Did not change bank financial consolidation.",
+      "followUp": null
+    },
+    {
+      "id": "eicher-motors",
+      "name": "Eicher Motors",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Brought Eicher trucks/buses through Volvo joint venture into opening summary; deeper lesson already covered VECV.",
+      "sourceURLs": [
+        "https://www.eicher.in/"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "November model announcements and the proposed Volvo financial-services investment were identified but not fully transaction-verified; no new model/finance claim published.",
+      "followUp": null
+    },
+    {
+      "id": "trent",
+      "name": "Trent",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing lesson already names Westside, Zudio, Utsa, Samoh, Burnt Toast, Star/Booker and Zara/Massimo associates.",
+      "sourceURLs": [
+        "https://trentlimited.com/pages/fashion-lifestyle",
+        "https://trentlimited.com/pages/subsidiaries-associates-and-jvs-new"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Retained current 20% associate boundary; older corporate page showed stale 49%, so not used to overwrite it.",
+      "followUp": null
+    },
+    {
+      "id": "tata-consumer-products",
+      "name": "Tata Consumer Products",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Tea/coffee/salt/Sampann/Soulfull/Ching’s/Smith & Jones/Organic India/Starbucks venture already represented.",
+      "sourceURLs": [
+        "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/2026-05/TCPL_Q4FY26_press_release.pdf"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "No full country-level brand list or health-claim review.",
+      "followUp": null
+    },
+    {
+      "id": "axis-bank",
+      "name": "Axis Bank",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Freecharge bill-payment and merchant-payment services under group companies and catalogue.",
+      "sourceURLs": [
+        "https://www.axis.bank.in/corporate/our-subsidiaries"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Subsidiary ownership percentages not changed; A.Treds small-business invoice financing remains a possible next-detail addition.",
+      "followUp": null
+    },
+    {
+      "id": "bajaj-finance",
+      "name": "Bajaj Finance",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added recognisable Bajaj Broking name and share-trading service through Bajaj Financial Securities.",
+      "sourceURLs": [
+        "https://www.bajajfinserv.in/finance-digital-annual-report-fy26/chairmens-letter.html"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Partner insurance remains distribution rather than underwriting.",
+      "followUp": null
+    },
+    {
+      "id": "hcltech",
+      "name": "HCLTech",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Replaced generic own-software label with concrete BigFix, AppScan and Domino examples and their tasks.",
+      "sourceURLs": [
+        "https://www.hcltech.com/en-us/hcl-annual-report-2026/hcl-software"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Not every software SKU reviewed.",
+      "followUp": null
+    },
+    {
+      "id": "tata-steel",
+      "name": "Tata Steel",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Nest-In factory-made building systems to construction products.",
+      "sourceURLs": [
+        "https://www.tatasteel.com/corporate/our-value-chain/key-market-segments/"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "No unrelated Tata group business attributed to Tata Steel.",
+      "followUp": null
+    },
+    {
+      "id": "indigo",
+      "name": "InterGlobe Aviation (IndiGo)",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Passenger flights, Stretch, CarGo, BluChip, charter, ground service and leasing already covered in existing catalogue/lesson.",
+      "sourceURLs": [
+        "https://www.goindigo.in/content/dam/s6web/in/en/assets/investor-relations/presentation/2025-26/IndiGo_Company_Presentation_2026_v3.pdf"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Primary company presentation cross-check, not every route/fare/add-on.",
+      "followUp": null
+    },
+    {
+      "id": "ongc",
+      "name": "ONGC",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing profile covers production, overseas oil/gas, HPCL/MRPL refining, OPaL petrochemicals and ONGC Green.",
+      "sourceURLs": [
+        "https://ongcindia.com/en/web/eng/about-ongc/subsidiaries"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Did not add newly proposed marketing entity as an operating revenue source.",
+      "followUp": null
+    },
+    {
+      "id": "coal-india",
+      "name": "Coal India",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Compared main mining/coking/thermal/washed coal work and diversification; existing profile already covers them.",
+      "sourceURLs": [
+        "https://coal.nic.in/sites/default/files/2026-02/chap1AnnualReport2026en.pdf"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Primary Ministry of Coal report used; not a full audit of subsidiary equity changes after March 2026.",
+      "followUp": null
+    },
+    {
+      "id": "hindalco",
+      "name": "Hindalco",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Freshwrapp food foil, Eternia windows/doors and Everlast roofing for consumer recognition.",
+      "sourceURLs": [
+        "https://www.hindalco.com/our-brands"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "No brand revenue or profit allocation.",
+      "followUp": null
+    },
+    {
+      "id": "jsw-steel",
+      "name": "JSW Steel",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing construction, automotive/appliance, electrical/special steel and coated-product coverage aligns with official FY26 business discussion.",
+      "sourceURLs": [
+        "https://www.jswsteel.in/jsw-steel-annual-report-2025-26/mda.html"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "No addition of unrelated JSW group paints or energy assets.",
+      "followUp": null
+    },
+    {
+      "id": "cipla",
+      "name": "Cipla",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added newly entered sexual-wellness category beside existing consumer-health brands, supported by FY26 report.",
+      "sourceURLs": [
+        "https://www.cipla.com/sites/default/files/Cipla-Annual-Report-FY2025-26.pdf"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "No unverified brand names or clinical claims added.",
+      "followUp": null
+    },
+    {
+      "id": "adani-enterprises",
+      "name": "Adani Enterprises",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added missing Farm-Pik fruit sourcing/storage/sales and water/sewage construction/operation, with clear customer/payment/cost mechanics.",
+      "sourceURLs": [
+        "https://www.adanienterprises.com/businesses",
+        "https://www.adanienterprises.com/businesses/direct-to-consumers/agri-fresh",
+        "https://www.adanienterprises.com/businesses/energy-and-utility/water"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Not an exhaustive subsidiary catalogue; PVC remains development rather than assumed operating production; AdaniOne status not asserted.",
+      "followUp": null
+    },
+    {
+      "id": "adani-ports",
+      "name": "Adani Ports and SEZ",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Port, inland transport/storage and marine services already covered; official FY26 marine source confirms towage/offshore support.",
+      "sourceURLs": [
+        "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-marine.html"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Not every new foreign-port transaction independently re-verified.",
+      "followUp": null
+    },
+    {
+      "id": "apollo-hospitals",
+      "name": "Apollo Hospitals",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added November-2026 proposed pharmacy/digital-health separation and clarified proposal is not completed exit.",
+      "sourceURLs": [
+        "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_04112026184717_SE_Investors_Presentation.pdf"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Actual scheme effective date still requires event monitoring.",
+      "followUp": null
+    },
+    {
+      "id": "bajaj-finserv",
+      "name": "Bajaj Finserv",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Vidal Health claims administration, clarified it is administrator rather than insurer, and named Bajaj Broking.",
+      "sourceURLs": [
+        "https://cms-assets.bajajfinserv.in/is/content/bajajfinance/bajaj-finance-q1-fy27-investor-presentation-international?fmt=pdf&scl=1",
+        "https://nsearchives.nseindia.com/corporate/walimbelk_03112026124657_BFSSEOUTCOMEOFBM_3NOV2026.pdf"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Existing finance and insurance financial scopes unchanged.",
+      "followUp": null
+    },
+    {
+      "id": "bharat-electronics",
+      "name": "Bharat Electronics",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Defence radar/radio/sights/electronics plus civilian airport radar, voting, rail and cyber work already present.",
+      "sourceURLs": [
+        "https://bel-india.in/non-defence/"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Not every civilian or military product family reviewed.",
+      "followUp": null
+    },
+    {
+      "id": "bse",
+      "name": "BSE Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Main exchange, mutual-fund ordering, data/index, clearing and international-exchange businesses already represented.",
+      "sourceURLs": [
+        "https://nsearchives.nseindia.in/annual_reports/AR_29957_BSE_2025_2026_A_15352240_23072026103201.pdf"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Annual report notes divestment of Ebix Insuretech; not added as current wholly owned insurance business.",
+      "followUp": null
+    },
+    {
+      "id": "grasim",
+      "name": "Grasim Industries",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Current fibres, chemicals, Birla Opus/Pivot, textiles/insulators/renewables and controlled cement/finance businesses already represented.",
+      "sourceURLs": [
+        "https://www.grasim.com/media/press-releases/grasim-results-q2fy-2026-27"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "No generic Aditya Birla group brands added outside Grasim boundary.",
+      "followUp": null
+    },
+    {
+      "id": "hdfc-life",
+      "name": "HDFC Life Insurance",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added pension-management subsidiary and overseas reinsurance with plain explanation of the customer/risk transfer.",
+      "sourceURLs": [
+        "https://www.sec.gov/Archives/edgar/data/1144967/000119312526322004/d88195d20f.htm"
+      ],
+      "scope": "Major business lines and recognisable offerings, existing lesson and catalogue compared with retrieved primary company/exchange/government source material; not every SKU, subsidiary or announcement.",
+      "limitations": "Primary parent’s SEC-filed FY26 disclosure used; no foreign unit earnings allocated.",
+      "followUp": null
+    },
+    {
+      "id": "jio-financial-services",
+      "name": "Jio Financial Services",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Clarified broker versus reinsurer, and announced versus operating primary-insurance businesses; added proposed life-insurance link without presenting it as launched.",
+      "sourceURLs": [
+        "https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_22042026180543_JFSL.pdf",
+        "https://www.jfs.in/docs/cms/assets/jfs/investor-relations/financials/quarterly-results/q4-report--2025-2026.pdf",
+        "https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_03082026124905_JFSLNoticeandAR.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Later launch status of every insurance/wealth venture was not established. April launch conditions and primary result excerpts support distinguishing proposed from operating activity; October presentation full fetch timed out. Do not treat this as verification of a November commercial launch.",
+      "followUp": null
+    },
+    {
+      "id": "max-healthcare",
+      "name": "Max Healthcare Institute",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added omitted Max Lab searchable product and recognizable hospital examples outside Delhi; no unverified hospital counts.",
+      "sourceURLs": [
+        "https://www.maxhealthcare.in/about-us",
+        "https://max-website20-images.s3.ap-south-1.amazonaws.com/FY_2025_26_Integrated_Annual_Report_ab5f34d431.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Official current pages differ in precise geographic/network counts, so no exact hospital count inserted; examples instead establish expansion beyond Delhi.",
+      "followUp": null
+    },
+    {
+      "id": "sbi-life",
+      "name": "SBI Life Insurance",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "No omitted main business category found; corrected overbroad protection/no-survival-payment and retirement-only annuity explanations.",
+      "sourceURLs": [
+        "https://www.sbilife.co.in/?hl=en_IN",
+        "https://www.sbilife.co.in/documents/d/annual-reports-fy-2025-26/microsites_annualreports26_pdf_sbi-life-integrated-annual-report-fy2026"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "shriram-finance",
+      "name": "Shriram Finance",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added omitted searchable Shriram Unnati fixed-deposit product; existing lesson already explains deposits fund the lender rather than being sales.",
+      "sourceURLs": [
+        "https://www.shriramfinance.in/fixed-deposit",
+        "https://cdn.shriramfinance.in/sfl-kalam/files/2026-06/Annual-Report-2025-26.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "tata-motors-passenger-vehicles",
+      "name": "Tata Motors Passenger Vehicles",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing page already includes Tata passenger vehicles, electric cars and Jaguar/Land Rover, and correctly keeps demerged commercial vehicles outside the current company.",
+      "sourceURLs": [
+        "https://www.tatamotors.com/",
+        "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b37e4ca4-826d-4b6c-b250-fcdf423e6bc4.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "tech-mahindra",
+      "name": "Tech Mahindra",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing lesson covers software/IT operations, telecom engineering and business-process work. Official service catalogue supports the concrete office-work category; no additional material business identified in this targeted check.",
+      "sourceURLs": [
+        "https://www.techmahindra.com/services/business-process-services/",
+        "https://insights.techmahindra.com/investors/tml-integrated-annual-report-fy-2025-2026.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "wipro",
+      "name": "Wipro",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "IT, consulting, Capco and operations coverage is present. Official group explanation confirms consumer care/lighting and hydraulic engineering are in separate Wipro Enterprises, so those were not added to listed Wipro.",
+      "sourceURLs": [
+        "https://www.wipro.com/about-us/wipro-group-companies/",
+        "https://www.wipro.com/investors/annual-reports/2025-26/",
+        "https://www.wipro.com/content/dam/nexus/staticsites/annual-report-2025/pdf/Integrated-annual-report-2025-26.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "hal",
+      "name": "Hindustan Aeronautics",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added omitted Aerospace Division space structures/tanks, clearly separated from aircraft and space travel.",
+      "sourceURLs": [
+        "https://hal-india.co.in/production-unit-details/aerospace-division-bangalore",
+        "https://nsearchives.nseindia.com/annual_reports/AR_30166_HAL_2025_2026_U_12603450_04082026103759.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Official Aerospace Division page establishes structures/tanks; this does not verify the present order book for every named space mission.",
+      "followUp": null
+    },
+    {
+      "id": "bank-of-baroda",
+      "name": "Bank of Baroda",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Made already-mentioned financial businesses searchable by actual names and added BOBCAPS securities/investment banking.",
+      "sourceURLs": [
+        "https://bankofbaroda.bank.in/subsidiaries",
+        "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/shareholders-corner2/2026/26-06/annualreport-03-26.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "hyundai-motor-india",
+      "name": "Hyundai Motor India",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added missing current Aura and Grand i10 Nios names, plus named EVs rather than only a generic electric-cars entry.",
+      "sourceURLs": [
+        "https://www.hyundai.com/in/en",
+        "https://www.hyundai.com/in/en/connect-to-service/hyundai-service/owners-manual",
+        "https://hyundai.com/content/dam/hyundai/in/en/data/investor-relations/annual-report-fy-25-26.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "tata-power",
+      "name": "Tata Power",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Current groups already cover generation, transmission/distribution, rooftop solar, solar manufacturing and EV charging; no material category gap found against official FY26 business overview.",
+      "sourceURLs": [
+        "https://www.tatapower.com/html/integrated-annual-report-2026/investors",
+        "https://www.tatapower.com/html/integrated-annual-report-2026/business-cluster-review.html",
+        "https://www.tatapower.com/html/integrated-annual-report-2026/risk-management.html"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "indian-oil",
+      "name": "Indian Oil Corporation",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing lesson includes Indane, Servo, aviation fuel/bitumen, chemicals, gas networks, EV charging/swapping, refineries and pipelines. Official business directory has other specialist industrial supplies, but no material distinct omission established.",
+      "sourceURLs": [
+        "https://iocl.com/pages/indianoil-for-business",
+        "https://iocl.com/admin/img/UploadedFiles/IntimationStockExchanges/Images/064587e5e07944f9b99b9353ae60bc48.pdf",
+        "https://iocl.com/uploads/IndianOil_BRSR-2025-26.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "bharat-petroleum",
+      "name": "Bharat Petroleum Corporation",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing profile covers fuels/refineries, Bharatgas, MAK lubricants, chemicals, EV charging, In & Out and BeCafe. No material omitted recognizable business established from the targeted coverage review.",
+      "sourceURLs": [
+        "https://www.bharatpetroleum.in/bharat-petroleum-ar-25-26/pdf/BPCL_AR%202025-26%20Business%20Verticals.pdf",
+        "https://www.bharatpetroleum.in/bharat-petroleum-ar-25-26/pdf/21%20Management%20Discussion%20and%20Analysis.pdf",
+        "https://www.bharatpetroleum.in/bharat-petroleum-ar-25-26/pdf/12%20Our%20Subsidiaries%20and%20Joint%20Ventures.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "gail",
+      "name": "GAIL (India)",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Gas marketing and transportation are separated, with city gas, LPG processing/pipelines, LNG shipping and plastics already present. Official July26 business discussion supports these categories.",
+      "sourceURLs": [
+        "https://www.gailonline.com/PressRelease_310726.html",
+        "https://gailebank.gail.co.in/InvestorsZone/AnnualReports/Gail-Annual-Report%202025-26.pdf",
+        "https://gailebank.gail.co.in/InvestorsZone/Investors_Presentation_FY_26_new.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "tvs-motor",
+      "name": "TVS Motor Company",
+      "reviewedAt": "2026-11-22",
+      "outcome": "unresolved",
+      "finding": "Main vehicle, parts/service, Norton and lending coverage already present. Official May26 agreement and July completion index identify transfer of certain TVS EBike assets/liabilities; this does not establish that the entire company or every e-bike brand closed. No unsupported current e-bike offering added.",
+      "sourceURLs": [
+        "https://www.tvsmotor.com/stock-exchange-intimation",
+        "https://nsearchives.nseindia.com/corporate/TVSMOTOR_15052026152522_TVSMBSENSEIntimation_sd.pdf",
+        "https://www.tvsmotor.com/ar-25-26/pdf/6.%20Statutory%20Reports/04.%20Management%20Discussion%20and%20Analysis.pdf",
+        "https://tvsmotor.com/-/media/Feature/Investors/Financial-Reports/28-07-26/34th-Annual-Report-2025-26.pdf",
+        "https://www.tvsmotor.com/ar-25-26/pdf/6.%20Statutory%20Reports/03.%20Directors'%20Report.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "dlf",
+      "name": "DLF",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Homes, plots, shop-offices, rented offices/malls, hotels and clubs are already present. Official hospitality/retail pages align; existing lesson also distinguishes rental JV income from line-by-line company sales.",
+      "sourceURLs": [
+        "https://www.dlf.in/hospitality",
+        "https://www.dlf.in/retail/",
+        "https://dlf.in/pdf-copporate/July_11_Annual_Report.pdf",
+        "https://dlf.in/qu-result/Q4FY26-Results-Presentation.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "bosch",
+      "name": "Bosch Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added material July 2026 acquisition of braking/airbag/stability business, with customer and everyday function. FY26 historical financial notes unchanged.",
+      "sourceURLs": [
+        "https://www.bosch.in/media/our_company/shareholder_information/2026/subsidiary_company_bosch_chassis_systems_india_private_limited.pdf",
+        "https://nsearchives.nseindia.com/corporate/BOSCHLTD2025_06112026144322_L2SEQ2FY202627Presentation.pdf",
+        "https://bosch.in/media/our_company/shareholder_information/2026/bosch_annual_report_2025-26.pdf",
+        "https://www.bosch.in/our-company/annual-report/"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Acquisition completion verified in official subsidiary accounts and latest presentation. FY26 financial snapshot remains historical and is unchanged; figures must not be interpreted as a full year of the newly added subsidiary.",
+      "followUp": null
+    },
+    {
+      "id": "cummins-india",
+      "name": "Cummins India",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Engines, generator sets, rail/marine/mining applications and repeat parts/service already present. No unrelated global Cummins group business was added merely because it appears on the broad India group website.",
+      "sourceURLs": [
+        "https://www.cummins.com/de-eu/en/in/company/india-companies",
+        "https://cummins.com/sites/default/files/india/Legal/cummins-india_annual-report_2025_26.pdf",
+        "https://www.cummins.com/en-na/en/in/investors/india-annual-reports"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Official India pages conflict in broad group vs listed-company labels. Kept source-supported listed-company engine/power/distribution scope and did not append separate group-component companies.",
+      "followUp": null
+    },
+    {
+      "id": "divis-laboratories",
+      "name": "Divi's Laboratories",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing profile already includes generic medicine ingredients, custom manufacture, peptide building blocks, carotenoids/vitamins and in-house intermediates; official manufacturing/nutraceutical pages align.",
+      "sourceURLs": [
+        "https://www.divislabs.com/api-manufacturer-world/nutraceuticals-company/",
+        "https://www.divislabs.com/",
+        "https://divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "https://divislabs.com/api-manufacturer-world/nutraceuticals-company"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "siemens",
+      "name": "Siemens",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing profile covers factory automation/software, mobility, building/grid technology and C&S Electric. No old demerged energy or unrelated global healthcare products added.",
+      "sourceURLs": [
+        "https://www.siemens.com/en-gb/company/investor-relations-india/",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6d32b927-bec4-43f3-bbee-d617b2888331/Annual-Report-Siemens-Limited-2024-26.pdf",
+        "https://www.siemens.com/en-gb/company/investor-relations-india/annual-reports/"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "torrent-pharmaceuticals",
+      "name": "Torrent Pharma",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Corrected obsolete JB part-owned-company explanation to completed July 2026 merger; added recognizable consumer-health brand names.",
+      "sourceURLs": [
+        "https://nsearchives.nseindia.com/corporate/TORNTPHARM_23102026192412_Results.pdf",
+        "https://www.torrentpharma.com/ourproducts/our-brands",
+        "https://www.torrentpharma.com/pdf/investors/AR-2025-26.pdf",
+        "https://nsearchives.nseindia.com/annual_reports/AR_29317_TORNTPHARM_2025_2026_A_9846495_01062026144519.pdf",
+        "https://www.torrentpharma.com/investors/financial-info/annual-reports/"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "July merger completion verified in October exchange results. FY26 financial notes retained as historical; the standalone/consolidated snapshot is not restated in this business-content review.",
+      "followUp": null
+    },
+    {
+      "id": "abb-india",
+      "name": "ABB India",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing lesson already distinguishes electrical products, motors/drives and automation, and records robotics as sold from March 2026. Latest official results corroborate discontinued robotics scope; no re-addition as current business.",
+      "sourceURLs": [
+        "https://new.abb.com/docs/librariesprovider19/default-document-library/reg33quartelryresultsq32026signed.pdf",
+        "https://library.e.abb.com/public/93c9bda6800643c789fc96fbb964ae1b/ABB%20India%20Limited%20Integrated%20Annual%20Report%202025.pdf",
+        "https://new.abb.com/docs/librariesprovider19/default-document-library/press-releaseq42025.pdf",
+        "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4a3f510c-ebeb-4f19-ac21-8b8bd76496fc.pdf",
+        "https://www.bseindia.com/xml-data/corpfiling/AttachHis/78580c46-a2fd-4920-8c72-4ead1621f0fd.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "godrej-consumer-products",
+      "name": "Godrej Consumer Products",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added material omitted Park Avenue/KamaSutra, African hair extensions/care and subsidiary pet food, with geographic and clothing-group boundaries.",
+      "sourceURLs": [
+        "https://www.godrejcp.com/uploads/336612_Godrej_Consumer_AR_2025_26_Full_File_High2_1_67ee1af55b.pdf",
+        "https://www.godrejcp.com/media/press-releases",
+        "https://www.godrejlatam.com/uploads/Our_Company_9d40e5b3b2.pdf",
+        "https://www.godrejlatam.com/uploads/Our_Business_Model_a4721a05b6.pdf",
+        "https://www.godrejlatam.com/uploads/Risk_Management_edc2dfb11a.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Pet-food geographic restriction kept as Tamil Nadu; no implication of national rollout, and no unverified nutritional benefit claims. Not every international SKU enumerated.",
+      "followUp": null
+    },
+    {
+      "id": "pidilite-industries",
+      "name": "Pidilite Industries",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added omitted Araldite, school/craft glues, Haisha decorative paint and wood finishes without expanding the six-group layout.",
+      "sourceURLs": [
+        "https://www.pidilite.com/consumer-brands",
+        "https://pidilite.com/content/dam/pidilitecorporatewebsite/financial/annual-reports/annual-report-2025-26.pdf",
+        "https://pidilite.com/content/dam/pidilitecorporatewebsite/financial/quarterly-reports/fy-2025-26/q4/se-intimation-press-release-31-03-2026.pdf",
+        "https://www.pidilite.com/consumer-brands/fevicol",
+        "https://www.pidilite.com/consumer-brands/fevikwik"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Current official consumer directory establishes categories/brands. Not every brand variant or industrial chemical SKU catalogued.",
+      "followUp": null
+    },
+    {
+      "id": "polycab-india",
+      "name": "Polycab India",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added omitted water heaters and made circuit protection concrete and searchable.",
+      "sourceURLs": [
+        "https://polycab.com/consumer",
+        "https://polycab.com/new-launches",
+        "https://nsearchives.nseindia.com/annual_reports/AR_29368_POLYCAB_2025_2026_A_20879015_09062026002210.pdf",
+        "https://cms.polycab.com/media/b3ol53lo/press-release-q4fy26.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Current consumer/catalogue pages and launch index checked, not every SKU/specification. Circuit protection described as category function, not a promise every device prevents every fault.",
+      "followUp": null
+    },
+    {
+      "id": "varun-beverages",
+      "name": "Varun Beverages",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing profile already includes core PepsiCo beverages, distribution, water/juice/dairy drinks and new snack-related work, rather than only Pepsi cola. Latest official announcement directory supports coverage; no additional material omission verified.",
+      "sourceURLs": [
+        "https://www.varunbeverages.com/corporate-announcements/",
+        "https://varunbeverages.com/Annual-Report-FY-2025.pdf",
+        "https://varunbeverages.com/wp-content/uploads/2026/02/4.-PressRelease.pdf",
+        "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c9220e8f-84e4-43b0-895b-7fbea35164bd.pdf",
+        "https://www.varunbeverages.com/wp-content/uploads/2026/10/4.-PressRelease.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Corporate announcements checked at coverage level, not a complete contract-by-contract assessment or brand-profit verification.",
+      "followUp": null
+    },
+    {
+      "id": "cholamandalam-investment-and-finance",
+      "name": "Cholamandalam Investment and Finance Company Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added omitted Payswiff merchant payments and fleet/mobility subsidiary alongside securities; distinguished payment flow from income.",
+      "sourceURLs": [
+        "https://www.cholamandalam.com/about-us/our-subsidiaries",
+        "https://www.cholamandalam.com/products",
+        "https://files.cholamandalam.com/Despatch_of_Annual_Report_FY_2026_0a06eb6c37.pdf",
+        "https://www.nseindia.com/get-quote/equity/CHOLAFIN/Cholamandalam-Investment-and-Finance-Company-Limited",
+        "https://files.cholamandalam.com/OUTCOME_30_APR_2026_30316e8bbd.pdf"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "hdfc-asset-management",
+      "name": "HDFC Asset Management Company Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Existing lesson includes mutual funds, portfolio management and alternative investment funds, with clients’ assets distinguished from company revenue. Official alternative-funds page confirms the less familiar business.",
+      "sourceURLs": [
+        "https://alternatives.hdfcfund.com/",
+        "https://www.hdfcfund.com/statutory-disclosure/public-caution-notice",
+        "https://www.hdfcfund.com/explore",
+        "https://www.hdfcfund.com/about-us",
+        "https://files.hdfcfund.com/s3fs-public/2026-10/SAI%20with%20updated%20Addendum%20dated%20September%2030%2C%202026_0.pdf?VersionId=lfGf17WvPBngQbX0cgJI7tzWW_z3AcG0"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Targeted business/category and recognizable-product coverage comparison, using primary website/report or exchange excerpts. Not an exhaustive inventory, financial re-verification or guarantee that no future omission exists.",
+      "followUp": null
+    },
+    {
+      "id": "muthoot-finance",
+      "name": "Muthoot Finance Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added omitted Sri Lankan lending subsidiary; did not invent a current asset-management service from non-operational subsidiaries.",
+      "sourceURLs": [
+        "https://cdn.muthootfinance.com/sites/default/files/files/2026-10/MFIN_BM%20Outcome%20Cover_Final-sd%20%281%29.pdf",
+        "https://cdn.muthootfinance.com/sites/default/files/files/2026-05/MFIN-BM-OUTCOME-14-05-2026.pdf",
+        "https://www.muthootfinance.com/gold-loan/process",
+        "https://www.muthootfinance.com/services/Gold-Loan-Is-Good",
+        "https://www.muthootfinance.com/auction-policy"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Current subsidiary structure checked using official May/October26 excerpts. Wider Muthoot-family names were not presumed to belong to this listed company. Proposed Muthoot Money merger not treated as completed.",
+      "followUp": null
+    },
+    {
+      "id": "tata-capital",
+      "name": "Tata Capital Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added omitted fund management, wealth, insurance/card distribution and leasing; preserved issuer/insurer boundaries. Yogloans acquisition not presented as completed.",
+      "sourceURLs": [
+        "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/financials/tcl/business-overview-october-2026.pdf",
+        "https://www.tatacapital.com/about-us.html",
+        "https://www.tatacapital.com/tamil/content/dam/tata-capital/pdf/investors-and-financial-reports/annual-reports/25-26/tata-capital-limited-annual-report-fy-2025-26.pdf",
+        "https://www.tatacapital.com/loans.html",
+        "https://www.tatacapital.com/vehicle-loan.html"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "October official business overview supports non-lending lines. July Yogloans proposal is not proof of completion; gold lending through it not added as a completed/current acquisition.",
+      "followUp": null
+    },
+    {
+      "id": "zydus-lifesciences",
+      "name": "Zydus Lifesciences Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added omitted vaccine activity and RiteBite/Nutralite/WeightWorld consumer brands with controlled-company boundary; no clinical or nutritional benefit claims.",
+      "sourceURLs": [
+        "https://zyduslife.com/public/pdf/SmPC%20for%20Measles%2C%20Mumps%20and%20Rubella%20Vaccine%20%28Live%29.pdf",
+        "https://nsearchives.nseindia.com/corporate/ZYDUSWELL_03112026124413_SEintimationPressRelease.pdf",
+        "https://zyduslife.com/products.html",
+        "https://zyduslife.com/operations.html",
+        "https://zyduswellness.com/our-brands/"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Vaccine example supported by official approved-product document. No treatment advice or efficacy claim added. Broader current device expansion not exhaustively reviewed; FY26 presentation endpoint could not be fetched.",
+      "followUp": null
+    },
+    {
+      "id": "canara-bank",
+      "name": "Canara Bank",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added omitted securities and associate business products with correct associate versus subsidiary distinction.",
+      "sourceURLs": [
+        "https://www.canarabank.bank.in/documents/d/guest/final-sig-ned-kid",
+        "https://www.canarabank.bank.in/pages/about-us",
+        "https://www.canarabank.bank.in/documents/d/guest/annual-20report-202025-26",
+        "https://www.canarabank.bank.in/documents/d/guest/investors-presentation-mar-26",
+        "https://www.canarabank.bank.in/pages/msme-products-and-schemes"
+      ],
+      "scope": "Compared authored lesson groups, summary, catalogue products and specific business boundaries with primary pages and indexed primary disclosure excerpts. Full annual reports were not read end to end.",
+      "limitations": "Bank about-us directory loosely groups subsidiaries/JVs; dated official June26 relationship disclosure used to preserve Canara Robeco and Canara HSBC as associates. No new ownership percentages inserted.",
+      "followUp": null
+    },
+    {
+      "id": "indian-railway-finance-corporation",
+      "name": "Indian Railway Finance Corporation Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Railway leasing and loans for rail-linked projects already covered; FY26 business overview checked.",
+      "sourceURLs": [
+        "https://irfc.co.in/sites/default/files/inline-files/Annual%20Report%202025-26.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "power-finance-corporation",
+      "name": "Power Finance Corporation Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added PFC Consulting project preparation and supplier-selection work, separate from loan interest.",
+      "sourceURLs": [
+        "https://pfcindia.co.in/ensite/DocumentRepository/ckfinder/files/Investors/Annual_Reports/PFC_AR%202025_C2C%20design_v14_06082025.PDF",
+        "https://www.pfcindia.co.in/ensite/DocumentRepository/ckfinder/files/Investors/Tranche_Prospectus2025-2026.pdf",
+        "https://nsearchives.nseindia.com/corporate/PFC2023_13052026134556_OUTCOME13052026SIGNED.pdf",
+        "https://nsearchives.nseindia.com/corporate/PFC2023_04112026165511_Intimation04112026signedoutcome.pdf",
+        "https://www.dpe.gov.in/static/uploads/2025/08/3d0391d154282e0f5c9dd48c927fbcac.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "punjab-national-bank",
+      "name": "Punjab National Bank",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added PNB Gilts and Investment Services, and part-owned PNB MetLife and Housing Finance; differentiated service/insurance/loan businesses.",
+      "sourceURLs": [
+        "https://www.pnb.bank.in/annual-reports.html",
+        "https://www.pnb.bank.in/PNB-One-Biz.html",
+        "https://www.pnb.bank.in/agriculture-credit-schemes.html",
+        "https://www.pnb.bank.in/downloadprocess.aspx?fid=gcZyXAsrW66BtMVRdm31tA%3D%3D",
+        "https://www.pnb.bank.in/downloadprocess.aspx?fid=Tu2CTLp4Jkpden7I4IUmiQ%3D%3D",
+        "https://pnb.bank.in/subsidiaries-and-JVs.html",
+        "https://www.pnb.bank.in/downloadprocess.aspx?fid=56r%2FFN+wMBKdm1IfuyXckQ%3D%3D"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "union-bank-of-india",
+      "name": "Union Bank of India",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Union Mutual Fund and Star Union Dai-ichi Life with subsidiary/joint-venture boundaries.",
+      "sourceURLs": [
+        "https://www.unionbankofindia.bank.in/en/listing/saving-bank-deposit-products",
+        "https://www.unionbankofindia.bank.in/en/details/home-loan",
+        "https://www.unionbankofindia.bank.in/en/details/kisan-credit-card-union-green-card",
+        "https://www.unionbankofindia.bank.in/en/details/union-msme-suvidha",
+        "https://www.unionbankofindia.bank.in/en/details/union-ease",
+        "https://www.unionbankofindia.bank.in/en/details/union-e-biz",
+        "https://www.unionbankofindia.bank.in/pdf/final-investor-presentation-q4fy26.pdf",
+        "https://www.unionbankofindia.bank.in/pdf/financial-result-april-2026.pdf",
+        "https://www.unionbankofindia.bank.in/pdf/disclosure-sep-2026.pdf",
+        "https://www.unionbankofindia.bank.in/en/common/subsidiaries-and-joint-ventures"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "gmr-power-and-urban-infra",
+      "name": "GMR Power and Urban Infra Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Power plants, smart meters, highways, industrial activities and private aircraft service already described.",
+      "sourceURLs": [
+        "https://www.gmrpowerurbaninfra.com/",
+        "https://www.gmrpowerurbaninfra.com/companies/gmr-aviation-private-limited"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "hpl-electric-and-power",
+      "name": "HPL Electric & Power Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added fans and solar installation equipment to products; major metering/network/home-electrical families already covered.",
+      "sourceURLs": [
+        "https://www.hplindia.com/about-us/",
+        "https://www.hplindia.com/",
+        "https://www.hplindia.com/meters/",
+        "https://investor.hplindia.com/photos/investor-pdf/SignedHPLAnnualReport.pdf",
+        "https://nsearchives.nseindia.com/corporate/HPL_23062026124945_SignedHPLInvestorTranscriptQ4FY26.pdf",
+        "https://nsearchives.nseindia.com/corporate/HPL_02052026151205_Signed_Award_of_Order_Details.pdf",
+        "https://investor.hplindia.com/photos/investor-pdf/SignedHPLBMOutcome.pdf",
+        "https://nsearchives.nseindia.com/corporate/HPL_05112026165734_SignedOutcomeofBoardMeeting.pdf",
+        "https://nsearchives.nseindia.com/corporate/HPL_05112026174602_SignedPressRelease.pdf",
+        "https://nsearchives.nseindia.com/corporate/HPL_12112026125016_SignedHPLTranscript.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "pvr-inox",
+      "name": "PVR INOX Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Core cinema/food/advertising/distribution already covered; added completed January26 sale of 4700BC to Marico.",
+      "sourceURLs": [
+        "https://www.bseindia.com/xml-data/corpfiling/AttachHis/929df61f-e3eb-4697-9bc2-96520da3edec.pdf",
+        "https://nsearchives.nseindia.com/corporate/PVRINOXLTD_11052026140752_PVRINOXPressRelease11052026.pdf",
+        "https://nsearchives.nseindia.com/corporate/PVRINOXLTD_03112026181747_PVRINOXEarningsCallTranscript28102026.pdf",
+        "https://originserver-static1-uat.pvrcinemas.com/pvrcms/annual-report-doc/AR-2023-24_68589_ZgN1e4cB.pdf",
+        "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_205849_28102026195136_iXBRL_WEB.html",
+        "https://nsearchives.nseindia.com/corporate/PVR_29012026174859_PVRINOXDivestmentUpdate290126.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "meesho",
+      "name": "Meesho Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Marketplace, advertising, Valmo and newer shopping services already covered in lesson/catalogue.",
+      "sourceURLs": [
+        "https://nsearchives.nseindia.com/corporate/MEESHO_28102026171517_MLshareholdersletter28102026.pdf",
+        "https://www.valmo.in/"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "rolex-rings",
+      "name": "Rolex Rings Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Bearing rings and vehicle/industrial forged parts already covered; compared current investor product descriptions.",
+      "sourceURLs": [
+        "https://www.rolexrings.com/wp-content/uploads/2026/11/Rolex_Rings_Q2-H1-FY27.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "deepak-nitrite",
+      "name": "Deepak Nitrite Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Core intermediate chemicals, phenol, acetone and isopropyl alcohol already described. Emerging MIBK/MIBC/nitric-acid status identified for separate launch review.",
+      "sourceURLs": [
+        "https://www.godeepak.com/wp-content/uploads/2026/11/Deepak-Nitrite-Q2-H1-FY27-Concall-Transcript.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Determine which recently commissioned chemical lines have started commercial sales before adding them as established product revenue.",
+      "followUp": "Determine which recently commissioned chemical lines have started commercial sales before adding them as established product revenue."
+    },
+    {
+      "id": "suzlon-energy",
+      "name": "Suzlon Energy Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Wind equipment, projects, services, Renom and SEForge already covered in current lesson.",
+      "sourceURLs": [
+        "https://www.suzlon.com/uploads/FY_25_26_a89b1fba39.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "laurus-labs",
+      "name": "Laurus Labs Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added animal-health and crop-ingredient contract manufacturing, and ImmunoACT cell therapy with part-owned associate boundary.",
+      "sourceURLs": [
+        "https://www.lauruslabs.com/images/pdfs/Annual_Report_2025-26.pdf",
+        "https://www.lauruslabs.com/AR_FY25-26/business-review.html",
+        "https://www.lauruslabs.com/facilities.html",
+        "https://www.lauruslabs.com/Investors/PDF/Q2/Outcome29102026.pdf",
+        "https://www.lauruslabs.com/Investors/PDF/Q2/InvPresentation29102026.pdf",
+        "https://www.lauruslabs.com/AR_FY25-26/manufacturing-strength.html"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "subros",
+      "name": "Subros Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Passenger cars, trucks, buses, rail, refrigerated transport and room-AC components already covered.",
+      "sourceURLs": [
+        "https://www.subros.com/"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "kfin-technologies",
+      "name": "KFin Technologies Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Investor records, pensions, global fund administration and Ascent already covered.",
+      "sourceURLs": [
+        "https://investor.kfintech.com/wp-content/uploads/2026/04/Intimation-42-1.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "cams",
+      "name": "Computer Age Management Services Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added CAMSfinserv consent-based record sharing, Think360 data analysis and Fintuple software services.",
+      "sourceURLs": [
+        "https://www.camsonline.com/Annual_Report/FY2025-26/service-offerings.html",
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.KCamsApp",
+        "https://www.amfiindia.com/online-center/download-cas",
+        "https://digital.camsonline.com/cams/documents/analyst_meet/Q4FY25%20Transcript%20CAMS.pdf",
+        "https://www.camsonline.com/Annual_Report/FY2025-26/consolidated-financial-statements.pdf",
+        "https://digital.camsonline.com/cams/documents/quarterly_reports/Q2%20Financial%20Results.pdf",
+        "https://digital.camsonline.com/cams/documents/press_release/Press%20Release_Q2%20FY%2727.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "nsdl",
+      "name": "National Securities Depository Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added NDML NIR electronic insurance-policy records and PayGov government-payment processing.",
+      "sourceURLs": [
+        "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a61bc02b-657b-4b53-892b-eb4b45f08350.pdf",
+        "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ff398d7a-ad88-4629-b98b-77a78c6687ae.pdf",
+        "https://nsdl.com/nsdl/2026-10/Signed%20Intimation_Presentation_ICICI%20sec.pdf",
+        "https://nsdl.com/nsdl/2026-10/Signed%20Press%20Release%20-%20Q2%20and%20H1%20FY27%20Financial%20Results.pdf",
+        "https://nsdl.com/investor/investor-services",
+        "https://nsdl.com/investor-services-Speed-e-web",
+        "https://nsdl.com/investor/know-your-cas",
+        "https://ndml.in/"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "cdsl",
+      "name": "Central Depository Services (India) Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Corrected Countrywide name and explained warehouse receipts; existing insurance/KYC/commodity businesses already present.",
+      "sourceURLs": [
+        "https://www.cdslindia.com/downloads/IPO/GeneralMeeting/CDSL%20IR%202025-26.pdf",
+        "https://www.cdslindia.com/downloads/InvestorRels/CorporateGovernance/OutcomeBM31102026_Signed.pdf",
+        "https://www.cdslindia.com/downloads/IPO/GeneralMeeting/NSEIntimationTranscript02112026Sd.pdf",
+        "https://www.cdslindia.com/About/overview.html",
+        "https://www.cdslindia.com/Investors/faqs.html",
+        "https://www.cdslindia.com/Footer/Edis.html",
+        "https://www.ccrl.co.in/"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "dcx-systems",
+      "name": "DCX Systems Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Named NIART SEEFAR railway obstacle detection and ELTX radar venture, preserving development/pre-operation status from September26 filing.",
+      "sourceURLs": [
+        "https://dcxindia.com/services/",
+        "https://dcxindia.com/group-of-companies/",
+        "https://dcxindia.com/wp-content/uploads/2025/09/Annual-Report-FY-2024-25.pdf",
+        "https://dcxindia.com/wp-content/uploads/2026/05/FY25-26Q4.pdf",
+        "https://dcxindia.com/wp-content/uploads/2026/11/Outcome_BM-2.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "home-first-finance",
+      "name": "Home First Finance Company India Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Official home-purchase/self-construction/resale/renovation/top-up/mortgage/shop loan product families already present.",
+      "sourceURLs": [
+        "https://homefirstindia.com/product"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "vip-industries",
+      "name": "V.I.P. Industries Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added searchable Skybags, Caprese, Aristocrat and Carlton product names beside existing VIP examples.",
+      "sourceURLs": [
+        "https://www.vipindustries.co.in/our-brands",
+        "https://vipbags.com/",
+        "https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_15052026181508_SEuploadfinancialresult_signed.pdf",
+        "https://vipindustries.co.in/storage/regulations/May2026/VIP%20-%20Presentation%20Outcome%20Final.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "lg-electronics-india",
+      "name": "LG Electronics India Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added water purifiers, microwave ovens and compressors, with simple component explanation.",
+      "sourceURLs": [
+        "https://www.lg.com/in/",
+        "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_159882_21052026202108_iXBRL_WEB.html",
+        "https://www.lg.com/in/about-lg/press-and-media/lge-india-announces-its-q4-fy26-results/",
+        "https://www.lg.com/in/investorrelations/"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "azad-engineering",
+      "name": "Azad Engineering Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Energy, aerospace, defence and oil/gas precision-component work already represented.",
+      "sourceURLs": [
+        "https://azad.in/home/"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "thomas-scott",
+      "name": "Thomas Scott (India) Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Named Buda Jeans Co., Nautica and FCUK licensed/partner ranges, without claiming global-brand ownership.",
+      "sourceURLs": [
+        "https://thomasscott.in/",
+        "https://thomasscott.in/pages/about-us",
+        "https://www.thomasscott.org/investor-relations.htm",
+        "https://nsearchives.nseindia.com/corporate/THOMASCOTT_13112026135227_Intimation_Presentation_signed.pdf",
+        "https://nsearchives.nseindia.com/corporate/THOMASCOTT_30052026172850_Outcome_of_BM_30052026_Final_Intimation_signed.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Hammersmith current range not independently confirmed in retrievable latest presentation text; named partner ranges were confirmed.",
+      "followUp": "Hammersmith current range not independently confirmed in retrievable latest presentation text; named partner ranges were confirmed."
+    },
+    {
+      "id": "doms-industries",
+      "name": "DOMS Industries Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Named Wowper diapers within existing Uniclan baby-care activity.",
+      "sourceURLs": [
+        "https://domsindia.com/all-categorys/",
+        "https://domsindia.com/pdf/Investor_Relations/Investor_Presentation_and_Transcripts/DOMS_Investor_Presentation_Q2FY27.pdf",
+        "https://domsindia.com/pdf/Investor_Relations/Intimation_to_Sebi/Outcome_of_Board_Meeting_held_on_May_18%2C%202026.pdf",
+        "https://domsindia.com/pdf/Investor_Relations/Intimation_to_Sebi/Intimation_of_Press_Release_08.08.2025.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "mahindra-logistics",
+      "name": "Mahindra Logistics Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Alyte consumer cab and employee transport name/service, beyond generic employee-transport label.",
+      "sourceURLs": [
+        "https://mahindralogistics.com/",
+        "https://mahindralogistics.com/jvs-subsidiaries/",
+        "https://mahindralogistics.com/freight-forwarding-solutions/",
+        "https://mahindralogistics.com/tabs/cms/files/Annual_Financial_Results_FY_2026.pdf",
+        "https://mahindralogistics.com/tabs/cms/files/Earnings-Presentation-Q2FY27.pdf",
+        "https://mahindralogistics.com/mobility-solutions/alyte/"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "concord-control-systems",
+      "name": "Concord Control Systems Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added Kavach through associate Progota and flexible circuit boards via Fusion; read FY26 report to distinguish completed Advanced Rail merger from a separate current subsidiary.",
+      "sourceURLs": [
+        "https://www.concordgroup.in/",
+        "https://www.concordgroup.in/accessories",
+        "https://cdn.financialreports.eu/financialreports/media/filings/59741/2026/RNS/59741_rns_2026-09-15_935dbde3-459f-4b1a-8539-066dd953aa70.pdf",
+        "https://concordgroup.in/pdf/announcement/2025/nov/final%20investor%20presentation.pdf",
+        "https://www.concordgroup.in/pdf/announcement/2026/feb/final%20press%20release%20for%20uploading.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "hbl-engineering",
+      "name": "HBL Engineering Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added electronic fuzes and electric-truck drive equipment alongside existing batteries and rail electronics, with approval-stage distinction.",
+      "sourceURLs": [
+        "https://www.hbl.in/",
+        "https://www.hblelectronics.com/Railway-app.html",
+        "https://hblbatteries.com/Railway-app.html",
+        "https://hblbess.com/",
+        "https://hbl.in/reports/hblannualreport2026.pdf",
+        "https://hbl.in/reports/financial_results_30092026.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "poonawalla-fincorp",
+      "name": "Poonawalla Fincorp Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added medical/machinery equipment loans and supply-chain/other-lender finance, with customer and interest explanation.",
+      "sourceURLs": [
+        "https://poonawallafincorp.com/",
+        "https://poonawallafincorp.com/documents/20121/0/PFL-Annual-Report-FY-2025-26.pdf",
+        "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_NBFC_INDAS_155679_05052026203608_iXBRL_WEB.html",
+        "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_NBFC_INDAS_200320_09102026194131_iXBRL_WEB.html",
+        "https://education-loan.poonawallafincorp.com/",
+        "https://nsearchives.nseindia.com/corporate/POONAWALLA_05052026164144_PFLInvestorPresentation05052026_1.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "sai-silks-kalamandir",
+      "name": "Sai Silks (Kalamandir) Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Made Kancheepuram Varamahalakshmi Silks searchable. Did not assume Brand Mandir/Mangala rename from conflicting current branding.",
+      "sourceURLs": [
+        "https://sskl.co.in/brands/",
+        "https://sskl.co.in/about/",
+        "https://nsearchives.nseindia.com/annual_reports/AR_29862_KALAMANDIR_2025_2026_A_17305586_17072026175907.pdf",
+        "https://sskl.co.in/wp-content/uploads/2026/11/Q2-FY27-Results-Investor-Presentation.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Reconcile Mangala name in recent presentation with Brand Mandir on current corporate brand directory; no unverified rename published.",
+      "followUp": "Reconcile Mangala name in recent presentation with Brand Mandir on current corporate brand directory; no unverified rename published."
+    },
+    {
+      "id": "cupid",
+      "name": "Cupid Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added face wash, hair/body oils and hand sanitiser within personal care, without health-benefit claims.",
+      "sourceURLs": [
+        "https://www.cupidlimited.com/",
+        "https://www.cupidlimited.com/about-us/",
+        "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_158054_15052026184802_iXBRL_WEB.html",
+        "https://nsearchives.nseindia.com/corporate/CUPID_11112026182708_Outcome_of_BM_held_on_11112026.pdf",
+        "https://nsearchives.nseindia.com/corporate/CUPID_11112026203934_SE_Intimation_Investor_Presentation_Q2H1FY27.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    },
+    {
+      "id": "sedemac-mechatronics",
+      "name": "SEDEMAC Mechatronics Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "no-material-gap",
+      "finding": "Core vehicle and generator electronic controllers already covered; prospectus separates power-tool/heavy-engine development from established offerings.",
+      "sourceURLs": [
+        "https://www.sedemac.com/static/media/SEDEMACMECHATRONICSLIMITEDRHP.86f5227defffbdeb10ea.pdf"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "New power-tool/heavy-engine development does not establish commercial product sales.",
+      "followUp": "New power-tool/heavy-engine development does not establish commercial product sales."
+    },
+    {
+      "id": "yes-bank",
+      "name": "YES BANK Limited",
+      "reviewedAt": "2026-11-22",
+      "outcome": "corrected",
+      "finding": "Added YES Securities brokerage fees/service; corrected September group-source URL to an actual YES Bank filing.",
+      "sourceURLs": [
+        "https://www.yes.bank.in/home",
+        "https://www.yes.bank.in/business-banking",
+        "https://www.yes.bank.in/sites/yesbank/about-us/investors-relation/financial-information/annual-reports",
+        "https://nsearchives.nseindia.com/corporate/YESBANK_18042026135748_YBL_SE_Intimation_Outcome_BM_signed.pdf",
+        "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_BANKING_202172_17102026211804_iXBRL_WEB.html"
+      ],
+      "scope": "Major business families, recognisable brands/services and ownership/current-vs-development boundaries compared with primary company or exchange material. Selected pages and excerpts, not every report page or product variant.",
+      "limitations": "Targeted business-coverage review; not exhaustive product, subsidiary or financial re-verification.",
+      "followUp": null
+    }
+  ]
+}

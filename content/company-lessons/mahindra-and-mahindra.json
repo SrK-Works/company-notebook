@@ -17,13 +17,13 @@
     },
     {
       "title": "Lending",
-      "examples": "Group loans to vehicle and rural borrowers.",
+      "examples": "Mahindra Finance and other group lending businesses serving vehicle and rural borrowers.",
       "explanation": "A borrower receives money and repays it with interest under the agreement. The lender needs its own funding and bears the risk of late or missing repayments. This is different from selling a tractor."
     },
     {
       "title": "Other group companies and investments",
-      "examples": "Examples in the annual review include Tech Mahindra’s computer services, property development, holiday resorts and a business that stores and transports goods for other companies.",
-      "explanation": "These can earn from different jobs, such as helping a business with computer systems or moving goods. A subsidiary is a controlled company; an associate is an investment accounted for differently. A shared group name does not mean every company’s full sales belong to the parent."
+      "examples": "Tech Mahindra computer services; Mahindra Lifespaces homes; Club Mahindra holiday stays; Mahindra Logistics, which stores and moves goods.",
+      "explanation": "These are different paid jobs: maintaining software, developing homes, providing holiday stays or moving goods for businesses. Controlled companies and partly owned investments enter group accounts differently. Their shared name does not make every company’s full sales the parent’s income."
     }
   ],
   "basics": [
@@ -133,6 +133,10 @@
     [
       "FY 2025–26 integrated annual report PDF (risks and outlook)",
       "https://www.mahindra.com/sites/default/files/2026-07/Annual%20Report_SE_%20signed.pdf"
+    ],
+    [
+      "Official group business directory: finance, technology, homes, holidays and logistics",
+      "https://www.mahindra.com/our-businesses"
     ]
   ],
   "financialNotes": [
@@ -145,7 +149,7 @@
       "text": "Lending has financing costs within its own business economics. Read the remaining group-level finance costs and unallocated items in the reconciliation rather than subtracting the same cost twice."
     }
   ],
-  "checked": "11 November 2026",
+  "checked": "22 November 2026",
   "stepsTitle": "From the factory to a vehicle at work.",
   "quick": [
     {

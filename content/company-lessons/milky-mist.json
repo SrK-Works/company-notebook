@@ -1,5 +1,5 @@
 {
-  "summary": "Milky Mist buys milk from farmers and turns it into paneer, cheese, curd, ice cream, yogurt and other dairy products sold across India.",
+  "summary": "Milky Mist buys milk and turns it into paneer, cheese, curd, yogurt and ice cream. It also sells ready-to-cook foods and chocolates under brands such as Asal, SmartChef and Capella.",
   "description": "Milk spoils within days, so a dairy company must collect it, cool it and process it quickly. Milky Mist collects milk from farmers and dairy operators, cools it at chilling centres, and makes it into products with a longer shelf life and a higher price: paneer (a fresh Indian cheese), cheese, curd, ice cream, yogurt, ghee and butter. It makes most of them at a large, highly automated plant in Perundurai in Tamil Nadu, and moves them in its own vehicles to distributors, who supply shops across India. Its shares began trading on the exchanges in August 2026.",
   "money": "Milky Mist earns money when distributors and shops pay for its products. Its largest cost is raw milk, which it buys from farmers and other dairy operators and whose price changes with seasons and farm conditions. It also pays for sugar, packaging, cultures and other ingredients, factory work, transport, advertising, and the fridges and freezers it places in shops. A rise in milk prices cuts what is left from each sale unless the company can raise its own prices.",
   "customers": "Distributors buy from Milky Mist and supply shops, which sell to households and restaurants. Shoppers see the product on a shelf or in a freezer, so the shop is where the choice is made, not Milky Mist’s own outlet. A small part of its sales goes to customers outside India.",
@@ -30,6 +30,11 @@
       "title": "High-protein dairy",
       "examples": "Greek yogurt, skyr and cheese and paneer that the company describes as high-protein.",
       "explanation": "Greek yogurt and skyr are thick yogurts made by straining off liquid. The company markets them as high-protein products. This notebook does not assess any health claim; the point to check is whether these products sell well and earn a good margin."
+    },
+    {
+      "title": "Foods beyond dairy",
+      "examples": "Asal ready foods, SmartChef frozen snacks, Capella chocolates and Misty Lite spreads.",
+      "explanation": "These add foods for convenient cooking and snacking beside the dairy range. They need ingredients, packaging, shop distribution and, for frozen foods, freezers. A wider range does not show that each brand is profitable."
     }
   ],
   "basics": [
@@ -155,6 +160,14 @@
     [
       "NSE circular announcing the listing · 17 August 2026",
       "https://nsearchives.nseindia.com/content/circulars/CML75775.pdf"
+    ],
+    [
+      "Milky Mist official products and brands",
+      "https://www.milkymist.com/products"
+    ],
+    [
+      "Milky Mist company history and portfolio",
+      "https://www.milkymist.com/about-us"
     ]
   ],
   "financialNotes": [
@@ -163,12 +176,12 @@
       "text": "Compare sales growth with the cost of milk and the profit left after it. In the year to 31 March 2026 Milky Mist’s sales were ₹3,138 crore and its profit after tax was ₹127 crore (consolidated, meaning the company and its subsidiary together, as restated from audited accounts in its share-offer document). Raw milk alone cost ₹1,539 crore. Part of the profit came from a one-off ₹30.5 crore tax credit for minimum alternate tax (MAT) already paid. After a 2026 change in tax law, the company expects to set that tax against future tax bills. So also look at profit before tax (₹158 crore) and at how much cash goes into coolers, stock and unpaid bills."
     }
   ],
-  "checked": "31 October 2026",
+  "checked": "22 November 2026",
   "stepsTitle": "From the farm to the shop fridge.",
   "quick": [
     {
       "title": "What it does",
-      "text": "Milky Mist buys milk from farmers and makes paneer, cheese, curd, ice cream, yogurt and other dairy products sold across India."
+      "text": "It makes dairy foods from milk and also sells ready-to-cook foods, frozen snacks and chocolates."
     },
     {
       "title": "Who pays",

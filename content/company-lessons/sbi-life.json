@@ -8,7 +8,7 @@
     {
       "title": "Protection plans",
       "examples": "Cover that pays a lump sum to the family if the insured person dies.",
-      "explanation": "The customer pays a premium and receives nothing if nothing happens. The cover is for peace of mind about the family's income. Some plans offer lower premiums to non-smokers."
+      "explanation": "A term plan mainly pays if the insured person dies during the covered period. Some products return premiums under specified conditions, so read the actual policy rather than assuming every protection plan pays nothing on survival."
     },
     {
       "title": "Savings plans",
@@ -23,7 +23,7 @@
     {
       "title": "Retirement and annuity plans",
       "examples": "Plans that turn savings into a lifetime income.",
-      "explanation": "An annuity is a regular payment, usually monthly, for the rest of a person's life. The customer pays in during working years and receives the income after retiring."
+      "explanation": "An annuity turns money paid to the insurer into regular income under the contract. Some start soon after an upfront payment; others start later. A retirement savings plan and an immediate annuity therefore do not collect and pay money on the same timetable."
     },
     {
       "title": "Group plans",
@@ -142,6 +142,10 @@
     [
       "NSE Indices Limited, NIFTY 50 constituent list (SBI Life, symbol SBILIFE)",
       "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv"
+    ],
+    [
+      "Current life, term and retirement products",
+      "https://www.sbilife.co.in/?hl=en_IN"
     ]
   ],
   "financialNotes": [
@@ -197,7 +201,7 @@
       "text": "A policy earns its keep only if the customer keeps paying. The report says lower renewal rates reduce premium inflows and long-term profit, and it gives about 85-87% of policies still paid after 13 months and 58-60% after 61 months."
     }
   ],
-  "checked": "14 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "A customer pays for life cover that can pay their family if they die.",
   "financialCue": "Include investment income when reading the Total income column."
 }

@@ -1,5 +1,5 @@
 {
-  "summary": "HBL Engineering makes backup batteries for equipment such as rail signals and communications systems. It also makes train control equipment, including Kavach train protection.",
+  "summary": "HBL makes batteries and electronics for railways, industry and defence. It supplies Kavach train-protection equipment, specialised defence batteries and electronic fuzes, and electric-drive equipment for trucks.",
   "description": "A rail signal or communications site still needs power if the main supply cuts out. HBL makes batteries that can step in. It also sells train electronics that help railway staff monitor movements or help a train slow or stop when it is moving unsafely. These are separate jobs with different contracts.",
   "money": "Railway buyers and industrial customers pay for delivered batteries, electronics and related work. HBL buys materials and electronic parts and pays workers, engineers and testers. A railway installation may need on-site checks before it reaches a stage the company can bill for.",
   "customers": "Indian Railways and other transport buyers order train equipment and batteries. Communications companies and other industrial buyers need batteries for their own equipment. Aircraft and defence customers buy specialised batteries.",
@@ -39,9 +39,14 @@
       "explanation": "Screens help staff see movements. Recorders keep readings so faults can be investigated later."
     },
     {
-      "title": "Specialised power",
-      "examples": "Aircraft batteries and banks of batteries fitted into containers.",
-      "explanation": "Buyers need batteries designed around the equipment, available space and required level of power."
+      "title": "Defence batteries and electronic fuzes",
+      "examples": "Batteries for aircraft and other defence equipment; electronic fuzes.",
+      "explanation": "A fuze is the device that triggers ammunition. Some HBL fuzes have started selling while other types still need approval. This is separate from its railway-protection business."
+    },
+    {
+      "title": "Electric-drive equipment",
+      "examples": "Motors, batteries and control electronics for heavy trucks.",
+      "explanation": "The motor turns electrical energy into movement. HBL supplies the parts that power and control the drive; this does not make it the seller of the whole truck."
     }
   ],
   "basics": [
@@ -202,5 +207,5 @@
   ],
   "financialCue": "Compare battery demand with railway deliveries using the segment figures, then check the annual note on unusual costs.",
   "photoCaption": "The cards show where industrial batteries and railway electronics are put to work.",
-  "checked": "18 November 2026"
+  "checked": "22 November 2026"
 }

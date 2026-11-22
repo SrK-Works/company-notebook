@@ -12,8 +12,8 @@
     },
     {
       "title": "Connectivity products for data centres",
-      "examples": "Cable assemblies, connectors, patch panels and splitters.",
-      "explanation": "A data centre is a building full of computers. Thousands of fibre links inside it must be connected, organised and protected. Hyperscalers building new data centres need large numbers of these parts, which is why HFCL has approved building a dedicated factory for them."
+      "examples": "OptiQ AI optical cables, connectors, cable assemblies and patch panels.",
+      "explanation": "A data centre is a building full of computers. Thousands of fibre links inside it must be connected, organised and protected. Hyperscalers building new data centres need large numbers of these parts, which is why HFCL has approved building a dedicated factory for them. OptiQ AI is the name for its optical-connection products, not a separate artificial-intelligence software service."
     },
     {
       "title": "Telecom equipment",
@@ -154,6 +154,10 @@
     [
       "HFCL company website",
       "https://hfcl.com/"
+    ],
+    [
+      "HFCL introduces the OptiQ AI optical-connectivity brand, 8 July 2026",
+      "https://www.hfcl.com/insights/news/press-release---hfcl-introduces-the-optiq-ai-tm-brand-for-its-end-to-end-optical-connectivity-portfolio"
     ]
   ],
   "financialNotes": [
@@ -162,7 +166,7 @@
       "text": "Compare revenue with operating profit, then look at cash from operations, bills not yet paid and spending on new factories. In the year to 31 March 2026 the group’s revenue was ₹4,949 crore and its profit after tax was ₹329 crore (consolidated, meaning HFCL and its subsidiaries together; audited). Making telecom products such as fibre cable earned a segment profit of ₹764 crore before interest and tax, while network-building contracts made a loss of ₹113 crore, so check which business each growth figure comes from."
     }
   ],
-  "checked": "31 October 2026",
+  "checked": "22 November 2026",
   "stepsTitle": "From an order to a delivered cable.",
   "quick": [
     {

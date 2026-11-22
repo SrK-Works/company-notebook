@@ -1,7 +1,7 @@
 {
-  "summary": "Chola lends money for trucks, cars, homes and business needs. It also lends against property or gold jewellery and offers some personal loans.",
+  "summary": "Chola mainly lends for vehicles, homes and business needs, including loans against property or gold. Its subsidiaries also help shops collect payments, run vehicle fleets and arrange investments.",
   "description": "Imagine an owner-driver who needs a truck to earn from carrying goods but cannot pay the full price today. Chola checks the borrower and vehicle, makes the loan if approved, then collects repayments under the agreement. It does similar work for other kinds of vehicles, homes and businesses, with different checks for each.",
-  "money": "Chola mainly earns interest on loans and also reports fee and commission income. The original sum recovered from a borrower is money lent out coming back, not interest income. Chola has to pay for its own funding, employees, branches, collections and losses when borrowers do not pay. The full instalment is not profit.",
+  "money": "Chola mainly earns interest on loans and also reports fee and commission income. The original sum recovered from a borrower is money lent out coming back, not interest income. Chola has to pay for its own funding, employees, branches, collections and losses when borrowers do not pay. The full instalment is not profit. Subsidiaries also provide payment, investment and fleet services. A shop’s customer payment passing through Payswiff is not all income for Chola.",
   "customers": "Drivers and fleet owners, households, property owners, gold borrowers and small businesses pay under their loan agreements. A vehicle dealer may introduce a borrower, but the borrower owes the instalments.",
   "drivers": "How much interest it earns compared with the interest it pays, whether borrowers repay, and how much it costs to check, serve and collect each type of loan.",
   "quick": [
@@ -49,9 +49,9 @@
       "explanation": "Chola checks the gold and holds it as security until repayment under the agreement. Security is an asset that can help the lender recover money if the borrower fails to repay."
     },
     {
-      "title": "Share trading through a subsidiary",
-      "examples": "Cholamandalam Securities, a company controlled by the lender.",
-      "explanation": "A broker helps a customer place trades and can earn transaction or service fees. This is a different service from lending to a truck buyer."
+      "title": "Other services through subsidiaries",
+      "examples": "Payswiff payment acceptance, Chola Securities and Cholamandalam Logistics.",
+      "explanation": "Payswiff helps shops and websites collect payments through card machines and online checkout. Chola Securities arranges investments and trades. The vehicle-service subsidiary runs fleets and transport services. These jobs have their own fees and costs, separate from lending to a truck buyer."
     }
   ],
   "basics": [
@@ -210,7 +210,7 @@
       "text": "Chola groups gold, personal and several business loans under Others. The table does not show each product’s profit. The separate Unallocable row holds income and costs Chola does not assign to a category."
     }
   ],
-  "checked": "15 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "Truck buyers can borrow from Chola and repay it in instalments with interest.",
   "financialCue": "Compare Vehicle Finance with Loan against Property, which uses property to secure borrowing."
 }

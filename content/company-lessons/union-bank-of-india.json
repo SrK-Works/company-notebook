@@ -47,6 +47,11 @@
       "title": "Investing and managing cash",
       "examples": "The bank’s Treasury Operations reporting line.",
       "explanation": "Treasury is the team that manages the bank’s stocks of cash and investments. For example, it can hold government bonds, which are loans to the government that generally pay interest. It also plans for how much money the bank needs ready for customer withdrawals and payments."
+    },
+    {
+      "title": "Investment funds and life insurance",
+      "examples": "Union Mutual Fund through Union Asset Management Company; Star Union Dai-ichi Life, a joint venture.",
+      "explanation": "The fund business manages pooled investments for a fee. The insurer sells life cover in exchange for premiums. These are separate group businesses with their own costs; money investors put into a fund is not bank revenue."
     }
   ],
   "basics": [
@@ -201,6 +206,14 @@
     [
       "Audited consolidated FY 2025–26 results · 23 April 2026",
       "https://www.unionbankofindia.bank.in/pdf/financial-result-april-2026.pdf"
+    ],
+    [
+      "September 2026 regulatory group disclosure",
+      "https://www.unionbankofindia.bank.in/pdf/disclosure-sep-2026.pdf"
+    ],
+    [
+      "Union Bank subsidiaries and joint ventures",
+      "https://www.unionbankofindia.bank.in/en/common/subsidiaries-and-joint-ventures"
     ]
   ],
   "financialNotes": [
@@ -213,7 +226,7 @@
       "text": "The published segments combine many products. Retail Banking also contains the reported Digital Banking subcategory. An increase in Retail Banking result does not reveal how much a particular home loan, savings account or app earned."
     }
   ],
-  "checked": "15 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "People deposit money in savings accounts and the bank pays interest on those balances.",
   "financialCue": "Compare Retail Banking, which serves individuals, with Corporate Banking, which serves large businesses."
 }

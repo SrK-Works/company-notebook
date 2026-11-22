@@ -1,5 +1,5 @@
 {
-  "summary": "Godrej Consumer Products makes everyday home and personal care items: mosquito repellents, air fresheners, soaps, body wash, hair colour, incense sticks and detergent. It sells them in India, Indonesia, Africa and other markets.",
+  "summary": "Godrej Consumer Products sells mosquito repellents, soaps, hair products, air fresheners, fragrances and household cleaners. Its subsidiaries also sell hair extensions in Africa and Ninja pet food in Tamil Nadu.",
   "description": "Godrej Consumer Products (GCPL) makes things that people buy again and again. For the home it makes mosquito repellents such as liquid vaporisers (a plug-in device that slowly releases repellent from a bottle), sprays and incense sticks, plus room fresheners and liquid detergent. For the body it makes soaps, body wash and hair colour. It runs five manufacturing clusters across nine countries. India is its largest market, and the report says 39 percent of its revenue in 2025-26 came from international businesses.",
   "money": "GCPL earns money by selling packaged goods to distributors, wholesalers, large store chains and online platforms, which pass them on to households. Its main costs are raw materials (the report names palm fatty acid distillate (PFAD), a by-product of palm oil refining, and materials linked to the price of crude oil), packaging, factories, advertising to keep its brands known, and the sales and delivery network. The shelf price a household pays is not GCPL's revenue, and revenue is not profit.",
   "customers": "Households use the products, but the buyers who pay GCPL directly are distributors, wholesalers, store chains, online and quick-delivery platforms and, in some African markets, salons. The report says online and quick delivery apps were the fastest-growing channel in India. In Indonesia, small neighbourhood shops did best.",
@@ -16,19 +16,24 @@
       "explanation": "Air care means products that scent a room. The report says Aer reached more households over four years and that Aer Power Pocket is being taken from India to Indonesia, Bangladesh, the Middle East and Latin America."
     },
     {
-      "title": "Soap and body wash",
-      "examples": "Godrej No.1 soap and Cinthol foam body wash.",
-      "explanation": "The company's letter to shareholders says it began as a soap for India made from vegetable oils instead of animal fat. The report says a sandalwood-scented Cinthol foam body wash was launched this year."
+      "title": "Soap, body wash, fragrances and sexual wellness",
+      "examples": "Godrej No.1, Cinthol, Park Avenue fragrances and KamaSutra condoms and lubricants.",
+      "explanation": "These are packs bought for personal care and sold through shops and other retail channels. Park Avenue here means consumer products, not the clothing business. KamaSutra is part of GCPL’s consumer-products portfolio."
     },
     {
-      "title": "Hair colour",
-      "examples": "Godrej Expert hair colour in a cream, a black henna powder, and a shampoo form.",
-      "explanation": "The report says hair colour is one of the categories where few people yet use the product, so there is room to grow. A shampoo-style colour first sold in India has been launched in Indonesia."
+      "title": "Hair colour, care and extensions",
+      "examples": "Godrej Expert colour, Darling hair extensions and Mega Growth hair care.",
+      "explanation": "Colour changes hair colour; extensions add strands to a hairstyle. Darling and Mega Growth serve African markets, so this is broader than selling hair dye in India."
     },
     {
       "title": "Detergent, toilet cleaner and baby wipes",
       "examples": "Godrej Fab liquid detergent, Godrej Spic toilet cleaner and baby wipes in Indonesia.",
       "explanation": "These are newer or smaller lines. The report says GCPL entered the toilet cleaner category in India this year, and that its Indonesian business gained market share in baby wipes."
+    },
+    {
+      "title": "Pet food through a subsidiary",
+      "examples": "Godrej Ninja dog food and a cat-food range launched in Tamil Nadu.",
+      "explanation": "Godrej Pet Care, a GCPL subsidiary, sells packaged food for pet owners. It began in Tamil Nadu; do not assume a national rollout or confuse this business with all of Godrej Agrovet’s animal feed."
     }
   ],
   "basics": [
@@ -166,6 +171,14 @@
     [
       "Godrej India and SAARC website",
       "https://www.godrejindiasaarc.com/"
+    ],
+    [
+      "GCPL full annual report FY26: African hair business",
+      "https://www.godrejcp.com/uploads/336612_Godrej_Consumer_AR_2025_26_Full_File_High2_1_67ee1af55b.pdf"
+    ],
+    [
+      "GCPL latest company releases including September 2026 Ninja cat food launch",
+      "https://www.godrejcp.com/media/press-releases"
     ]
   ],
   "financialNotes": [
@@ -221,45 +234,7 @@
       "text": "The report says Africa's profit margin absorbed higher above-the-line investments, meaning advertising and brand spending. Holding a brand's place on the shelf can reduce short-term profit."
     }
   ],
-  "checked": "14 November 2026",
-  "products": [
-    [
-      "Liquid vaporisers",
-      "Plug-in mosquito repellent (Goodknight)"
-    ],
-    [
-      "Insect sprays",
-      "Spray against mosquitoes and insects (HIT)"
-    ],
-    [
-      "Incense sticks",
-      "Mosquito-repellent incense sticks (Goodknight agarbatti)"
-    ],
-    [
-      "Air fresheners",
-      "Fresheners that scent a room (Aer)"
-    ],
-    [
-      "Soaps",
-      "Bathing soap bars (Godrej No.1)"
-    ],
-    [
-      "Foam body wash",
-      "Foaming body wash in a pump bottle (Cinthol)"
-    ],
-    [
-      "Hair colour",
-      "Hair colour cream, powder and shampoo form (Godrej Expert)"
-    ],
-    [
-      "Liquid detergent",
-      "Liquid laundry detergent (Godrej Fab)"
-    ],
-    [
-      "Baby wipes",
-      "Wet wipes sold in Indonesia"
-    ]
-  ],
+  "checked": "22 November 2026",
   "photoCaption": "Shops buy refills for plug-in mosquito repellents like this one and sell them to households.",
   "financialCue": "Compare India and Indonesia using the result column, before shared costs and tax."
 }

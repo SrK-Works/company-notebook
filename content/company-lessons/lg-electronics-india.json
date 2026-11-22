@@ -42,6 +42,16 @@
       "title": "Screens for computers and businesses",
       "examples": "Monitors and commercial displays.",
       "explanation": "A monitor shows what a computer sends it. Business display equipment can show information or advertising in a public space."
+    },
+    {
+      "title": "Kitchen and drinking-water appliances",
+      "examples": "Microwave ovens and water purifiers.",
+      "explanation": "Shoppers pay for appliances that heat food or filter drinking water. Filters, repairs and other after-sales work have their own terms."
+    },
+    {
+      "title": "Parts used in cooling equipment",
+      "examples": "Compressors sold by LG Electronics India.",
+      "explanation": "A compressor moves refrigerant, the fluid that carries heat in a cooling system. Selling this component is different from selling a finished refrigerator or air conditioner."
     }
   ],
   "basics": [
@@ -188,6 +198,6 @@
       "text": "The two disclosed division results come before interest, head office and other unallocated costs, and tax. Read the company’s profit after tax separately."
     }
   ],
-  "checked": "18 November 2026",
+  "checked": "22 November 2026",
   "financialCue": "Compare division sales and segment results first. Use the reconciliation to see how company costs reduce the sum of those results."
 }

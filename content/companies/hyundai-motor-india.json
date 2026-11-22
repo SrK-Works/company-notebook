@@ -42,6 +42,22 @@
       [
         "Prime taxi range",
         "Commercial"
+      ],
+      [
+        "Aura",
+        "Sedan with a separate boot"
+      ],
+      [
+        "Grand i10 Nios",
+        "Small hatchback passenger car"
+      ],
+      [
+        "Creta Electric",
+        "Battery-electric version of the Creta"
+      ],
+      [
+        "Ioniq 5",
+        "Battery-electric passenger car"
       ]
     ],
     "sources": [

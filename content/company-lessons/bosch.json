@@ -1,5 +1,5 @@
 {
-  "summary": "Bosch Limited makes parts that control fuel and exhaust in vehicles, sells spare parts to repair workshops, and also sells power tools and fire alarms for buildings in India.",
+  "summary": "Bosch Limited sells engine parts, vehicle repair supplies, power tools and fire alarms. Its group also supplies braking and airbag systems after buying Bosch Chassis Systems India in July 2026.",
   "description": "Bosch Limited is the listed Indian company of the German Bosch group. Most of what it sells goes into vehicles: parts that feed fuel into engines and sensors that check exhaust gas, supplied to vehicle makers (called original equipment manufacturers, or OEMs). It also sells replacement parts and engine oil to repair workshops, grinders and other power tools to tradespeople, and fire detectors and alarm panels for buildings. The report calls this a manufacturing and trading business, and it also does engineering projects, mainly for Indian vehicle makers.",
   "money": "Bosch Limited mostly earns money by selling products: parts to vehicle makers, spare parts to workshops through distributors, and tools and fire systems through dealers and system integrators (firms that fit and connect fire systems in buildings). A smaller part is fees for engineering projects, plus government grants and interest on its savings. The report lists raw materials and components, staff, factory machinery, selling and office costs and royalty payments as main costs. A customer's payment is not profit.",
   "customers": "Vehicle makers pay for parts built into new vehicles. Workshops and vehicle owners pay for replacement parts and oil. Tradespeople, contractors and other institutional buyers pay for power tools, which is the client list the report gives for that division. Building owners pay for fire systems, usually through system integrators and distributors. Other Bosch group companies, mainly Robert Bosch GmbH in Germany, buy goods that Bosch Limited exports.",
@@ -8,7 +8,7 @@
     {
       "title": "Parts for vehicle engines and exhaust",
       "examples": "Systems that feed diesel, petrol, natural gas or ethanol blends into an engine, and parts for hydrogen engines.",
-      "explanation": "The report calls this the Mobility business, and its Power Solutions division makes parts and systems for internal combustion engines running on several fuels. One example in the report is a flex-fuel injection system that can run on petrol, any petrol-ethanol mix or pure ethanol. Vehicle makers buy these parts to build into new vehicles."
+      "explanation": "The report calls this the Mobility business, and its Power Solutions division makes parts and systems for internal combustion engines running on several fuels. One example in the report is a flex-fuel injection system that can run on petrol, any petrol-ethanol mix or pure ethanol. Vehicle makers buy these parts to build into new vehicles. It also earns fees for engineering and testing work before vehicle parts enter production."
     },
     {
       "title": "Two-wheeler sensors",
@@ -31,9 +31,9 @@
       "explanation": "The Building Technologies division sells fire safety systems for metro and railway stations, airports, hospitals, schools and offices. After a May 2025 sale of other building businesses, fire safety is the only business left in this division."
     },
     {
-      "title": "Engineering projects",
-      "examples": "Engineering and testing work done for a vehicle maker before parts go into production.",
-      "explanation": "The report says income from services comes from engineering and application projects done mainly for Indian vehicle makers. Bosch is paid a fee for this work, which is separate from selling parts."
+      "title": "Braking and vehicle safety",
+      "examples": "Anti-lock braking, electronic stability control and airbag control units through Bosch Chassis Systems India.",
+      "explanation": "These parts help a vehicle brake without its wheels locking, manage a skid, or trigger an airbag. Vehicle manufacturers buy and fit them. Bosch Limited completed buying this company on 1 July 2026; this extends the listed group beyond engine-related parts."
     }
   ],
   "basics": [
@@ -143,6 +143,18 @@
     [
       "Bosch Limited annual report page",
       "https://www.bosch.in/our-company/annual-report/"
+    ],
+    [
+      "Subsidiary accounts: holding company changed to Bosch Limited on 1 July 2026",
+      "https://www.bosch.in/media/our_company/shareholder_information/2026/subsidiary_company_bosch_chassis_systems_india_private_limited.pdf"
+    ],
+    [
+      "November 2026 presentation: current chassis subsidiary",
+      "https://nsearchives.nseindia.com/corporate/BOSCHLTD2025_06112026144322_L2SEQ2FY202627Presentation.pdf"
+    ],
+    [
+      "Safety and braking portfolio of the acquired business",
+      "https://www.bosch.in/media/our_company/shareholder_information/2026/l2sepostalballotnotice080426.pdf"
     ]
   ],
   "financialNotes": [
@@ -198,41 +210,7 @@
       "text": "The report says depreciation, the yearly write-off of machinery cost, rose because of investment in plant and machinery for new products and more capacity. These costs continue even if sales slow."
     }
   ],
-  "checked": "14 November 2026",
-  "products": [
-    [
-      "Engine fuel systems",
-      "Parts that control how fuel enters a vehicle engine"
-    ],
-    [
-      "Two-wheeler exhaust sensors",
-      "Sensors that check the exhaust gas of motorcycles and scooters"
-    ],
-    [
-      "Spare parts for repair shops",
-      "Replacement parts, engine oil and tools for vehicle workshops"
-    ],
-    [
-      "Power tools",
-      "Grinders, cutters and other tools for tradespeople and industry"
-    ],
-    [
-      "Power tool accessories",
-      "Add-ons sold for use with power tools"
-    ],
-    [
-      "Fire safety systems",
-      "Detectors, alarm panels and design tools for buildings"
-    ],
-    [
-      "Engineering projects for vehicle makers",
-      "Engineering and testing work done for Indian vehicle makers"
-    ],
-    [
-      "Hydrogen and electric vehicle systems",
-      "Battery packs, battery software and hydrogen-engine development"
-    ]
-  ],
+  "checked": "22 November 2026",
   "photoCaption": "A part like this sprays a controlled amount of fuel into a vehicle’s engine.",
   "financialCue": "Find engine parts under Automotive Products and compare the result with Consumer Goods."
 }

@@ -1,5 +1,5 @@
 {
-  "summary": "Torrent Pharma makes and sells medicines, mostly branded tablets for long-term conditions in India and Brazil, and lower-priced generic copies in the US and Germany. In 2026 it took control of J.B. Chemicals & Pharmaceuticals.",
+  "summary": "Torrent Pharma makes and sells medicines in India and abroad, including branded prescriptions, generic copies, consumer health products and lozenges made for others. J.B. Chemicals merged into it in July 2026.",
   "description": "Torrent Pharmaceuticals Limited makes finished medicines, called formulations, such as tablets, and sells them in two ways. Its branded business is about three-quarters of revenue. It sells branded generics, which are copies of medicines whose patents have ended, sold under its own brand names, mainly for heart, brain and nerve, stomach, skin, pain and diabetes conditions, and doctors choose them for patients. In its generics business it sells lower-priced copies of medicines whose patents have ended, mainly in the United States and Germany. In January 2026 it took control of another Indian drug company, J.B. Chemicals & Pharmaceuticals Limited.",
   "money": "Torrent earns money by selling medicines. Branded medicines are sold through a sales team of medical representatives who visit doctors, and through distributors and chemists. Generic medicines are sold in the US and Germany, and the report says the German market runs on tenders. Typically, a tender is a bidding round in which a buyer picks among offers, often on price. It also earns fees from making lozenges for other companies. Its costs include making medicines, research and regulatory filings, and its large sales team. A customer's payment is not profit.",
   "customers": "Doctors choose which branded medicine to prescribe, but patients pay for it at a chemist, which distributors supply. In generics the buyers are wholesalers and pharmacy chains, and in Germany those who run tenders. Other companies pay it to make lozenges. The report says the largest markets are India, Brazil, Germany and the United States.",
@@ -22,7 +22,7 @@
     },
     {
       "title": "Consumer health",
-      "examples": "Health products, including nutrition supplements, sold in online shops and chemists.",
+      "examples": "Shelcal supplements, Unienzyme digestive products and Tedibar baby skin-care products.",
       "explanation": "The report calls this its Consumer Health business. It sells through online shops, quick-delivery apps, large pharmacy chains and about 75,000 chemist outlets."
     },
     {
@@ -77,8 +77,8 @@
       "text": "The report says it also adds to its range by in-licensing. In general, in-licensing means buying the right to sell a medicine another company developed; this is general knowledge, not a statement from the report. Examples it names are two stomach and gut medicines launched in India."
     },
     {
-      "title": "Group structure",
-      "text": "The report says it had 18 subsidiaries at 31 March 2026, three of them step-down, meaning owned through another subsidiary. They include JB Pharma, which the group does not yet own outright, so reading group numbers needs care."
+      "title": "J.B. Chemicals is now merged, not merely part-owned",
+      "text": "Torrent first took control of J.B. Chemicals in January 2026. The legal merger became effective on 8 July 2026. Its medicine and contract-lozenge businesses continue inside Torrent; the old company’s legal dissolution does not mean its factories or products closed."
     }
   ],
   "watch": [
@@ -142,6 +142,14 @@
     [
       "Torrent Pharmaceuticals annual reports page",
       "https://www.torrentpharma.com/investors/financial-info/annual-reports/"
+    ],
+    [
+      "Current consumer brands",
+      "https://www.torrentpharma.com/ourproducts/our-brands"
+    ],
+    [
+      "October 2026 results: completed JB Pharma merger",
+      "https://nsearchives.nseindia.com/corporate/TORNTPHARM_23102026192412_Results.pdf"
     ]
   ],
   "financialNotes": [
@@ -197,41 +205,7 @@
       "text": "The report says acquisition and merger costs are shown as an exceptional item, and results include extra depreciation and amortisation on the value of acquired assets, which lowers reported profit."
     }
   ],
-  "checked": "14 November 2026",
-  "products": [
-    [
-      "Heart medicines",
-      "Branded medicines for blood pressure, cholesterol and heart failure"
-    ],
-    [
-      "Brain and nerve medicines",
-      "Medicines for conditions such as depression and epilepsy"
-    ],
-    [
-      "Stomach and digestion medicines",
-      "Medicines for stomach and gut conditions"
-    ],
-    [
-      "Skin medicines",
-      "Creams and other medicines for skin conditions"
-    ],
-    [
-      "Pain relief",
-      "Medicines for pain management"
-    ],
-    [
-      "Diabetes medicines",
-      "Tablets that help control blood sugar"
-    ],
-    [
-      "Generics for the US and Germany",
-      "Lower-priced copies of medicines whose patents have ended"
-    ],
-    [
-      "Medicated lozenges",
-      "Lozenges made for other companies’ brands"
-    ]
-  ],
+  "checked": "22 November 2026",
   "photoCaption": "Patients buy Torrent’s heart medicines from pharmacies that stock them.",
   "financialCue": "The group figures include J.B. Chemicals only from the date Torrent bought it."
 }

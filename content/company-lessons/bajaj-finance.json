@@ -26,9 +26,9 @@
       "explanation": "Branch staff meet borrowers in central village locations to give and collect loans. Small, frequent repayments make these loans work for people outside the formal banking system."
     },
     {
-      "title": "Fixed deposits and partner services",
-      "examples": "A fixed deposit for a fixed period, or life, health and general insurance sold alongside a loan.",
-      "explanation": "Fixed deposits are money customers lend to Bajaj Finance at a set rate. Insurance is sold for partner insurers, which pay Bajaj Finance a commission."
+      "title": "Deposits, partner insurance and share trading",
+      "examples": "Fixed deposits, insurance sold for partners, and Bajaj Broking through Bajaj Financial Securities.",
+      "explanation": "Fixed deposits are money customers lend to Bajaj Finance at a set rate. Insurance is sold for partner insurers, which pay Bajaj Finance a commission. Its broking subsidiary lets customers trade shares and hold them electronically, earning fees for those services."
     }
   ],
   "basics": [
@@ -146,6 +146,10 @@
     [
       "Reserve Bank of India: frequently asked questions on NBFCs",
       "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=92"
+    ],
+    [
+      "Bajaj Finance FY26 chairman’s letter: Bajaj Broking subsidiary",
+      "https://www.bajajfinserv.in/finance-digital-annual-report-fy26/chairmens-letter.html"
     ]
   ],
   "financialNotes": [
@@ -205,7 +209,7 @@
       "text": "The annual report lists geopolitical and economic risks that can raise funding costs, cut demand for loans and hurt borrowers’ repayments."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "At branches like this, customers can apply for a loan or open a fixed deposit.",
   "financialCue": "Start with total income, then find what remains for owners after costs and tax."
 }

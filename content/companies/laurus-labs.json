@@ -38,6 +38,14 @@
       [
         "What a finished tablet looks like",
         "A finished medicine comes in a form such as a tablet that a patient can take"
+      ],
+      [
+        "Animal-health and agricultural chemical manufacturing",
+        "Customer-ordered chemicals for use in animal-health and crop products."
+      ],
+      [
+        "ImmunoACT cell therapy · part-owned associate",
+        "Treatments made by modifying a patient’s immune cells for certain cancers."
       ]
     ],
     "sources": [],
@@ -51,7 +59,8 @@
       "Laurus Bio",
       "generic medicines",
       "medicine ingredients",
-      "contract drug manufacturing"
+      "contract drug manufacturing",
+      "ImmunoACT"
     ]
   },
   "offerings": [

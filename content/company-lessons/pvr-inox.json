@@ -98,6 +98,10 @@
     {
       "title": "The packaged popcorn sale is separate from snacks at the cinema",
       "text": "PVR INOX sold Zea Maize, the company behind the 4700BC packaged snack brand, in January 2026. It still sells popcorn and other food at its cinemas."
+    },
+    {
+      "title": "4700BC is now outside this group",
+      "text": "PVR INOX completed the sale of its 4700BC packaged-snack subsidiary to Marico in January 2026. Cinema food counters remain part of PVR INOX, but that former subsidiary is no longer a current group business."
     }
   ],
   "watch": [
@@ -197,6 +201,10 @@
     [
       "National Stock Exchange listing and September 2026 filing",
       "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_205849_28102026195136_iXBRL_WEB.html"
+    ],
+    [
+      "Completed sale of 4700BC subsidiary, January 2026",
+      "https://nsearchives.nseindia.com/corporate/PVR_29012026174859_PVRINOXDivestmentUpdate290126.pdf"
     ]
   ],
   "financialNotes": [
@@ -209,7 +217,7 @@
       "text": "The March 2026 statements report ongoing cinema and film business separately from the packaged snack unit the company sold. The gain on that sale appears in the discontinued business results. Cinema rent also affects the accounts through depreciation and interest, so check actual lease payments in the cash flow notes."
     }
   ],
-  "checked": "18 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "At a multiplex, each auditorium has its own screen and showtimes. The cinema can schedule different films in rooms of different sizes.",
   "financialCue": "Start with the movie exhibition and film distribution rows. Then check the note on the packaged snack business sale."
 }

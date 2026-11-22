@@ -7,8 +7,8 @@
   "groups": [
     {
       "title": "Steel for building",
-      "examples": "Tata Tiscon bars for concrete, Tata Structura hollow sections, coated roofing sheets and steel doors.",
-      "explanation": "Bars hold concrete together in houses, bridges and flyovers. Builders and contractors buy in bulk; individual home builders buy through local dealers."
+      "examples": "Tata Tiscon bars, Tata Structura tubes, Tata Pravesh doors, roofing sheets and Nest-In buildings.",
+      "explanation": "Bars hold concrete together in houses, bridges and flyovers. Builders and contractors buy in bulk; individual home builders buy through local dealers. Nest-In supplies building systems assembled from factory-made parts, including housing and toilets."
     },
     {
       "title": "Sheet steel for cars and appliances",
@@ -142,6 +142,10 @@
     [
       "Press release for the quarter ended 30 September 2026 · 7 November 2026",
       "https://www.tatasteel.com/media/26626/2qfy2027-press-release.pdf"
+    ],
+    [
+      "Tata Steel official market segments: Nest-In construction",
+      "https://www.tatasteel.com/corporate/our-value-chain/key-market-segments/"
     ]
   ],
   "financialNotes": [
@@ -201,7 +205,7 @@
       "text": "Steel plants cost a lot to build and keep running. It borrows to expand, and interest must be paid whether prices are good or bad."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "At this steelworks, Tata makes steel for customers such as builders and carmakers.",
   "financialCue": "Look for minus signs when comparing the results across regions."
 }

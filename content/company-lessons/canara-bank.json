@@ -42,6 +42,11 @@
       "title": "Paying by phone or at the shop",
       "examples": "Canara ai1 and Canara ai1 Merchant.",
       "explanation": "Individuals can handle accounts and transfers on their phones; merchants can manage money received from customers. A payment passing through the bank does not make the full payment its sales."
+    },
+    {
+      "title": "Securities, housing finance and insurance links",
+      "examples": "Canara Bank Securities; Can Fin Homes, Canara Robeco and Canara HSBC Life as associates.",
+      "explanation": "Canara Bank Securities helps customers buy and sell investments. Can Fin Homes lends for housing; Canara Robeco manages investment funds; Canara HSBC Life provides life cover. An associate is a partly owned business, not a department of the bank."
     }
   ],
   "basics": [
@@ -184,6 +189,14 @@
     [
       "Canara ai1 Merchant",
       "https://www.canarabank.bank.in/ai1-merchant-application"
+    ],
+    [
+      "Official group entities and relationships as at June 2026",
+      "https://www.canarabank.bank.in/documents/d/guest/final-sig-ned-kid"
+    ],
+    [
+      "Official business and group company directory",
+      "https://www.canarabank.bank.in/pages/about-us"
     ]
   ],
   "financialNotes": [
@@ -196,7 +209,7 @@
       "text": "When the life insurer and asset manager became associates, Canara moved to reporting its share of their earnings rather than their full income and costs. The separate rural bank disposal loss also affected the final group result."
     }
   ],
-  "checked": "15 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "A debit card lets a Canara customer spend money from their savings account.",
   "financialCue": "Find the Wholesale Banking loss, then check how much income that business brought in."
 }

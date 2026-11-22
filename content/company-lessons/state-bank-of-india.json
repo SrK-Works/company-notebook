@@ -22,8 +22,8 @@
     },
     {
       "title": "Digital access and wider group services",
-      "examples": "YONO SBI, yono Business and relevant group financial businesses.",
-      "explanation": "Apps give access to banking and other offered services. Insurance, investment management and card businesses in the wider group have their own companies and costs; the app’s activity is not their combined profit."
+      "examples": "YONO SBI, yono Business, SBI Life, SBI General, SBI Card and SBI Mutual Fund.",
+      "explanation": "YONO is a route to banking services. Separate group companies sell insurance, issue credit cards and manage investment funds. They receive premiums, card interest or fees, or fund-management fees and have their own costs. Customer money put into a fund is not all income for SBI."
     }
   ],
   "basics": [
@@ -141,6 +141,10 @@
     [
       "July–September 2026 results press release · 3 November 2026 (NSE filing)",
       "https://nsearchives.nseindia.com/corporate/SBIN_03112026135813_PressRelease.pdf"
+    ],
+    [
+      "Official subsidiary and joint-venture accounts directory",
+      "https://sbi.bank.in/web/investor-relations/disclosure-under-regulation-46/financial-statements-of-subsidiaries-associates-jvs"
     ]
   ],
   "financialNotes": [
@@ -149,7 +153,7 @@
       "text": "Use the consolidated annual column and its owners’ profit definition, including the adjustments for associates and minority shareholders. Interest earned, total income and net interest income are different measures. Deposit and loan balances are not product sales, and standalone-bank ratios should not be combined with group profit."
     }
   ],
-  "checked": "11 November 2026",
+  "checked": "22 November 2026",
   "stepsTitle": "From a deposit to a repaid loan.",
   "quick": [
     {

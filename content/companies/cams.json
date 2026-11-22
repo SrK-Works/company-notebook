@@ -38,6 +38,14 @@
       [
         "Private fund administration",
         "Maintain investor records and help prepare the fund’s accounts."
+      ],
+      [
+        "CAMSfinserv",
+        "Share financial records with institutions after the customer gives permission."
+      ],
+      [
+        "Think360.ai and Fintuple",
+        "Data analysis and software for financial businesses."
       ]
     ],
     "sources": [],
@@ -53,7 +61,10 @@
       "CAMSKRA",
       "MFCentral",
       "Computer Age Management Services",
-      "mutual fund registrar"
+      "mutual fund registrar",
+      "CAMSfinserv",
+      "Think360",
+      "Fintuple"
     ]
   },
   "offerings": [

@@ -47,6 +47,14 @@
       [
         "Containerised battery storage",
         "Battery banks fitted inside a container for larger power needs"
+      ],
+      [
+        "Electronic fuzes",
+        "Defence components that trigger ammunition; approval status differs by type."
+      ],
+      [
+        "Electric truck drive equipment",
+        "Motors, batteries and vehicle-control electronics."
       ]
     ]
   },

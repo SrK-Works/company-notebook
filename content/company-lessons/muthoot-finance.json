@@ -42,6 +42,11 @@
       "title": "Services that do not require a gold loan",
       "examples": "Insurance broking and money transfer.",
       "explanation": "An insurance broker helps customers arrange cover from an insurer; the insurer provides the cover. Money transfer is a service for moving someone’s money to a recipient. The money being moved is not itself a fee earned."
+    },
+    {
+      "title": "Lending in Sri Lanka",
+      "examples": "Asia Asset Finance, a Sri Lankan lending subsidiary.",
+      "explanation": "This company lends in Sri Lanka under its own local rules and funding arrangements. It extends Muthoot’s business beyond Indian gold-loan branches; it is not every business using the wider Muthoot family name."
     }
   ],
   "basics": [
@@ -187,6 +192,10 @@
     [
       "National Stock Exchange listing",
       "https://www.nseindia.com/get-quotes/equity?symbol=MUTHOOTFIN"
+    ],
+    [
+      "October 2026 consolidated results and current subsidiaries",
+      "https://cdn.muthootfinance.com/sites/default/files/files/2026-10/MFIN_BM%20Outcome%20Cover_Final-sd%20%281%29.pdf"
     ]
   ],
   "financialNotes": [
@@ -195,7 +204,7 @@
       "text": "The combined accounts cover Muthoot Finance and the companies it controls. Most of the income is interest earned on loans. The company still has to pay to borrow money, run branches and allow for loans it may not recover. The staff costs include a one-time charge because new labour rules changed which pay counts as wages. Group profit after tax includes the share of outside owners in controlled companies. The filing reports one financing business for accounting purposes, so it does not tell us how much profit each loan type made."
     }
   ],
-  "checked": "15 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "Customers leave jewellery like this with Muthoot Finance and pay interest on the loan.",
   "financialCue": "Start with Total income, then find the cost of raising money to lend."
 }

@@ -26,9 +26,9 @@
       "explanation": "Group companies earn a fee on each share trade, a yearly fee for managing fund investors’ money and fees for advising companies. These fees rise and fall with how busy the stock market is."
     },
     {
-      "title": "Life insurance",
-      "examples": "A life cover policy or a savings plan from Kotak Mahindra Life Insurance.",
-      "explanation": "The insurer collects regular payments called premiums, invests them and pays out when a policy holder dies or a plan matures. Its profit depends on how many policies stay in force and how many claims arise."
+      "title": "Life cover and a general-insurance investment",
+      "examples": "Kotak Life policies; motor, health and home cover from Zurich Kotak General Insurance.",
+      "explanation": "Kotak Life collects premiums and pays death or savings-policy benefits. Kotak also retains a minority stake in Zurich Kotak General Insurance, which covers losses such as vehicle damage and medical bills. Zurich controls that insurer; its whole sales and profit are not the bank’s."
     }
   ],
   "basics": [
@@ -154,6 +154,10 @@
     [
       "Press release for the quarter ended 30 September 2026 · 24 October 2026",
       "https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q2/PressRelease/Q2FY27-Press-Release.pdf"
+    ],
+    [
+      "Kotak official business portfolio and Zurich partnership",
+      "https://www.kotak.bank.in/en/about-us/our-business/our-businesses-config.html"
     ]
   ],
   "financialNotes": [
@@ -213,7 +217,7 @@
       "text": "In hard times, personal loans, cards and microcredit are the first to see missed payments, because nothing is pledged against them. Kotak’s annual report describes stress in these loans across the industry in 2025–26."
     }
   ],
-  "checked": "11 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "Kotak holds money in savings accounts that customers can check and use on a phone.",
   "financialCue": "Compare Retail Banking with Corporate / Wholesale Banking, which mainly serves larger businesses."
 }

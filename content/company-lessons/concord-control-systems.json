@@ -42,6 +42,16 @@
       "title": "Monitoring and maintenance",
       "examples": "Data loggers and remote fault monitoring.",
       "explanation": "Recorders store what happened so maintenance workers can investigate readings and decide which equipment to check."
+    },
+    {
+      "title": "Train protection through a part-owned company",
+      "examples": "Kavach equipment supplied through associate Progota India.",
+      "explanation": "Kavach helps intervene when a train passes a stop indication or exceeds a safe speed. Progota is part-owned by Concord. Its orders and sales should not all be counted as Concord’s own revenue."
+    },
+    {
+      "title": "Flexible circuit boards",
+      "examples": "Fusion Electronics, a controlled subsidiary.",
+      "explanation": "These thin boards carry electrical connections while fitting into tight or curved spaces. Equipment makers buy them as components."
     }
   ],
   "basics": [
@@ -83,8 +93,8 @@
       "text": "A plug is a physical item. An installed monitoring system may also need design, software, tests and after-sales support."
     },
     {
-      "title": "Some new capabilities sit in other group companies",
-      "text": "The annual report describes investments in businesses that add equipment and software. Check the ownership before treating their sales as Concord’s."
+      "title": "Ownership and mergers change the business boundary",
+      "text": "Advanced Rail Controls merged into Concord in May 2026, bringing locomotive controls into the company itself. Fusion Electronics is a controlled subsidiary. Progota and Concord Lab to Market are part-owned associates, whose sales are treated differently in group accounts."
     }
   ],
   "watch": [
@@ -176,6 +186,14 @@
     [
       "Revised FY 2025–26 annual report filed with BSE",
       "https://cdn.financialreports.eu/financialreports/media/filings/59741/2026/RNS/59741_rns_2026-09-15_935dbde3-459f-4b1a-8539-066dd953aa70.pdf"
+    ],
+    [
+      "Subsidiaries and associates, November 2025 presentation",
+      "https://concordgroup.in/pdf/announcement/2025/nov/final%20investor%20presentation.pdf"
+    ],
+    [
+      "February 2026 Kavach order through associate Progota",
+      "https://www.concordgroup.in/pdf/announcement/2026/feb/final%20press%20release%20for%20uploading.pdf"
     ]
   ],
   "financialNotes": [
@@ -190,5 +208,5 @@
   ],
   "financialCue": "Compare cash collected with reported profit as the company turns railway orders into installed equipment.",
   "photoCaption": "The cards show the kinds of equipment used in a carriage, locomotive and along the track.",
-  "checked": "18 November 2026"
+  "checked": "22 November 2026"
 }

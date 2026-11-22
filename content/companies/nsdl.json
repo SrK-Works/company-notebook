@@ -11,7 +11,9 @@
       "SPEED-e",
       "IDeAS",
       "NSDL Payments Bank",
-      "544467"
+      "544467",
+      "NIR",
+      "PayGov"
     ],
     "sector": "Financial services",
     "initial": "NSDL",
@@ -46,6 +48,14 @@
       [
         "Savings and payment services",
         "The group’s separate payments bank processes payments and offers eligible deposit accounts."
+      ],
+      [
+        "NIR insurance records",
+        "NSDL Database Management keeps insurance policies in electronic form."
+      ],
+      [
+        "PayGov",
+        "Help government bodies collect and reconcile online payments."
       ]
     ],
     "productSource": "https://nsdl.com/investor/investor-services",

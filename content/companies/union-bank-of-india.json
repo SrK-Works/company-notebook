@@ -38,6 +38,14 @@
       [
         "Union e-biz",
         "An app to manage payments and collections for eligible businesses"
+      ],
+      [
+        "Union Mutual Fund",
+        "Investment funds managed by the bank’s fund-management subsidiary."
+      ],
+      [
+        "Star Union Dai-ichi Life",
+        "Life insurance through a part-owned joint venture."
       ]
     ],
     "sources": [
@@ -55,7 +63,10 @@
     "aliases": [
       "Union Bank",
       "UBI",
-      "Union Bank of India"
+      "Union Bank of India",
+      "Union Mutual Fund",
+      "Star Union Dai-ichi",
+      "SUD Life"
     ],
     "checked": "15 November 2026",
     "reviewed": "15 November 2026"

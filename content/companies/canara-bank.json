@@ -41,6 +41,22 @@
       [
         "Canara ai1 Merchant",
         "Help shops manage customer payments"
+      ],
+      [
+        "Canara Bank Securities",
+        "Investment trading through a subsidiary"
+      ],
+      [
+        "Can Fin Homes",
+        "Housing lender partly owned by the bank"
+      ],
+      [
+        "Canara Robeco",
+        "Investment fund manager held as an associate"
+      ],
+      [
+        "Canara HSBC Life",
+        "Life insurer held as an associate"
       ]
     ],
     "sources": [

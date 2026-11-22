@@ -38,6 +38,10 @@
       [
         "Parts kits",
         "Collect the parts needed for an assembly into one package"
+      ],
+      [
+        "SEEFAR railway obstacle detection",
+        "NIART subsidiary development work to help detect obstacles ahead of a train; commercial production not established by the September filing."
       ]
     ],
     "sources": [],
@@ -50,7 +54,9 @@
       "DCX India",
       "electronics assembly",
       "wire harness",
-      "cable assemblies"
+      "cable assemblies",
+      "NIART",
+      "SEEFAR"
     ]
   },
   "offerings": [

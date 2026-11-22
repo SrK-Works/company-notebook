@@ -42,6 +42,26 @@
       [
         "Credit cards",
         "Cards"
+      ],
+      [
+        "BOBCARD",
+        "Credit cards issued through a subsidiary"
+      ],
+      [
+        "BOBCAPS",
+        "Securities and investment-banking services"
+      ],
+      [
+        "Baroda BNP Paribas Mutual Fund",
+        "Investment funds through a joint venture"
+      ],
+      [
+        "IndiaFirst Life",
+        "Life insurance through a joint venture"
+      ],
+      [
+        "Nainital Bank",
+        "Banking through a subsidiary"
       ]
     ],
     "sources": [

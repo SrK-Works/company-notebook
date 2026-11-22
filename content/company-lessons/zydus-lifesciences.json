@@ -40,13 +40,18 @@
     },
     {
       "title": "Wellness products people see in shops",
-      "examples": "Glucon-D drink mix, Complan powder, Sugar Free sweetener and Everyuth personal care.",
-      "explanation": "These products are sold by Zydus Wellness, a separately listed company controlled by Zydus Lifesciences. Retail buyers choose and order packs based on how they expect them to sell. Display, distribution and packaging matter in a different way from a prescription medicine."
+      "examples": "Glucon-D, Complan, Sugar Free, Everyuth, Nutralite, RiteBite Max Protein and Comfort Click’s WeightWorld range.",
+      "explanation": "Zydus Wellness is a separately listed company controlled by Zydus Lifesciences. It sells packaged food, personal care and supplements, including the acquired RiteBite and Comfort Click businesses. Consumer pack sales differ from prescribing and selling medicines."
     },
     {
       "title": "Equipment for joint replacement surgery",
       "examples": "Artificial hip and knee joint components through Amplitude Surgical.",
       "explanation": "An implant is an artificial part placed in the body. The buyer orders components and associated instruments for a procedure. Zydus added this business by buying Amplitude Surgical rather than expanding the output of a tablet factory."
+    },
+    {
+      "title": "Vaccines",
+      "examples": "ZyVac MMR (measles, mumps and rubella) vaccine.",
+      "explanation": "A vaccine is given to help prepare the body against specified infections. Zydus also manufactures vaccines, alongside medicines for treating illness. Making an approved vaccine is different from a research project that has not yet reached sale."
     }
   ],
   "basics": [
@@ -193,6 +198,14 @@
     [
       "Notice confirming completion of Amplitude purchase",
       "https://www.zyduslife.com/investor/admin/uploads/21/82/Update-on-Acquisition-of-Shares-of-Amplitude-26-Oct-2025.pdf"
+    ],
+    [
+      "Official ZyVac MMR product document",
+      "https://zyduslife.com/public/pdf/SmPC%20for%20Measles%2C%20Mumps%20and%20Rubella%20Vaccine%20%28Live%29.pdf"
+    ],
+    [
+      "November 2026 Wellness product and acquired brand update",
+      "https://nsearchives.nseindia.com/corporate/ZYDUSWELL_03112026124413_SEintimationPressRelease.pdf"
     ]
   ],
   "financialNotes": [
@@ -205,7 +218,7 @@
       "text": "Zydus paid to settle a medicine patent dispute and recorded higher employee benefits owed under new wage rules. Buying and winding up businesses also added costs. The group separately recalculated future tax amounts at changed rates; this affected reported profit but was not a cash receipt. Read the split between total group profit and the part belonging to Zydus Lifesciences shareholders."
     }
   ],
-  "checked": "15 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "Wholesalers and hospitals buy finished medicines like these tablets, ready for patients to use.",
   "financialCue": "Check the sign of the result in the Medical technologies row."
 }

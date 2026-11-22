@@ -24,6 +24,11 @@
       "title": "Telecom connections",
       "examples": "Optical-fibre and related connectivity services.",
       "explanation": "Optical fibre carries data using light. The group supplies relevant connectivity services alongside its electricity-network activities. The customer contract and costs differ from those of carrying power."
+    },
+    {
+      "title": "Other power-network offerings",
+      "examples": "Smart meters, battery storage and solar-related projects listed in its business directory.",
+      "explanation": "Smart meters measure electricity use and send readings electronically. Batteries store electricity for later use; solar equipment generates it from sunlight. These are different from earning a charge for an operating power line. Check the awarded work and stage of each project rather than treating the whole directory as completed assets."
     }
   ],
   "basics": [
@@ -149,7 +154,7 @@
       "text": "Use the reporting scope and earnings definition printed with the audited figures. Transmission charges, other business income and group profit are different measures. Regulated tariff calculations and system capacity do not substitute for recognised income, operating cash or the cost of funding new projects."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "22 November 2026",
   "stepsTitle": "From a planned line to an earning one.",
   "quick": [
     {

@@ -7,8 +7,8 @@
   "groups": [
     {
       "title": "Glues for wood and the home",
-      "examples": "Fevicol white glue for furniture and Fevikwik instant glue for quick repairs.",
-      "explanation": "Pidilite's website says Fevicol, launched in 1959, is a white synthetic resin glue first made for carpenters, who then used glue made from animal fat. It says Fevikwik fixes in five seconds and is sold in hardware stores, grocers and stationery shops."
+      "examples": "Fevicol furniture glue, Fevikwik instant glue and Araldite repair adhesive.",
+      "explanation": "Carpenters use Fevicol to join furniture; Fevikwik is a quick-setting glue for small fixes. Araldite offers stronger repair adhesives, including types mixed from two parts before use."
     },
     {
       "title": "Sealants and repair",
@@ -26,9 +26,9 @@
       "explanation": "The website says Roff supplies adhesives and other products for fixing tiles and stone, as an alternative to cement."
     },
     {
-      "title": "Art and craft",
-      "examples": "Fevicryl paints for glass and fabric, and fabric glue for beads and lace.",
-      "explanation": "The website says Fevicryl serves hobbyists with colours and accessories. The report counts art and craft materials within the branded Consumer and Bazaar segment."
+      "title": "Craft materials and decorative finishes",
+      "examples": "Fevicryl hobby paints, Fevistik glue sticks, Fevicol MR, Haisha Paints and wood finishes.",
+      "explanation": "School and craft buyers use glue sticks and colours; home decorators use wall paint and finishes for wooden surfaces. These are products sold in packs, alongside the much better-known furniture and repair glues."
     },
     {
       "title": "Industrial adhesives, resins and pigments",
@@ -171,6 +171,10 @@
     [
       "Pidilite website, Fevicryl brand page",
       "https://www.pidilite.com/consumer-brands/fevicryl"
+    ],
+    [
+      "Current consumer brands and categories",
+      "https://www.pidilite.com/consumer-brands"
     ]
   ],
   "financialNotes": [
@@ -226,41 +230,7 @@
       "text": "The report says that in both segments there are a few medium to large companies with national reach and a large number of small regional companies, and multinationals are present in many product lines."
     }
   ],
-  "checked": "14 November 2026",
-  "products": [
-    [
-      "Wood and household glue",
-      "White glue for furniture and repairs (Fevicol)"
-    ],
-    [
-      "Instant glue",
-      "One-drop quick-setting adhesive (Fevikwik)"
-    ],
-    [
-      "Sealants and repair putty",
-      "Fix leaks and fill gaps (M-Seal)"
-    ],
-    [
-      "Waterproofing",
-      "Coatings that keep water out of roofs and walls (Dr. Fixit)"
-    ],
-    [
-      "Tile adhesive",
-      "Adhesive for fixing tiles and stone (Roff)"
-    ],
-    [
-      "Art and craft colours",
-      "Paints and glues for hobbies (Fevicryl)"
-    ],
-    [
-      "Industrial adhesives",
-      "Glue sold to factories for packaging, footwear and joinery"
-    ],
-    [
-      "Pigments",
-      "Coloured powders sold to factories"
-    ]
-  ],
+  "checked": "22 November 2026",
   "photoCaption": "Shops sell Fevicol glue to carpenters and households for building and repairing furniture.",
   "financialCue": "Find the minus sign in the Others row, then compare it with Business to Business."
 }

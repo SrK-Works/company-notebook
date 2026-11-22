@@ -16,9 +16,9 @@
       "explanation": "The payments bank holds savings accounts and lets people pay and withdraw cash through local agents. The payment company lets shops and websites accept money from customers and charges a small fee."
     },
     {
-      "title": "Insurance",
-      "examples": "Jio Insurance Broking; joint ventures with Allianz for reinsurance and general insurance.",
-      "explanation": "A broker sells other companies' policies and earns commission. Reinsurance means insurers insure part of their own risk with another company, which is the new joint venture's work."
+      "title": "Insurance broking and developing insurance ventures",
+      "examples": "Jio Insurance Broking and Allianz Jio Reinsurance; general/health insurance partnership and a proposed life-insurance partnership.",
+      "explanation": "The broker arranges other insurers’ policies for commission. A reinsurer covers part of another insurer’s risk. The general/health venture was announced subject to approvals; the life venture was proposed. Neither announcement alone proves policies are already on sale."
     },
     {
       "title": "Investing",
@@ -146,6 +146,14 @@
     [
       "NSE Indices Limited, NIFTY 50 constituent list (Jio Financial Services, symbol JIOFIN)",
       "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv"
+    ],
+    [
+      "April 2026 Allianz partnership disclosure: business and launch conditions",
+      "https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_22042026180543_JFSL.pdf"
+    ],
+    [
+      "March 2026 year-end results: reinsurance registration and proposed investment manager",
+      "https://www.jfs.in/docs/cms/assets/jfs/investor-relations/financials/quarterly-results/q4-report--2025-2026.pdf"
     ]
   ],
   "financialNotes": [
@@ -201,7 +209,7 @@
       "text": "The report says downgrades in India's sovereign credit rating could affect the group's access to funding and its terms."
     }
   ],
-  "checked": "13 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "A homebuyer can borrow from a Jio Financial Services company and repay the loan with interest.",
   "financialCue": "Start with Total income, then find interest and fees in the breakdown below."
 }

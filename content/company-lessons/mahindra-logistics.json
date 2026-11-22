@@ -1,5 +1,5 @@
 {
-  "summary": "The company stores and moves goods for other businesses. It runs warehouses, arranges trucks and overseas freight, delivers parcels and transports employees.",
+  "summary": "The company stores and moves goods for other businesses. It runs warehouses, arranges trucks and overseas freight, delivers parcels and runs Alyte cab and employee-transport services.",
   "description": "Imagine a retailer that needs a place to keep hundreds of boxes before local stores ask for them. The company can receive and count the boxes, store them, pick the right orders and arrange trucks to take them to the stores. Some customers buy just one step, such as a ride to an office or a shipment to another country.",
   "money": "Retailers, manufacturers and other businesses pay service fees for agreed tasks such as storage, trucking and picking orders. To do the work, the company pays for warehouses, workers, sorting systems and trucks or outside transport operators. It can record an earned fee before the customer pays the bill.",
   "customers": "Manufacturers pay to bring parts to factories and move finished goods out. Retailers and online sellers pay for storage and deliveries. Employers can pay for scheduled staff transport, where the passenger is the user.",
@@ -40,8 +40,8 @@
     },
     {
       "title": "Moving people",
-      "examples": "Employee transport for companies.",
-      "explanation": "An employer can arrange scheduled pickup routes so workers reach their location or shift."
+      "examples": "Alyte rides and Alyte for Enterprises employee transport.",
+      "explanation": "A passenger can book a car ride through Alyte. Employers can arrange scheduled pickup routes for staff. The service charge pays for transport; drivers, vehicles and route management cost money."
     }
   ],
   "basics": [
@@ -184,6 +184,10 @@
     [
       "September 2026 results presentation",
       "https://mahindralogistics.com/tabs/cms/files/Earnings-Presentation-Q2FY27.pdf"
+    ],
+    [
+      "Alyte cab services, formerly Meru",
+      "https://mahindralogistics.com/mobility-solutions/alyte/"
     ]
   ],
   "financialNotes": [
@@ -198,5 +202,5 @@
   ],
   "financialCue": "Compare what each service group bills with what remains after its costs, then read the group profit and its definition.",
   "photoCaption": "See the path from a warehouse to the road, the doorstep or an overseas cargo terminal.",
-  "checked": "18 November 2026"
+  "checked": "22 November 2026"
 }

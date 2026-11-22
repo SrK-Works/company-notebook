@@ -29,6 +29,11 @@
       "title": "Repair, overhaul and upgrade",
       "examples": "Repair and overhaul of aircraft, helicopters and engines, plus spares.",
       "explanation": "Defence fleets are used for decades. Customers pay HAL to inspect, repair and refit them. The report calls itself a trusted partner for ageing fleets, some more than 60 years old."
+    },
+    {
+      "title": "Space-launch structures",
+      "examples": "Light metal structures and welded tanks for launch vehicles and satellites.",
+      "explanation": "HAL’s Aerospace Division makes and joins the large metal sections and tanks used in India’s space programmes. These are components supplied for space hardware, not passenger aircraft or a service selling tickets to space."
     }
   ],
   "basics": [
@@ -138,6 +143,10 @@
     [
       "NSE Indices Limited, NIFTY Next 50 constituent list (Hindustan Aeronautics, symbol HAL)",
       "https://www.niftyindices.com/IndexConstituent/ind_niftynext50list.csv"
+    ],
+    [
+      "HAL Aerospace Division: structures and tanks for space programmes",
+      "https://hal-india.co.in/production-unit-details/aerospace-division-bangalore"
     ]
   ],
   "financialNotes": [
@@ -193,7 +202,7 @@
       "text": "The report says regular customers may move from handing HAL orders directly (nomination) to inviting bids from several makers, which would make orders harder to win."
     }
   ],
-  "checked": "14 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "India’s Ministry of Defence pays HAL for aircraft such as the Tejas illustrated here.",
   "financialCue": "Read the notes for the effect of staff pay and flood-damaged parts on profit."
 }

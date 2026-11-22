@@ -12,7 +12,7 @@
     },
     {
       "title": "Sedans and hatchbacks",
-      "examples": "Verna (sedan) and i20 (hatchback).",
+      "examples": "Verna and Aura sedans; i20 and Grand i10 Nios hatchbacks.",
       "explanation": "These are lower, lighter cars. A hatchback is shorter and has a sloping rear. A sedan has a separate boot, and the report says it was a growing share of domestic sales."
     },
     {
@@ -146,6 +146,10 @@
     [
       "NSE Indices Limited, NIFTY Next 50 constituent list (Hyundai Motor India, symbol HYUNDAI)",
       "https://www.niftyindices.com/IndexConstituent/ind_niftynext50list.csv"
+    ],
+    [
+      "Hyundai India current car catalogue",
+      "https://www.hyundai.com/in/en"
     ]
   ],
   "financialNotes": [
@@ -201,7 +205,7 @@
       "text": "The report says breaking regulations can lead to recalls, penalties or sanctions, and that rules keep changing."
     }
   ],
-  "checked": "14 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "Dealers buy cars like this Creta from Hyundai Motor India and sell them to drivers.",
   "financialCue": "Use the profit column to see what the whole group kept after costs and tax."
 }

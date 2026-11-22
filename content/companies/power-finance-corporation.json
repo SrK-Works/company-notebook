@@ -38,6 +38,10 @@
       [
         "Infrastructure and logistics loans",
         "Infrastructure"
+      ],
+      [
+        "PFC Consulting",
+        "Help power companies prepare projects and organise competitive bids."
       ]
     ],
     "sources": [
@@ -52,7 +56,8 @@
     ],
     "productSource": "https://pfcindia.co.in/ensite/DocumentRepository/ckfinder/files/Investors/Annual_Reports/PFC_AR%202025_C2C%20design_v14_06082025.PDF",
     "aliases": [
-      "Power Finance Corporation"
+      "Power Finance Corporation",
+      "PFC Consulting"
     ],
     "productNote": "Selected examples of work the company finances. The pictures illustrate what funding helps pay for; they do not show equipment manufactured or operated by this lender.",
     "checked": "15 November 2026",

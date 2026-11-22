@@ -47,6 +47,11 @@
       "title": "Water and gas meters",
       "examples": "Salil smart water meters and connected gas meters.",
       "explanation": "A water meter measures how much water flows through a pipe. A gas meter measures how much gas is used. Both can send readings remotely."
+    },
+    {
+      "title": "Building electricity networks",
+      "examples": "Substations, transmission and distribution lines, and village electricity connections.",
+      "explanation": "A substation changes voltage so electricity can be moved and used safely. Genus also takes contracts to build these sites and connect power lines for electricity companies. That requires equipment, construction workers and testing, beyond making meters."
     }
   ],
   "basics": [
@@ -227,5 +232,5 @@
   ],
   "financialCue": "Compare revenue with group profit, then see which sales the filing describes as goods, services or long project contracts.",
   "photoCaption": "A smart electricity meter measures how much electricity a property uses and sends its readings to the distributor.",
-  "checked": "18 November 2026"
+  "checked": "22 November 2026"
 }

@@ -35,13 +35,18 @@
     },
     {
       "title": "Paying for vehicles and equipment",
-      "examples": "Used car loans, work vehicle loans and consumer durable loans.",
-      "explanation": "A borrower can pay for a car, a truck or a larger household item in instalments instead of all at once."
+      "examples": "Used car, work vehicle, consumer durable, machinery and medical-equipment loans.",
+      "explanation": "A household can pay for an appliance over time. A clinic or business can finance equipment instead of paying its full price immediately. The lender earns interest, while checking that borrowers can repay."
     },
     {
       "title": "Paying for studies",
       "examples": "Education loans for eligible courses in India or abroad.",
       "explanation": "The money helps cover approved education costs. The agreed schedule sets when payments come due."
+    },
+    {
+      "title": "Financing businesses between buying and selling",
+      "examples": "Supply-chain finance and loans to other lenders.",
+      "explanation": "A supplier or dealer can borrow to bridge the wait for payment. Poonawalla also lends to finance companies. The borrower pays interest, and Poonawalla bears the risk that it cannot repay."
     }
   ],
   "basics": [
@@ -184,6 +189,10 @@
     [
       "Company education loan details",
       "https://education-loan.poonawallafincorp.com/"
+    ],
+    [
+      "May 2026 presentation and lending portfolio",
+      "https://nsearchives.nseindia.com/corporate/POONAWALLA_05052026164144_PFLInvestorPresentation05052026_1.pdf"
     ]
   ],
   "financialNotes": [
@@ -194,5 +203,5 @@
   ],
   "financialCue": "Compare interest income, funding costs and loan losses together to see what loan growth contributes.",
   "photoCaption": "These cards show the purchases and assets behind several types of loans.",
-  "checked": "18 November 2026"
+  "checked": "22 November 2026"
 }

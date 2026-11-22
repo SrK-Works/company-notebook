@@ -24,6 +24,52 @@
       "Torrent Pharmaceuticals Ltd",
       "Torrent Pharmaceuticals",
       "Torrent Pharma"
+    ],
+    "products": [
+      [
+        "Heart medicines",
+        "Branded medicines for blood pressure, cholesterol and heart failure"
+      ],
+      [
+        "Brain and nerve medicines",
+        "Medicines for conditions such as depression and epilepsy"
+      ],
+      [
+        "Stomach and digestion medicines",
+        "Medicines for stomach and gut conditions"
+      ],
+      [
+        "Skin medicines",
+        "Creams and other medicines for skin conditions"
+      ],
+      [
+        "Pain relief",
+        "Medicines for pain management"
+      ],
+      [
+        "Diabetes medicines",
+        "Tablets that help control blood sugar"
+      ],
+      [
+        "Generics for the US and Germany",
+        "Lower-priced copies of medicines whose patents have ended"
+      ],
+      [
+        "Medicated lozenges",
+        "Lozenges made for other companies’ brands"
+      ],
+      [
+        "Shelcal",
+        "Consumer-health supplement brand"
+      ],
+      [
+        "Unienzyme",
+        "Digestive-health product brand"
+      ],
+      [
+        "Tedibar",
+        "Baby skin-care brand"
+      ]
     ]
   },
   "offerings": [

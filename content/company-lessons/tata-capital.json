@@ -1,7 +1,7 @@
 {
-  "summary": "Tata Capital lends for homes, vehicles and personal needs, and helps businesses pay for stock, machinery and projects. It earns interest and some fees.",
+  "summary": "Tata Capital lends for homes, vehicles, personal needs and business purchases. It also manages investment funds, offers wealth services and distributes insurance and Tata Cards, earning interest and fees.",
   "description": "A family can borrow to buy a home, a driver to buy a vehicle, or a shop to buy stock before customers pay. Tata Capital and its lending companies check who is borrowing and how they expect to repay, then agree the loan and collect it over time. Its group runs housing loans through Tata Capital Housing Finance.",
-  "money": "Borrowers pay interest, the price for using borrowed money, and applicable fees. Tata Capital pays interest on much of the money it raises for lending. It also pays branch, staff and technology costs and records expenses for likely loan losses. Returning the original loan reduces what the borrower owes; that money is not income.",
+  "money": "Borrowers pay interest, the price for using borrowed money, and applicable fees. Tata Capital pays interest on much of the money it raises for lending. It also pays branch, staff and technology costs and records expenses for likely loan losses. Returning the original loan reduces what the borrower owes; that money is not income. Investment management and distribution also bring fees; money invested by clients is not itself the company’s income.",
   "customers": "Households, self-employed people and businesses borrow for different needs. A shop can repay from sales; a family may repay from wages. Customers pay Tata Capital or the lending company named on the loan agreement. The exact lender matters when reading group figures.",
   "drivers": "How much the company can lend at workable rates, how much it pays to borrow, whether applicants repay as expected and how expensive it is to reach customers and collect loans.",
   "quick": [
@@ -35,13 +35,23 @@
     },
     {
       "title": "Small-business loans and equipment",
-      "examples": "Business loans, finance for machinery and finance for short-term operating needs.",
-      "explanation": "A business may need to buy stock or pay suppliers before customers settle. It may need longer to repay a loan for a machine that will be used for years."
+      "examples": "Business loans, equipment finance, leasing and finance for short-term operating needs.",
+      "explanation": "A business may need to buy stock or pay suppliers before customers settle. It may need longer to repay a loan for a machine that will be used for years. Leasing lets a business pay to use an item over an agreed period instead of buying it outright."
     },
     {
       "title": "Property-backed and larger business lending",
       "examples": "Loans against property and finance for eligible business projects.",
       "explanation": "A pledged property provides backup, while financing a project can depend on future work and customer payments. Read repayment plans and what the lender can recover if that plan fails."
+    },
+    {
+      "title": "Investment and wealth services",
+      "examples": "Tata Capital Wealth and growth and healthcare private-equity funds.",
+      "explanation": "Wealth services help clients choose investments. A private-equity fund pools investor money to buy stakes in businesses, rather than lend to an individual. Managing and distributing investments is different from earning interest on a home loan."
+    },
+    {
+      "title": "Insurance and card distribution",
+      "examples": "Life, health and general insurance, and Tata Cards with SBI Cards.",
+      "explanation": "Tata Capital helps customers obtain insurance and markets Tata Cards. The insurer carries the insurance promise; the card partnership is with SBI Cards and Payments Services. These distribution services are not the same as making every policy or card loan itself."
     }
   ],
   "basics": [
@@ -183,6 +193,10 @@
     [
       "National Stock Exchange listing",
       "https://www.nseindia.com/get-quotes/equity?symbol=TATACAP"
+    ],
+    [
+      "October 2026 business overview: lending and non-lending businesses",
+      "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/financials/tcl/business-overview-october-2026.pdf"
     ]
   ],
   "financialNotes": [
@@ -191,7 +205,7 @@
       "text": "The combined accounts cover Tata Capital and the companies it controls, including its housing lender. The segment income column includes transactions between businesses in the group; the group removes those and adds interest on a tax refund to reach its total income. A segment result is earnings before the group’s tax, share of earnings from companies it significantly influences and the one-time charge for the impact of new labour rules. The bottom line after tax includes a share that belongs to outside owners of controlled companies. The figures do not show the profit of individual loan products."
     }
   ],
-  "checked": "15 November 2026",
+  "checked": "22 November 2026",
   "photoCaption": "Homebuyers borrow through Tata Capital’s housing lender and pay interest over time.",
   "financialCue": "Compare Financing Activity, which includes lending, with Investment Activity."
 }

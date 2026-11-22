@@ -42,6 +42,14 @@
       [
         "Software products sold on licence and subscription",
         "HCLSoftware"
+      ],
+      [
+        "HCL BigFix and AppScan",
+        "Managing company computers and checking software for security weaknesses"
+      ],
+      [
+        "HCL Domino",
+        "Software for workplace applications and communication"
       ]
     ],
     "sources": [
