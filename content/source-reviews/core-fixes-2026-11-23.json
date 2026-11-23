@@ -877,13 +877,13 @@
     }
   ],
   "guards": {
-    "businessMaps": "New or changed summaries, quick answers, groups or products require an up-to-date source-backed map; tests require named activities in the rendered page. Recognition-only updates can retain existing business explanations but are explicitly limited.",
+    "businessMaps": "New or changed summaries, quick answers, groups or products require an up-to-date source-backed map; tests require named activities in the rendered page. Recognition-only updates can retain existing business explanations but are explicitly limited. Business names appearing only in financial tables or source titles do not satisfy the check.",
     "legacyBaseline": "Existing unmodified profiles are grandfathered, not certified complete. The baseline must never be refreshed to bypass evidence review.",
     "renderedGuidance": "Every authored question, reason and How to check must reach its page.",
     "readingOrder": "Actual financial percentages/amounts and selected unexplained accounting acronyms are blocked from the default early reading path."
   },
   "validation": {
-    "tests": 101,
+    "tests": 102,
     "lessonErrors": 0,
     "lessonWarnings": "10 human-reviewed proper-name/legacy warnings, no new undefined accounting terms in the default flow.",
     "browser": {

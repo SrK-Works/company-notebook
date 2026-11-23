@@ -29,3 +29,10 @@ test('lessons do not equate profit with loan collection or assume every sale bri
   assert.ok(!/profit counts only once borrowers actually repay|cash arrives when sales happen/i.test(text),co.id+': distinguish accounting income from cash collection');
  }
 });
+
+test('a financial table or source title alone cannot satisfy business coverage',()=>{
+ const entry=load('titan-company'),review=JSON.parse(fs.readFileSync('content/business-reviews/titan-company.json'));
+ const labels=review.activities.flatMap(x=>x.requiredTerms).join(' ');
+ const html='<p>A lifestyle company</p><section id="money">'+labels+'</section><section id="sources">'+labels+'</section>';
+ assert.ok(validateReview(review,{...entry,html}).some(x=>x.includes('page omits')));
+});

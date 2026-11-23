@@ -18,7 +18,9 @@ function validateReview(review,{record,lesson,html}){
  for(const key of ['businessDirectory','groupStructure'])if(!sources.has(review.checkedSources?.[key]))errors.push(key+': reviewed source must be available on the company page');
  if(!review.scopeNotes?.trim())errors.push('explain the scope and limitations of the review');
  if(!Array.isArray(review.activities)||!review.activities.length)errors.push('list the material operating businesses checked against the sources');
- const page=String(html).replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"').toLowerCase();
+ // A name in a financial table or source title is not a business explanation.
+ const learning=String(html).split(/<section\b[^>]*\bid=["']money["']/i)[0];
+ const page=learning.replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"').toLowerCase();
  for(const [i,activity] of (review.activities||[]).entries()){
   if(!activity.name?.trim())errors.push(`activity ${i}: missing name`);
   if(!sources.has(activity.source))errors.push(`activity ${i}: source must be available on the company page`);
