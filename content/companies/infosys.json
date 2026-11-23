@@ -124,11 +124,11 @@
   "offerings": [
     {
       "name": "Infosys Topaz",
-      "category": "Using data and AI-assisted software for business tasks",
-      "image": "assets/products/infosys-infosys-topaz.svg",
+      "category": "Build and test data-assisted software for a customer’s tasks.",
+      "image": "assets/products/infosys-service-refresh-workflow.svg",
       "url": "https://www.infosys.com/products-and-platforms.html",
       "kind": "illustration",
-      "alt": "Infosys Topaz — conceptual brain illustration; not a photograph or product screenshot"
+      "alt": "An illustrative example: a business asks Infosys for help, engineers build and test tools, and staff use the software for their work. This is an explanatory drawing, not a photograph or real system screenshot."
     },
     {
       "name": "Infosys Cobalt",

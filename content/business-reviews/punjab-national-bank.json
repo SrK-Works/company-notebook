@@ -1,0 +1,27 @@
+{
+  "id": "punjab-national-bank",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "1721358e114a67a8027de63bc1985bdd7dcf258619eed951fbe9ab88a26a9ca8",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=com.Version1",
+    "groupStructure": "https://www.pnb.bank.in/annual-reports.html"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "PNB ONE",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=com.Version1",
+      "requiredTerms": [
+        "PNB ONE"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://www.pnb.bank.in/annual-reports.html",
+      "requiredTerms": [
+        "Accounts and fixed deposits"
+      ]
+    }
+  ]
+}

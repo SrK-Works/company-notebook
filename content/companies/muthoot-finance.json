@@ -42,24 +42,42 @@
       [
         "Asia Asset Finance",
         "Lending in Sri Lanka through a subsidiary"
+      ],
+      [
+        "iMuthoot",
+        "Access loan details, make repayments and request loan services."
       ]
     ],
     "sources": [
       [
         "Official website logo",
         "https://cdn.muthootfinance.com/sites/default/files/files/logo_0.webp"
+      ],
+      [
+        "iMuthoot · official publisher’s app demonstration",
+        "https://play.google.com/store/apps/details?hl=en&id=com.muthootfinance.imuthoot"
       ]
     ],
     "productSource": "https://cdn.muthootfinance.com/sites/default/files/files/2026-05/MFIN-BM-OUTCOME-14-05-2026.pdf",
     "aliases": [
       "Muthoot Finance",
-      "Muthoot Finance Ltd"
+      "Muthoot Finance Ltd",
+      "iMuthoot"
     ],
-    "productNote": "Selected services from the company and the controlled businesses identified on the cards. Pictures are conceptual illustrations; service terms and availability can vary.",
+    "productNote": "Selected offerings. App screens are company-published demonstrations, not actual customer accounts; use the source for current features and terms.",
     "checked": "15 November 2026",
     "reviewed": "15 November 2026"
   },
   "offerings": [
+    {
+      "name": "iMuthoot",
+      "category": "Access loan details, make repayments and request loan services.",
+      "image": "assets/products/muthoot-finance-service-refresh-app.webp",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.muthootfinance.imuthoot",
+      "kind": "pack",
+      "fit": "wide",
+      "alt": "Company-published demonstration of iMuthoot; example app screen, not an actual customer account."
+    },
     {
       "name": "Gold loans",
       "category": "Borrow against gold jewellery held as security",

@@ -17,7 +17,7 @@
       ],
       [
         "JioFinance app",
-        "Digital access"
+        "Access payment, banking, borrowing, insurance and investment services."
       ],
       [
         "Payments bank accounts and cards",
@@ -48,6 +48,10 @@
       [
         "Jio Financial Services annual report",
         "https://jfs.in/annual-report"
+      ],
+      [
+        "JioFinance app · official publisher’s app demonstration",
+        "https://play.google.com/store/apps/details?hl=en&id=in.jfs.jiofinance"
       ]
     ],
     "productSource": "https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_03082026124905_JFSLNoticeandAR.pdf",
@@ -55,13 +59,23 @@
       "Jio Financial Services Limited",
       "Jio Financial Services Ltd",
       "Jio Financial Services Ltd.",
-      "JFSL"
+      "JFSL",
+      "JioFinance app"
     ],
-    "productNote": "Businesses named in Jio Financial Services’ 2025–26 annual report. It was separated from Reliance Industries in 2023 and is not Reliance Industries or Jio Platforms (the mobile network company), whose sales are not in its results. The report says some of its images are AI-generated, so pictures here are original illustrations.",
+    "productNote": "Selected offerings. App screens are company-published demonstrations, not actual customer accounts; use the source for current features and terms.",
     "checked": "13 November 2026",
     "reviewed": "13 November 2026"
   },
   "offerings": [
+    {
+      "name": "JioFinance app",
+      "category": "Access payment, banking, borrowing, insurance and investment services.",
+      "image": "assets/products/jio-financial-services-service-refresh-app.webp",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=in.jfs.jiofinance",
+      "kind": "pack",
+      "fit": "wide",
+      "alt": "Company-published demonstration of JioFinance app; example app screen, not an actual customer account."
+    },
     {
       "name": "Loans",
       "category": "Home loans and loans against property, shares and mutual funds",
@@ -69,14 +83,6 @@
       "url": "https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_03082026124905_JFSLNoticeandAR.pdf",
       "kind": "illustration",
       "alt": "A house — conceptual illustration; not a photograph"
-    },
-    {
-      "name": "JioFinance app",
-      "category": "One app for payments, savings, loans and insurance",
-      "image": "assets/products/jio-financial-services-app.svg",
-      "url": "https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_03082026124905_JFSLNoticeandAR.pdf",
-      "kind": "illustration",
-      "alt": "A phone showing a plus sign — conceptual illustration; not a photograph"
     },
     {
       "name": "Payments bank",

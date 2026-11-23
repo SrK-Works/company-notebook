@@ -1,0 +1,899 @@
+{
+  "date": "2026-11-23",
+  "baseCommit": "9e979226694ed5c44b92a441bb7da9de3e85ea2e",
+  "scope": "Close the verified core-purpose findings: missing operating businesses, revenue/profit/cash clarity, rendered research guidance, concrete visuals and a business-first reading path.",
+  "closures": [
+    {
+      "finding": "missing-titan-teal",
+      "status": "fixed",
+      "company": "titan-company"
+    },
+    {
+      "finding": "missing-tmpv-tata-technologies",
+      "status": "fixed",
+      "company": "tata-motors-passenger-vehicles"
+    },
+    {
+      "finding": "shriram-accrual-cash-error",
+      "status": "fixed",
+      "company": "shriram-finance"
+    },
+    {
+      "finding": "tmpv-sale-cash-error",
+      "status": "fixed",
+      "company": "tata-motors-passenger-vehicles"
+    },
+    {
+      "finding": "asian-paints-white-cement",
+      "status": "fixed",
+      "verification": "Full official annual report downloaded; subsidiary section and production commencement inspected."
+    },
+    {
+      "finding": "gmr-monthly-meter-payment",
+      "status": "fixed",
+      "verification": "Audited subsidiary contract terms and current annual-report confirmation inspected."
+    },
+    {
+      "finding": "first-investigation-guidance-lost",
+      "status": "fixed",
+      "verification": "All128 pages contain all five questions, reasons and instructions. Primary question and expandable How to check appear before actual figures."
+    },
+    {
+      "finding": "abstract-only-visuals",
+      "status": "fixed",
+      "verification": "Nine physical-product galleries and21 service galleries improved.24 now include inspected official work/product/app imagery; six use concrete paid-task diagrams where an office photo would obscure the service."
+    },
+    {
+      "finding": "early-metrics-and-jargon",
+      "status": "fixed",
+      "verification": "Default reading flow avoids financial percentages and selected undefined accounting acronyms; moved existing figures to final notes. HBL fuzes explained at first use, Polycab contract work uses everyday words."
+    }
+  ],
+  "businessReviews": {
+    "checkedOn": "2026-11-23",
+    "scope": "Source-backed fixes to five audited business profiles. Existing financial amounts and definitions retained; TMPV financialNotes scope wording corrected with parent authorisation. No blanket claim every product or subsidiary was independently reverified.",
+    "companies": [
+      {
+        "id": "titan-company",
+        "checkedSources": [
+          {
+            "role": "business-directory",
+            "url": "https://www.titancompany.in/our-brands",
+            "access": "Retrieved complete HTML, including watches, jewellery, eyecare, Taneira and fragrance/accessory categories."
+          },
+          {
+            "role": "group-structure",
+            "url": "https://www.titanteal.com/",
+            "access": "Retrieved complete HTML; states TEAL is a wholly owned Titan subsidiary and describes automation and aerospace/defence manufacturing."
+          },
+          {
+            "role": "business-description",
+            "url": "https://www.titancompany.in/TEAL",
+            "access": "Retrieved complete HTML; manufacturing services, factory assembly machines and automation described."
+          },
+          {
+            "role": "current-filing",
+            "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Financial%20Results.pdf",
+            "access": "Current official filing retrieved in parent audit; identifies TEAL operating activity."
+          }
+        ],
+        "activities": [
+          {
+            "name": "Jewellery",
+            "requiredTerms": [
+              "Tanishq",
+              "CaratLane",
+              "Damas"
+            ],
+            "payment": "Customers pay for metal, stones and making the jewellery."
+          },
+          {
+            "name": "Watches",
+            "requiredTerms": [
+              "Titan",
+              "Fastrack",
+              "Helios"
+            ],
+            "payment": "Watch product sales through stores and other channels."
+          },
+          {
+            "name": "Eyewear",
+            "requiredTerms": [
+              "Titan Eye+"
+            ],
+            "payment": "Frames, lenses and related store services."
+          },
+          {
+            "name": "Lifestyle ranges",
+            "requiredTerms": [
+              "Taneira",
+              "SKINN",
+              "IRTH"
+            ],
+            "payment": "Clothing, fragrance and accessory product sales."
+          },
+          {
+            "name": "Factory engineering and components",
+            "requiredTerms": [
+              "TEAL",
+              "factory machines",
+              "aircraft parts"
+            ],
+            "payment": "Manufacturing customers buy machines that assemble/test products and precise components.",
+            "costs": "Engineering, materials, machining and testing.",
+            "boundary": "Wholly owned subsidiary; external customer work rather than only Titan’s internal watch engineering."
+          }
+        ],
+        "changes": "Added TEAL to the summary, quick answers, groups, payer/cost explanation and searchable catalogue. No new business-profit figures.",
+        "limits": "Major activity families, not every brand/model or contract."
+      },
+      {
+        "id": "tata-motors-passenger-vehicles",
+        "checkedSources": [
+          {
+            "role": "business-directory",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b37e4ca4-826d-4b6c-b250-fcdf423e6bc4.pdf",
+            "access": "Existing official FY26 annual report retained as base company/vehicle source; parent financial snapshot already identifies other information-technology operations."
+          },
+          {
+            "role": "group-structure",
+            "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_201189_14102026181813_iXBRL_WEB.html",
+            "access": "Retrieved full current October2026 HTML. Related-party rows identify Tata Motors Passenger Vehicles as Tata Technologies’ Parent Company."
+          },
+          {
+            "role": "business-description",
+            "url": "https://www.tata.com/business/tata-technologies",
+            "access": "Retrieved complete HTML; manufacturer customers use outsourced product engineering and manufacturing/digital services."
+          }
+        ],
+        "activities": [
+          {
+            "name": "Tata passenger cars and fuel variants",
+            "requiredTerms": [
+              "Tata",
+              "electric cars",
+              "compressed natural gas"
+            ],
+            "payment": "Vehicle sales to dealers/retailers; the driver pays the seller."
+          },
+          {
+            "name": "Jaguar Land Rover",
+            "requiredTerms": [
+              "Jaguar Land Rover",
+              "Range Rover",
+              "Defender"
+            ],
+            "payment": "Vehicle sales through overseas retail routes."
+          },
+          {
+            "name": "Engineering and technology services",
+            "requiredTerms": [
+              "Tata Technologies",
+              "manufacturers",
+              "software"
+            ],
+            "payment": "Other manufacturers pay for engineers and technology services.",
+            "costs": "Staff, software and computing services.",
+            "boundary": "Controlled, separately listed subsidiary. Different from spending on the group’s own next car model; not the entire Tata group’s technology companies."
+          }
+        ],
+        "changes": "Added Tata Technologies as an actual paid service business across opening, quick answers, product group and catalogue. Replaced sales=cash statement and clarified dealer settlement. Removed misleading financialNotes phrase restricting consolidated scope to cars/JLR only; all amounts remain unchanged.",
+        "limits": "Corporate passenger-car product homepage returned502 in this session; vehicle families retain existing verified annual-report evidence. Current parent boundary independently checked in retrievable October filing."
+      },
+      {
+        "id": "shriram-finance",
+        "checkedSources": [
+          {
+            "role": "business-directory",
+            "url": "https://www.shriramfinance.in/",
+            "access": "Retrieved complete current HTML: deposits, loans, bill payments, life/general insurance access and two-wheeler marketplace."
+          },
+          {
+            "role": "group-and-accounting",
+            "url": "https://cdn.shriramfinance.in/sfl-kalam/files/2026-06/Annual-Report-2025-26.pdf",
+            "access": "Downloaded full18MB official PDF. Read revenue policy at PDF122/printed240-241; insurance commissions at PDF148/printed292-293, with screenshot inspection."
+          },
+          {
+            "role": "service-terms",
+            "url": "https://www.shriramfinance.in/bharat-bill-payment-system-terms-and-conditions",
+            "access": "Primary indexed terms describe Shriram as bill presentment/payment facilitator. Directopen returned405."
+          },
+          {
+            "role": "agency-boundary",
+            "url": "https://www.shriramfinance.in/general-insurance-terms-and-conditions",
+            "access": "Primary indexed official terms identify SFL as corporate agent for Shriram General Insurance. Directopen returned405."
+          },
+          {
+            "role": "agency-boundary",
+            "url": "https://www.shriramfinance.in/life-insurance-terms-and-conditions",
+            "access": "Primary indexed official terms identify SFL as corporate agent for Shriram Life Insurance. Directopen returned405."
+          }
+        ],
+        "activities": [
+          {
+            "name": "Loans",
+            "requiredTerms": [
+              "Vehicle loans",
+              "Gold loans",
+              "Personal loans"
+            ],
+            "payment": "Borrowers pay interest and applicable loan fees; principal repayment returns the amount lent."
+          },
+          {
+            "name": "Funding through deposits",
+            "requiredTerms": [
+              "fixed deposits"
+            ],
+            "payment": "Depositors lend to the company and receive interest; deposits are not sales."
+          },
+          {
+            "name": "Bill payments and insurance access",
+            "requiredTerms": [
+              "Shriram One",
+              "insurance agent",
+              "commission"
+            ],
+            "payment": "Insurance commission is recorded in audited note31. Bill payments go to the biller; neither the entire bill nor premium is lending income.",
+            "boundary": "SFL is an agent; the named insurer provides cover and pays valid claims. No insurance-underwriting ownership asserted."
+          }
+        ],
+        "changes": "Corrected cash-versus-profit explanation in money, visible workflow, quick answers and basics. Explained principal repayment and expected-loss charges. Added omitted bill-payment/insurance-distribution group and catalogue names without asserting bill-payment fee income.",
+        "limits": "No new financial figures or brand/commission profit allocated. No income inferred from the advertised vehicle marketplace."
+      },
+      {
+        "id": "gmr-power-and-urban-infra",
+        "checkedSources": [
+          {
+            "role": "business-directory-and-group",
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30758_GMRP%26UI_2025_2026_A_12149324_27082026212350.pdf",
+            "access": "Downloaded full12MB official PDF using equivalent nsearchives.nseindia.in host. Current indexed risk section independently identifies ongoing per-meter-month fees. Parent review supplies verified power/roads/industrial/charter group families."
+          },
+          {
+            "role": "contract-payment-mechanism",
+            "url": "https://www.holdinggepl.com/pdf/2023-24/65.%20GMR%20Kashi%20Smart%20Meters%20Limited.pdf",
+            "access": "Downloaded full audited45-page subsidiary statements. Read and visually inspected note37, PDF45: installation-related payments, service charge per meter per month, cable payments and agreement conditions."
+          }
+        ],
+        "activities": [
+          {
+            "name": "Smart meter installation and operation",
+            "requiredTerms": [
+              "smart electricity meters",
+              "service charge",
+              "per meter per month"
+            ],
+            "payment": "Electricity supplier pays installation-related and recurring monthly meter-service charges under the agreement; households pay the electricity supplier.",
+            "costs": "Meters, installation crews, software, communications, repairs and funding.",
+            "boundary": "Meter-service project companies buy hardware; they are not simply meter manufacturers."
+          },
+          {
+            "name": "Electricity generation and trading",
+            "requiredTerms": [
+              "Kamalanga",
+              "Warora",
+              "trading"
+            ],
+            "payment": "Electricity sales and trading."
+          },
+          {
+            "name": "Road and industrial work",
+            "requiredTerms": [
+              "highways",
+              "Krishnagiri"
+            ],
+            "payment": "Road-contract/toll income and industrial-site development."
+          },
+          {
+            "name": "Aircraft charter",
+            "requiredTerms": [
+              "GMR Aviation",
+              "Private aircraft charter"
+            ],
+            "payment": "Hire an aircraft for a trip; separate from listed GMR Airports."
+          }
+        ],
+        "changes": "Explained recurring payment unit in quick answer, service group and visible workflow. Kept contract conditions and collection timing; no invented monthly rate or automatic cash-from-every-installation claim. Removed prepaid-only wording from generic meter explanation.",
+        "limits": "The detailed inspected project contract is FY24; currentFY26 annual risk excerpt confirms continuing monthly-fee mechanism. No exact fee rate, availability deduction or universal payment condition inferred."
+      },
+      {
+        "id": "asian-paints",
+        "checkedSources": [
+          {
+            "role": "business-directory",
+            "url": "https://www.asianpaints.com/content/annualreport/annual-report-25-26.html",
+            "access": "Retrieved full current annual-report overview HTML: decorative, home décor, international and industrial activity."
+          },
+          {
+            "role": "group-structure",
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_29385_ASIANPAINT_2025_2026_A_26278926_12062026160918.pdf",
+            "access": "Downloaded full26MB official PDF using equivalent nsearchives.nseindia.in host. Read/visually inspected printed216-217, PDF111: AWCHL subsidiary, AWI manufacture/export of white cement and clinker, commercial production commenced duringFY26."
+          },
+          {
+            "role": "completed-production-and-majority-ownership",
+            "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_16012026215925_SEintimation_dilutionAWCHLfinal.pdf",
+            "access": "Retrieved complete one-page January2026 filing, confirms production began October2025 and majority ownership after allotment."
+          }
+        ],
+        "activities": [
+          {
+            "name": "Paints and surface preparation",
+            "requiredTerms": [
+              "Royale",
+              "SmartCare",
+              "WoodTech"
+            ],
+            "payment": "Goods sold through dealers and to other buyers."
+          },
+          {
+            "name": "Home improvement services and products",
+            "requiredTerms": [
+              "Beautiful Homes",
+              "kitchen",
+              "lighting"
+            ],
+            "payment": "Materials, fitted products and agreed work; labour and completion costs differ from paint tins."
+          },
+          {
+            "name": "Factory coatings and international paints",
+            "requiredTerms": [
+              "industrial coatings",
+              "overseas"
+            ],
+            "payment": "Coating and paint product sales; group entity/joint-arrangement scope matters."
+          },
+          {
+            "name": "White cement and clinker",
+            "requiredTerms": [
+              "Asian White",
+              "white cement",
+              "clinker"
+            ],
+            "payment": "Manufacture/export product sales from the UAE business.",
+            "costs": "Materials, energy, staff and transport.",
+            "boundary": "Controlled group business through AWCHL/AWI, with outside owners; not a newly invented paint brand or claim of wholly owned holding company."
+          }
+        ],
+        "changes": "Added concise secondary business group and searchable product names. Kept the core paint/home-decor opening concise. No financial amounts added or changed.",
+        "limits": "Business family coverage, not exhaustive SKU/overseas subsidiary review. The previous PDF retrieval limit is now cleared."
+      }
+    ],
+    "validation": {
+      "stagedLessonErrors": 0,
+      "stagedLessonWarnings": 0,
+      "financialAmounts": "unchanged",
+      "sharedFiles": "not edited",
+      "buildAndBrowser": "parent integration responsibility"
+    },
+    "proofDirectory": "/tmp/cn-fixes/sources"
+  },
+  "physicalVisuals": [
+    {
+      "id": "dr-reddys",
+      "sourceURLs": [
+        "https://api.drreddys.com/manufacturing-capabilities",
+        "https://apibackend-prod.drreddys.com/sites/default/files/2025-05/API-manufacturing-capabilities_0.jpg",
+        "https://apibackend-prod.drreddys.com/sites/default/files/2025-12/4_0.webp"
+      ],
+      "changes": [
+        {
+          "name": "Making medicine ingredients",
+          "image": "assets/products/core-photo-dr-reddys-api-work.webp",
+          "kind": "photo",
+          "url": "https://api.drreddys.com/manufacturing-capabilities",
+          "alt": "Company-published photograph of laboratory work used to develop or check medicine ingredients; not an image of a finished branded medicine.",
+          "credit": "Dr. Reddy’s API Solutions"
+        },
+        {
+          "name": "Checking ingredients",
+          "image": "assets/products/core-photo-dr-reddys-api-check.webp",
+          "kind": "photo",
+          "url": "https://api.drreddys.com/manufacturing-capabilities",
+          "alt": "Company-published image of automated laboratory equipment used in quality-control work.",
+          "credit": "Dr. Reddy’s API Solutions"
+        }
+      ],
+      "recommendedPhotoCaption": "Other medicine makers pay Dr. Reddy’s for ingredients and related laboratory work, alongside its finished-medicine business.",
+      "limitations": "Official API page supplied both images. The laboratory photograph is representative company imagery; no particular molecule, contract or approval is inferred."
+    },
+    {
+      "id": "tonbo-imaging",
+      "sourceURLs": [
+        "https://tonboimaging.com/defense/products/tactical/surveillance/bloodhound/",
+        "https://tonboimaging.com/defense/wp-content/uploads/2026/06/BHD_2-1.jpg"
+      ],
+      "changes": [
+        {
+          "name": "Hand-held thermal imaging binoculars",
+          "image": "assets/products/core-photo-tonbo-bloodhound.webp",
+          "kind": "photo",
+          "url": "https://tonboimaging.com/defense/products/tactical/surveillance/bloodhound/",
+          "alt": "A real BloodHound thermal imaging binocular mounted on a tripod outdoors, as pictured on Tonbo’s official product page.",
+          "credit": "Tonbo Imaging"
+        }
+      ],
+      "recommendedPhotoCaption": "Security users buy devices that turn heat patterns into pictures, helping them observe when visible light is limited.",
+      "limitations": "Images are selected examples, not an exhaustive catalogue or confirmation of present stock."
+    },
+    {
+      "id": "grasim",
+      "sourceURLs": [
+        "https://www.grasim.com/about-us/our-businesses/paints",
+        "https://www.grasim.com/Upload/Images/masthead/grasim-paint-banner.jpg",
+        "https://www.grasim.com/Upload/Content_Files/Birla-Opus-Paint-Studio1.jpg"
+      ],
+      "changes": [
+        {
+          "name": "Birla Opus paints",
+          "image": "assets/products/core-photo-grasim-paint-supplies.webp",
+          "kind": "photo",
+          "url": "https://www.grasim.com/about-us/our-businesses/paints",
+          "alt": "Open paint cans, brushes and colour samples pictured on Grasim’s official paint-business page; representative supplies rather than a labelled individual pack.",
+          "credit": "Grasim / Birla Opus"
+        },
+        {
+          "name": "Birla Opus Paint Studio",
+          "image": "assets/products/core-photo-grasim-paint-studio.webp",
+          "kind": "photo",
+          "url": "https://www.grasim.com/about-us/our-businesses/paints",
+          "alt": "Interior of a Birla Opus Paint Studio with displays of colours and finishes, as published by Grasim.",
+          "credit": "Grasim / Birla Opus"
+        }
+      ],
+      "recommendedPhotoCaption": "Dealers buy paint from Grasim’s Birla Opus business and sell it to painters and households.",
+      "limitations": "Paint imagery is representative of one business; fibre, chemicals, cement and financial services remain in the other cards and lesson. Paint-supply photograph does not identify a particular branded pack."
+    },
+    {
+      "id": "hal",
+      "sourceURLs": [
+        "https://nsearchives.nseindia.com/annual_reports/AR_30166_HAL_2025_2026_U_12603450_04082026103759.pdf"
+      ],
+      "changes": [
+        {
+          "name": "Tejas fighter aircraft",
+          "image": "assets/products/core-photo-hal-tejas.webp",
+          "kind": "pack",
+          "url": "https://nsearchives.nseindia.com/annual_reports/AR_30166_HAL_2025_2026_U_12603450_04082026103759.pdf",
+          "alt": "HAL-published cutout image of a Tejas-family fighter aircraft from PDF page 2 of the FY2025–26 annual report; exact variant not asserted.",
+          "credit": "HAL annual report FY2025–26 · PDF page 2"
+        }
+      ],
+      "recommendedPhotoCaption": "India’s Ministry of Defence pays HAL for aircraft such as the Tejas pictured here and for associated work.",
+      "limitations": "Image extracted from HAL’s report, including its transparency mask, resized without reshaping. It is manufacturer product artwork based on an aircraft image, labelled Product image rather than a documentary photograph. Existing Mk1A label changed to the Tejas family so no variant is guessed."
+    },
+    {
+      "id": "divis-laboratories",
+      "sourceURLs": [
+        "https://www.divislabs.com/",
+        "https://www.divislabs.com/wp-content/uploads/2025/07/Generic-API.jpg",
+        "https://www.divislabs.com/wp-content/uploads/2025/07/Custom-Synthesis-1.jpg",
+        "https://www.divislabs.com/wp-content/uploads/2025/07/Nutraceuticals.jpg"
+      ],
+      "changes": [
+        {
+          "name": "Making medicine ingredients",
+          "image": "assets/products/core-photo-divis-api-production.webp",
+          "kind": "photo",
+          "url": "https://www.divislabs.com/",
+          "alt": "Company-published photograph of workers and large chemical-processing equipment in a medicine-ingredient production area.",
+          "credit": "Divi’s Laboratories"
+        },
+        {
+          "name": "Customer-ordered manufacturing",
+          "image": "assets/products/core-photo-divis-custom-work.webp",
+          "kind": "photo",
+          "url": "https://www.divislabs.com/",
+          "alt": "Company-published photograph of a worker in protective clothing working with enclosed production equipment.",
+          "credit": "Divi’s Laboratories"
+        },
+        {
+          "name": "Carotenoid ingredients",
+          "image": "assets/products/core-photo-divis-carotenoids.webp",
+          "kind": "photo",
+          "url": "https://www.divislabs.com/",
+          "alt": "Company-published photograph of several different coloured ingredient powders in white spoons, illustrating its nutraceutical ingredient range.",
+          "credit": "Divi’s Laboratories"
+        }
+      ],
+      "recommendedPhotoCaption": "Other medicine makers pay Divi’s for ingredients produced in facilities like this, rather than buying a finished retail tablet.",
+      "limitations": "Powder photograph illustrates the broader nutraceutical range, not a laboratory identification of a specific powder or a nutritional-benefit claim."
+    },
+    {
+      "id": "torrent-pharmaceuticals",
+      "sourceURLs": [
+        "https://www.torrentpharma.com/ourproducts/our-brands",
+        "https://tedibar.com/",
+        "https://assets.tedibar.com/Product_tedibar_Bathing_Bar_2112e2e427.png"
+      ],
+      "changes": [
+        {
+          "name": "Tedibar packaged skin care",
+          "image": "assets/products/core-photo-torrent-tedibar.webp",
+          "kind": "pack",
+          "url": "https://tedibar.com/",
+          "alt": "Official Tedibar bathing-bar product pack pictured on the brand’s website; the image is used to identify the product, without assessing health benefits.",
+          "credit": "Tedibar / Torrent Pharmaceuticals"
+        }
+      ],
+      "recommendedPhotoCaption": "Shoppers buy packaged products such as Tedibar from retailers; Torrent also sells prescription medicines and makes lozenges for other companies.",
+      "limitations": "A new product card supplements rather than replaces the prescription-medicine business. No medical efficacy or suitability claim added."
+    },
+    {
+      "id": "abb-india",
+      "sourceURLs": [
+        "https://library.e.abb.com/public/58d7dab0323045e787c050c15e34f2fb/9AAU00000000058%20Process%20performance%20Aluminum%20motors%20EN%2001-2025.pdf"
+      ],
+      "changes": [
+        {
+          "name": "Electric motors",
+          "image": "assets/products/core-photo-abb-motors.webp",
+          "kind": "pack",
+          "url": "https://library.e.abb.com/public/58d7dab0323045e787c050c15e34f2fb/9AAU00000000058%20Process%20performance%20Aluminum%20motors%20EN%2001-2025.pdf",
+          "alt": "ABB manufacturer image of three blue electric motors from its January 2025 motor catalogue; an example of the product type, not confirmation each model is made in India.",
+          "credit": "ABB motor catalogue · January 2025 · cover"
+        }
+      ],
+      "recommendedPhotoCaption": "Factories buy motors like this to turn pumps, fans and other machines.",
+      "limitations": "Global ABB catalogue manufacturer imagery, labelled Product image. The pictured model’s Indian manufacturing location or local availability is not asserted."
+    },
+    {
+      "id": "lg-electronics-india",
+      "sourceURLs": [
+        "https://www.lgindianewsroom.com/lg-india-introduces-new-range-of-semi-automatic-washing-machines-combining-powerful-performance-smart-convenience-and-bold-design",
+        "https://www.lg.com/in/about-lg/press-and-media/lg-india-introduces-new-range-of-semi-automatic-washing-machines-combining-powerful-performance-smart-convenience-and-bold-design/",
+        "https://www.lgindianewsroom.com/assets/images/LG_India_Introduces_New_Range_of_Semi_Automatic_Washing_Machines_Combining_Powerful_Performance_Smart_Convenience_and_Bold_Design1790251081.jpeg"
+      ],
+      "changes": [
+        {
+          "name": "LG washing machines",
+          "image": "assets/products/core-photo-lg-washing-machines.webp",
+          "kind": "photo",
+          "url": "https://www.lgindianewsroom.com/lg-india-introduces-new-range-of-semi-automatic-washing-machines-combining-powerful-performance-smart-convenience-and-bold-design",
+          "alt": "Two washing machines cropped from LG India’s September 2026 product-launch photograph; selected examples rather than live stock.",
+          "credit": "LG Electronics India newsroom · September 2026 · cropped"
+        }
+      ],
+      "recommendedPhotoCaption": "Households buy appliances such as these washing machines; LG India also supplies screens, cooling equipment and components.",
+      "limitations": "LG.com India blocked direct downloads, so the matching official LG India newsroom release and asset were used. No foreign-market or old model substituted. Product-only region cropped from the official launch photograph, without changing the appliances. Original is 1016×630; crop is 308×311."
+    },
+    {
+      "id": "hbl-engineering",
+      "sourceURLs": [
+        "https://hblbatteries.com/product-pocket-plate.html",
+        "https://hblbatteries.com/images/nicd-vented-type-block-revsd2.png"
+      ],
+      "changes": [
+        {
+          "name": "Industrial backup batteries",
+          "image": "assets/products/core-photo-hbl-battery-cells.webp",
+          "kind": "pack",
+          "url": "https://hblbatteries.com/product-pocket-plate.html",
+          "alt": "HBL-published product image of several industrial battery cells with terminals; an actual product example, not a drawing of a train.",
+          "credit": "HBL Batteries"
+        }
+      ],
+      "recommendedPhotoCaption": "Industrial buyers pay for battery cells like these to keep equipment powered; HBL also supplies railway and defence electronics.",
+      "limitations": "Battery image does not imply every pictured battery model is used by a named railway, aircraft or defence customer. Product image retained as such; other illustrations explain railway tasks."
+    }
+  ],
+  "serviceVisuals": [
+    {
+      "id": "state-bank-of-india",
+      "outcome": "updated",
+      "change": "Added or replaced YONO SBI with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.sbi.lotusintouch"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/7jPM-KaHYkIR7wOpzpPx8Nrk6HV6l22uUK0hQWS35Sq4P0nSJmFsLTwRGceNKfbWwSd7zFrsba557s9QzLC9ipY=w720-h1280",
+      "localAsset": "dist/assets/products/state-bank-of-india-service-refresh-app.webp",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "recommendedPhotoCaption": "Customers use YONO SBI to manage accounts and make payments. The app is one way to use the bank; it is not a separate lender.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "canara-bank",
+      "outcome": "updated",
+      "change": "Added or replaced Canara ai1 with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.canarabank.mobility"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/kQ4WTG2utdGU22Uu_FPguCYIJNhYI5lKYfOsU8X0NiYa6p4V3S_OjxgHiCSeEL-2qjkZF7Dh1YQDhY-ZYeA__A=w720-h1280",
+      "localAsset": "dist/assets/products/canara-bank-service-refresh-app.webp",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "recommendedPhotoCaption": "Canara ai1 lets customers use banking services on a phone, including account requests and payments.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "punjab-national-bank",
+      "outcome": "updated",
+      "change": "Added or replaced PNB ONE with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.Version1"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/QPirZwFwzsPafSeCvODhuEVIh2R2JeLailVdLh2lesGf73OfyXzvJ0_vbG0lLFHWtU37V9SmnzB3iqRbgaMskoE=w720-h1280",
+      "localAsset": "dist/assets/products/punjab-national-bank-service-refresh-app.webp",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "recommendedPhotoCaption": "PNB ONE lets customers send money and manage their bank accounts. The screen is a company-published demonstration.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "union-bank-of-india",
+      "outcome": "updated",
+      "change": "Added or replaced Union ease with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.infrasoft.uboi"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/qPQEZNUWI35qa1QRmopaKiU6lBkXDGjCc1RaULmfF-oZZ5WSdpu32S314DLdGcceXvkpVGdxg1kczpMOk9Lm=w720-h1280",
+      "localAsset": "dist/assets/products/union-bank-of-india-service-refresh-app.webp",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "recommendedPhotoCaption": "Union ease gives customers phone access to accounts, transfers and debit-card controls. This is a demonstration screen.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "yes-bank",
+      "outcome": "updated",
+      "change": "Added or replaced IRIS by YES BANK with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=in.irisbyyes.app"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/dAk3BSRSAkqBCx6jb9m85XdWLrie4yUulQfwQZP8srW80zyHfD_ItO8VONMOwmghils1uFTiUnDX1CHSVJC7Bw=w720-h1280",
+      "localAsset": "dist/assets/products/yes-bank-service-refresh-app.webp",
+      "dimensions": [
+        720,
+        1279
+      ],
+      "recommendedPhotoCaption": "Customers use IRIS by YES BANK to make payments and manage bank accounts. This is a demonstration screen.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "jio-financial-services",
+      "outcome": "updated",
+      "change": "Added or replaced JioFinance app with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=in.jfs.jiofinance"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/QDxcDlWC0ijETN8LDZDqWQ7vMhTVJf0pd2NIdVZMK7G8lmTMkZHlA5pIj9vzauly7uKtSiDbGOrD3j14os23=w720-h1280",
+      "localAsset": "dist/assets/products/jio-financial-services-service-refresh-app.webp",
+      "dimensions": [
+        591,
+        1280
+      ],
+      "recommendedPhotoCaption": "JioFinance is an app through which customers can access the group’s financial services. This is a company-published demonstration.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "bank-of-baroda",
+      "outcome": "updated",
+      "change": "Added or replaced bob World with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.bankofbaroda.bobworlddmb"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/AfYmkPfrKaB5kcrCzwJXsoOdeIJqB1kstuPlLBGtlaAGKCEHEOdm_Rlm7IoQS_KyaYOSContTwXwETQELfqQsg=w720-h1280",
+      "localAsset": "dist/assets/products/bank-of-baroda-service-refresh-app.webp",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "recommendedPhotoCaption": "bob World lets Bank of Baroda customers access banking on a phone. The screenshot is a demonstration, not a customer’s live account.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "hdfc-asset-management",
+      "outcome": "updated",
+      "change": "Added or replaced HDFC Mutual Fund app with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.hdfcfund.investor"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/HLlnT1vmx18puTYncOsMXlqvb0_gPCfFVic8GreG43oiuwxR9OtMuNxwv8BlhwaDogis0W__nb5EUjuzwr-5=w720-h1280",
+      "localAsset": "dist/assets/products/hdfc-asset-management-service-refresh-app.webp",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "recommendedPhotoCaption": "Investors use HDFC Mutual Fund’s app to explore funds and place requests. Fund-management fees pay the manager for looking after investments.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "sbi-life",
+      "outcome": "updated",
+      "change": "Added or replaced SBI Life Smart Care with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.sbilife.smartcare"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/mwVSMPdL9NJ9rVDHbQe-EIHJIitO9aTXlWf0F2ppLws8lkiFLmy6IFnQyd0S2iAe-MBA52XBI6tf6e_GxIf5=w720-h1280",
+      "localAsset": "dist/assets/products/sbi-life-service-refresh-app.webp",
+      "dimensions": [
+        504,
+        1066
+      ],
+      "recommendedPhotoCaption": "Smart Care lets SBI Life policyholders view their policies and request services. Insurance cover comes from the policy, not the app itself.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "muthoot-finance",
+      "outcome": "updated",
+      "change": "Added or replaced iMuthoot with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.muthootfinance.imuthoot"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/kESQ-9cIsTdpOFZM4hXUvP5udIsp8duAAie_OWGxF_2AYBTvdXondw4fd9XmhE2pmH6SfYPMM-Kuq7ofFsZ77Ho=w720-h1280",
+      "localAsset": "dist/assets/products/muthoot-finance-service-refresh-app.webp",
+      "dimensions": [
+        589,
+        1280
+      ],
+      "recommendedPhotoCaption": "iMuthoot lets customers access loan and repayment services. A gold-loan customer still pledges eligible jewellery under the loan agreement.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "home-first-finance",
+      "outcome": "updated",
+      "change": "Added or replaced HomeFirst Customer Portal with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.iexceed.hffc"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/qW62s5XfFDwKkQeF_BAifwwOZ-S2gSULBPbrka2-hLDN2TlW_ijiXYPkaFOhB_WT1OzjaTD_5sqwoctmQy2qtQ=w720-h1280",
+      "localAsset": "dist/assets/products/home-first-finance-service-refresh-app.webp",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "recommendedPhotoCaption": "HomeFirst customers use this app to access loan services, including statements and repayments. The image is a company-published demonstration.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "poonawalla-fincorp",
+      "outcome": "updated",
+      "change": "Added or replaced Poonawalla Fincorp app with an inspected company-published service screen; retained useful process diagrams.",
+      "sourceURLs": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.poonawallafincorp.loan.emi.payment.card.upi.mf"
+      ],
+      "imageSource": "https://play-lh.googleusercontent.com/MxwLAwOsm7YSm1tfkROMrK62GlEvonQzxB8YOJJKFVzFLs-P6xaYhU4SMqXDfhWbL-1WlhjW5P3_WYL0a_2F=w720-h1280",
+      "localAsset": "dist/assets/products/poonawalla-fincorp-service-refresh-app.webp",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "recommendedPhotoCaption": "Poonawalla Fincorp’s app gives customers a way to request and manage loans. The image shows example service options, not a promise of approval.",
+      "limitations": "Publisher demonstration, not current account data or an offer. Selected a screen without a performance chart or a prominent advertised interest rate; no image content invented."
+    },
+    {
+      "id": "park-medi-world",
+      "outcome": "updated",
+      "change": "Added actual hospital photograph ahead of the existing medical-service illustrations.",
+      "sourceURLs": [
+        "https://www.parkhospital.in/hospital"
+      ],
+      "imageSource": "https://www.parkhospital.in/public/uploads/location - Park 47 Building_Final.jpg",
+      "localAsset": "dist/assets/products/park-medi-world-service-refresh-gurugram.webp",
+      "dimensions": [
+        932,
+        400
+      ],
+      "recommendedPhotoCaption": "Patients visit hospitals such as Park Hospital in Gurugram for tests, treatment and stays. Patients or their insurers pay for the care provided.",
+      "limitations": "Building photo establishes a real place for care, not a treatment outcome or a claim about every facility."
+    },
+    {
+      "id": "reliance-industries",
+      "outcome": "updated",
+      "change": "Replaced JioPhone/JioBharat logo tiles with actual handset images, while retaining useful retail brand tiles.",
+      "sourceURLs": [
+        "https://www.jio.com/devices/jiobharat/"
+      ],
+      "imageSource": [
+        "https://myjiostatic.cdn.jio.com/cms/assets/devices/JB_V4_Grey.webp",
+        "https://myjiostatic.cdn.jio.com/cms/assets/devices/Prima2_1000x1000px_02.webp"
+      ],
+      "recommendedPhotoCaption": "Jio sells phones such as this keypad handset and charges customers for mobile connections. Reliance also runs retail stores and other businesses.",
+      "limitations": "Product catalogue pictures show example models, not a claim that every shop has stock or that a historical promotional offer remains available."
+    },
+    {
+      "id": "bajaj-finserv",
+      "outcome": "updated",
+      "change": "Reused the inspected actual Bajaj Finance branch photograph for the group’s lending service.",
+      "sourceURLs": [
+        "https://www.bajajfinserv.in/finance-digital-annual-report-fy26/bajaj-finance-ltd-ar-2025-26-assets/pdf/bajaj-finance-AR-2025-26.pdf#page=3"
+      ],
+      "localAsset": "dist/assets/products/bajaj-finance-branch.webp",
+      "recommendedPhotoCaption": "Bajaj Finserv’s lending subsidiaries, including Bajaj Finance, serve borrowers through branches and online. Borrowers pay interest and applicable fees.",
+      "limitations": "Annual-report representative service photo; does not identify an actual loan or suggest Bajaj Finserv itself is the retail lender."
+    },
+    {
+      "id": "tcs",
+      "outcome": "updated-with-useful-workflow",
+      "sourceURLs": [
+        "https://www.tcs.com/what-we-do/services/ai-data-and-analytics"
+      ],
+      "limitations": "An explicitly labelled illustrative sequence, not an actual client project or screenshot. Billing and insurance benefits depend on the real agreement. No suitable current company-authorised service photo was verified that would explain the work better.",
+      "change": "Replaced the first opaque conceptual icon with a labelled three-step illustration of the actual paid task; retained other useful offering labels.",
+      "localAsset": "dist/assets/products/tcs-service-refresh-workflow.svg",
+      "recommendedPhotoCaption": "Business customers hire TCS to build and run software. This diagram illustrates the work, not a particular customer contract."
+    },
+    {
+      "id": "infosys",
+      "outcome": "updated-with-useful-workflow",
+      "sourceURLs": [
+        "https://www.infosys.com/products-and-platforms.html"
+      ],
+      "limitations": "An explicitly labelled illustrative sequence, not an actual client project or screenshot. Billing and insurance benefits depend on the real agreement. No suitable current company-authorised service photo was verified that would explain the work better.",
+      "change": "Replaced the first opaque conceptual icon with a labelled three-step illustration of the actual paid task; retained other useful offering labels.",
+      "localAsset": "dist/assets/products/infosys-service-refresh-workflow.svg",
+      "recommendedPhotoCaption": "Companies pay Infosys for agreed software and technology work. This is an illustrative sequence, not a real customer’s system."
+    },
+    {
+      "id": "bse",
+      "outcome": "updated-with-useful-workflow",
+      "sourceURLs": [
+        "https://nsearchives.nseindia.com/corporate/BSE1_23072026103414_NSEintimationNoticeandAR2026.pdf"
+      ],
+      "limitations": "An explicitly labelled illustrative sequence, not an actual client project or screenshot. Billing and insurance benefits depend on the real agreement. No suitable current company-authorised service photo was verified that would explain the work better.",
+      "change": "Replaced the first opaque conceptual icon with a labelled three-step illustration of the actual paid task; retained other useful offering labels.",
+      "localAsset": "dist/assets/products/bse-service-refresh-workflow.svg",
+      "recommendedPhotoCaption": "Brokers send buy and sell orders to the exchange. BSE matches compatible orders and earns exchange charges."
+    },
+    {
+      "id": "hdfc-life",
+      "outcome": "updated-with-useful-workflow",
+      "sourceURLs": [
+        "https://hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/annual-reports/Integrated-Annual-Report-FY-2025-26.pdf"
+      ],
+      "limitations": "An explicitly labelled illustrative sequence, not an actual client project or screenshot. Billing and insurance benefits depend on the real agreement. No suitable current company-authorised service photo was verified that would explain the work better.",
+      "change": "Replaced the first opaque conceptual icon with a labelled three-step illustration of the actual paid task; retained other useful offering labels.",
+      "localAsset": "dist/assets/products/hdfc-life-service-refresh-workflow.svg",
+      "recommendedPhotoCaption": "Customers pay for life cover. HDFC Life pays benefits when the policy’s conditions are met; the actual policy sets those conditions."
+    },
+    {
+      "id": "tech-mahindra",
+      "outcome": "updated-with-useful-workflow",
+      "sourceURLs": [
+        "https://insights.techmahindra.com/investors/tml-integrated-annual-report-fy-2025-2026.pdf"
+      ],
+      "limitations": "An explicitly labelled illustrative sequence, not an actual client project or screenshot. Billing and insurance benefits depend on the real agreement. No suitable current company-authorised service photo was verified that would explain the work better.",
+      "change": "Replaced the first opaque conceptual icon with a labelled three-step illustration of the actual paid task; retained other useful offering labels.",
+      "localAsset": "dist/assets/products/tech-mahindra-service-refresh-workflow.svg",
+      "recommendedPhotoCaption": "Equipment makers pay Tech Mahindra for engineering work, such as design and tests. This is an illustrative sequence, not a named customer’s project."
+    },
+    {
+      "id": "wipro",
+      "outcome": "updated-with-useful-workflow",
+      "sourceURLs": [
+        "https://www.wipro.com/content/dam/nexus/staticsites/annual-report-2025/pdf/Integrated-annual-report-2025-26.pdf"
+      ],
+      "limitations": "An explicitly labelled illustrative sequence, not an actual client project or screenshot. Billing and insurance benefits depend on the real agreement. No suitable current company-authorised service photo was verified that would explain the work better.",
+      "change": "Replaced the first opaque conceptual icon with a labelled three-step illustration of the actual paid task; retained other useful offering labels.",
+      "localAsset": "dist/assets/products/wipro-service-refresh-workflow.svg",
+      "recommendedPhotoCaption": "Companies can hire Wipro to advise on technology changes. This diagram illustrates the task, not a specific customer or contract."
+    }
+  ],
+  "guards": {
+    "businessMaps": "New or changed summaries, quick answers, groups or products require an up-to-date source-backed map; tests require named activities in the rendered page. Recognition-only updates can retain existing business explanations but are explicitly limited.",
+    "legacyBaseline": "Existing unmodified profiles are grandfathered, not certified complete. The baseline must never be refreshed to bypass evidence review.",
+    "renderedGuidance": "Every authored question, reason and How to check must reach its page.",
+    "readingOrder": "Actual financial percentages/amounts and selected unexplained accounting acronyms are blocked from the default early reading path."
+  },
+  "validation": {
+    "tests": 101,
+    "lessonErrors": 0,
+    "lessonWarnings": "10 human-reviewed proper-name/legacy warnings, no new undefined accounting terms in the default flow.",
+    "browser": {
+      "pages": 128,
+      "runtimeErrors": 0,
+      "galleriesWithDecodedImages": 30,
+      "searchChecks": 4,
+      "screenshotModes": "Desktop/mobile, light/dark"
+    },
+    "financials": "All existing numerical snapshots retained. TMPV scope label includes the already reported Others/IT services segment; evidence header records correction. Existing early percentages were moved, not recalculated."
+  },
+  "limits": "These checks prevent known regressions and require evidence for changes; factual completeness still depends on reading current primary disclosures. This is not a new full audit of every filing for all128 companies."
+}

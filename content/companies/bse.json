@@ -60,11 +60,11 @@
   "offerings": [
     {
       "name": "Share and derivatives trading",
-      "category": "Buying and selling shares and index contracts",
-      "image": "assets/products/bse-trading.svg",
+      "category": "Match compatible buy and sell orders that brokers submit.",
+      "image": "assets/products/bse-service-refresh-workflow.svg",
       "url": "https://nsearchives.nseindia.com/corporate/BSE1_23072026103414_NSEintimationNoticeandAR2026.pdf",
       "kind": "illustration",
-      "alt": "A rising and falling price line on a chart — conceptual illustration; not a photograph"
+      "alt": "BSE’s exchange matches compatible buy and sell orders submitted by brokers. Brokers pay charges for using the exchange. This is an explanatory drawing, not a photograph or real system screenshot."
     },
     {
       "name": "Listing of companies",

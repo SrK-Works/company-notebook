@@ -74,6 +74,15 @@
   },
   "offerings": [
     {
+      "name": "Tedibar packaged skin care",
+      "category": "A retail bathing-bar pack from Torrent’s consumer-health range.",
+      "image": "assets/products/core-photo-torrent-tedibar.webp",
+      "url": "https://tedibar.com/",
+      "kind": "pack",
+      "alt": "Official Tedibar bathing-bar product pack pictured on the brand’s website; the image is used to identify the product, without assessing health benefits.",
+      "credit": "Tedibar / Torrent Pharmaceuticals"
+    },
+    {
       "name": "Heart medicines",
       "category": "Branded medicines for blood pressure, cholesterol and heart failure",
       "image": "assets/products/torrent-pharmaceuticals-heart-medicines.svg",

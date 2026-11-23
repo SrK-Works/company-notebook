@@ -70,12 +70,12 @@
   },
   "offerings": [
     {
-      "name": "Loans",
-      "category": "Instalment, vehicle, business and gold loans from Bajaj Finance",
-      "image": "assets/products/bajaj-finserv-loans.svg",
-      "url": "https://www.bajajfinserv.in/finserv-digital-annual-report-fy26/assets/pdf/Bajaj%20Finserv%20Limited%20(BFS)%20AR2025-26_CTC.pdf",
-      "kind": "illustration",
-      "alt": "A stack of coins beside an arrow pointing right — conceptual illustration; not a photograph"
+      "name": "Loans through Bajaj Finance",
+      "category": "Customers use the group’s lending subsidiary for loans, with staff and digital services handling applications.",
+      "image": "assets/products/bajaj-finance-branch.webp",
+      "url": "https://www.bajajfinserv.in/finance-digital-annual-report-fy26/bajaj-finance-ltd-ar-2025-26-assets/pdf/bajaj-finance-AR-2025-26.pdf#page=3",
+      "kind": "photo",
+      "alt": "A company-published demonstration of a Bajaj Finance branch interaction; Bajaj Finance is a lending subsidiary in the Bajaj Finserv group."
     },
     {
       "name": "Home loans",

@@ -1,0 +1,63 @@
+{
+  "id": "titan-company",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "29b6da13d52a019ce4700dd5e602fdde316c6269e0e2d6234013696f480ab803",
+  "checkedSources": {
+    "businessDirectory": "https://www.titancompany.in/our-brands",
+    "groupStructure": "https://www.titanteal.com/"
+  },
+  "scopeNotes": "Added TEAL to the summary, quick answers, groups, payer/cost explanation and searchable catalogue. No new business-profit figures. Major activity families, not every brand/model or contract.",
+  "activities": [
+    {
+      "name": "Jewellery",
+      "requiredTerms": [
+        "Tanishq",
+        "CaratLane",
+        "Damas"
+      ],
+      "payment": "Customers pay for metal, stones and making the jewellery.",
+      "source": "https://www.titancompany.in/our-brands"
+    },
+    {
+      "name": "Watches",
+      "requiredTerms": [
+        "Titan",
+        "Fastrack",
+        "Helios"
+      ],
+      "payment": "Watch product sales through stores and other channels.",
+      "source": "https://www.titancompany.in/our-brands"
+    },
+    {
+      "name": "Eyewear",
+      "requiredTerms": [
+        "Titan Eye+"
+      ],
+      "payment": "Frames, lenses and related store services.",
+      "source": "https://www.titancompany.in/our-brands"
+    },
+    {
+      "name": "Lifestyle ranges",
+      "requiredTerms": [
+        "Taneira",
+        "SKINN",
+        "IRTH"
+      ],
+      "payment": "Clothing, fragrance and accessory product sales.",
+      "source": "https://www.titancompany.in/our-brands"
+    },
+    {
+      "name": "Factory engineering and components",
+      "requiredTerms": [
+        "TEAL",
+        "factory machines",
+        "aircraft parts"
+      ],
+      "payment": "Manufacturing customers buy machines that assemble/test products and precise components.",
+      "costs": "Engineering, materials, machining and testing.",
+      "boundary": "Wholly owned subsidiary; external customer work rather than only Titan’s internal watch engineering.",
+      "source": "https://www.titanteal.com/"
+    }
+  ],
+  "reviewKind": "business-scope"
+}

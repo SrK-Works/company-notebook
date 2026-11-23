@@ -38,12 +38,20 @@
       [
         "Selling through agents, brokers and online",
         "Distribution"
+      ],
+      [
+        "SBI Life Smart Care",
+        "View insurance policies, pay premiums and request policy services."
       ]
     ],
     "sources": [
       [
         "SBI Life results press release, year ended March 2026",
         "https://www.sbilife.co.in/documents/d/sbil/news-release_performance_mar-2026-final"
+      ],
+      [
+        "SBI Life Smart Care · official publisher’s app demonstration",
+        "https://play.google.com/store/apps/details?hl=en&id=com.sbilife.smartcare"
       ]
     ],
     "productSource": "https://www.sbilife.co.in/documents/d/annual-reports-fy-2025-26/microsites_annualreports26_pdf_sbi-life-integrated-annual-report-fy2026",
@@ -51,13 +59,23 @@
       "SBI Life Insurance Company Limited",
       "SBI Life Insurance Company Ltd",
       "SBI Life Insurance Company Ltd.",
-      "SBI Life"
+      "SBI Life",
+      "SBI Life Smart Care"
     ],
-    "productNote": "Plan types named in SBI Life’s 2025–26 integrated annual report. SBI Life is a separate listed company; State Bank of India is its largest shareholder and its branches sell most of its plans, but the bank’s own business is on its own page. The report’s photographs are advertising scenes and group portraits, so pictures are original illustrations.",
+    "productNote": "Selected offerings. App screens are company-published demonstrations, not actual customer accounts; use the source for current features and terms.",
     "checked": "14 November 2026",
     "reviewed": "14 November 2026"
   },
   "offerings": [
+    {
+      "name": "SBI Life Smart Care",
+      "category": "View insurance policies, pay premiums and request policy services.",
+      "image": "assets/products/sbi-life-service-refresh-app.webp",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.sbilife.smartcare",
+      "kind": "pack",
+      "fit": "wide",
+      "alt": "Company-published demonstration of SBI Life Smart Care; example app screen, not an actual customer account."
+    },
     {
       "name": "Protection plans",
       "category": "Cover that pays a lump sum to the family on death",

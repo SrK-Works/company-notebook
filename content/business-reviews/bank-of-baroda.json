@@ -1,0 +1,27 @@
+{
+  "id": "bank-of-baroda",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "2b3ae0cbe1f51c9c7d3b8a11ba97f184737cd28dcd6acb894a20ce9652fc4f49",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=com.bankofbaroda.bobworlddmb",
+    "groupStructure": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/shareholders-corner2/2026/26-06/annualreport-03-26.pdf"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "bob World",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=com.bankofbaroda.bobworlddmb",
+      "requiredTerms": [
+        "bob World"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/shareholders-corner2/2026/26-06/annualreport-03-26.pdf",
+      "requiredTerms": [
+        "Accounts and deposits"
+      ]
+    }
+  ]
+}

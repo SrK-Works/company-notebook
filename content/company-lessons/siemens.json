@@ -148,6 +148,10 @@
     {
       "title": "How to read the figures",
       "text": "This is one 18-month period, 1 October 2024 to 31 March 2026, because Siemens moved its year-end to March. It is not a 12-month year, so do not compare it with one or read it as a year. The figures are consolidated, meaning Siemens Limited and its subsidiaries together, and cover continuing businesses only. The Energy business, split off into a separate company (a demerger), and the motors business, agreed for sale, are shown separately. Segment result is a segment's profit before shared income, finance costs and tax, so it is not profit after tax. Continuing profit is after a one-off ₹74.3 crore cost: the new Labour Codes, the government's revised labour laws, raised retirement-pay and leave provisions. No customer is above a tenth of revenue."
+    },
+    {
+      "title": "The source’s operating measures",
+      "text": "The report says about 90% of the technology in its new locomotives is made in India. Local making fits the focus on products made in India for India and the world."
     }
   ],
   "stepsTitle": "From winning an order to years of maintenance.",
@@ -180,7 +184,7 @@
     },
     {
       "title": "Local manufacturing",
-      "text": "The report says about 90% of the technology in its new locomotives is made in India. Local making fits the focus on products made in India for India and the world."
+      "text": "Making much of a locomotive’s equipment in India can support local supply and repairs. Local production still needs reliable parts, trained staff and quality checks."
     }
   ],
   "hurts": [
@@ -197,7 +201,7 @@
       "text": "Typically, locomotive and signalling projects run over many years, so money is spent on design and building well before it is fully collected."
     }
   ],
-  "checked": "14 November 2026",
+  "checked": "23 November 2026",
   "products": [
     [
       "Factory automation",

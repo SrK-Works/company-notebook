@@ -106,6 +106,14 @@
   },
   "offerings": [
     {
+      "name": "Park Hospital, Sector 47, Gurugram",
+      "category": "One of the group’s hospitals, where patients visit for tests, treatment or a stay.",
+      "image": "assets/products/park-medi-world-service-refresh-gurugram.webp",
+      "url": "https://www.parkhospital.in/hospital",
+      "kind": "photo",
+      "alt": "Park Hospital’s Sector 47 building in Gurugram, photographed from above and published in its hospital directory."
+    },
+    {
       "name": "Cardiac sciences",
       "category": "Heart care",
       "image": "assets/products/park-medi-world-visual-10.webp",

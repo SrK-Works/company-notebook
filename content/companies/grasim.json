@@ -67,6 +67,24 @@
   },
   "offerings": [
     {
+      "name": "Birla Opus paints",
+      "category": "Grasim’s paint business supplies dealers, painters and households; this company-published image shows paint supplies.",
+      "image": "assets/products/core-photo-grasim-paint-supplies.webp",
+      "url": "https://www.grasim.com/about-us/our-businesses/paints",
+      "kind": "photo",
+      "alt": "Open paint cans, brushes and colour samples pictured on Grasim’s official paint-business page; representative supplies rather than a labelled individual pack.",
+      "credit": "Grasim / Birla Opus"
+    },
+    {
+      "name": "Birla Opus Paint Studio",
+      "category": "A physical display space where shoppers can see colours and finishes.",
+      "image": "assets/products/core-photo-grasim-paint-studio.webp",
+      "url": "https://www.grasim.com/about-us/our-businesses/paints",
+      "kind": "photo",
+      "alt": "Interior of a Birla Opus Paint Studio with displays of colours and finishes, as published by Grasim.",
+      "credit": "Grasim / Birla Opus"
+    },
+    {
       "name": "Fibre for clothes",
       "category": "Viscose staple fibre made from wood pulp",
       "image": "assets/products/grasim-fibre.svg",
@@ -97,14 +115,6 @@
       "url": "https://www.grasim.com/integrated-annual-report-2025-26/pdf/MDA.pdf",
       "kind": "illustration",
       "alt": "A laboratory flask — conceptual illustration; not a photograph"
-    },
-    {
-      "name": "Birla Opus paints",
-      "category": "Paints, putty and wallpapers sold through dealers",
-      "image": "assets/products/grasim-paints.svg",
-      "url": "https://www.grasim.com/integrated-annual-report-2025-26/pdf/MDA.pdf",
-      "kind": "illustration",
-      "alt": "A paint can — conceptual illustration; not a photograph"
     },
     {
       "name": "Birla Pivot website",

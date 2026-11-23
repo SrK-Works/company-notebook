@@ -1,0 +1,45 @@
+{
+  "id": "tata-motors-passenger-vehicles",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "ea4b5942dca8f51ef401cb5bd7fab14213a62454b9ebe7fce1700c7190552182",
+  "checkedSources": {
+    "businessDirectory": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b37e4ca4-826d-4b6c-b250-fcdf423e6bc4.pdf",
+    "groupStructure": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_201189_14102026181813_iXBRL_WEB.html"
+  },
+  "scopeNotes": "Added Tata Technologies as an actual paid service business across opening, quick answers, product group and catalogue. Replaced sales=cash statement and clarified dealer settlement. Removed misleading financialNotes phrase restricting consolidated scope to cars/JLR only; all amounts remain unchanged. Corporate passenger-car product homepage returned502 in this session; vehicle families retain existing verified annual-report evidence. Current parent boundary independently checked in retrievable October filing.",
+  "activities": [
+    {
+      "name": "Tata passenger cars and fuel variants",
+      "requiredTerms": [
+        "Tata",
+        "electric cars",
+        "compressed natural gas"
+      ],
+      "payment": "Vehicle sales to dealers/retailers; the driver pays the seller.",
+      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b37e4ca4-826d-4b6c-b250-fcdf423e6bc4.pdf"
+    },
+    {
+      "name": "Jaguar Land Rover",
+      "requiredTerms": [
+        "Jaguar Land Rover",
+        "Range Rover",
+        "Defender"
+      ],
+      "payment": "Vehicle sales through overseas retail routes.",
+      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b37e4ca4-826d-4b6c-b250-fcdf423e6bc4.pdf"
+    },
+    {
+      "name": "Engineering and technology services",
+      "requiredTerms": [
+        "Tata Technologies",
+        "manufacturers",
+        "software"
+      ],
+      "payment": "Other manufacturers pay for engineers and technology services.",
+      "costs": "Staff, software and computing services.",
+      "boundary": "Controlled, separately listed subsidiary. Different from spending on the group’s own next car model; not the entire Tata group’s technology companies.",
+      "source": "https://www.tata.com/business/tata-technologies"
+    }
+  ],
+  "reviewKind": "business-scope"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "canara-bank",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "bf384ade15559fd2c574882103f7b709b348ed33406c1bdf854d94dec0331355",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=com.canarabank.mobility",
+    "groupStructure": "https://www.canarabank.bank.in/documents/d/guest/annual-20report-202025-26"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "Canara ai1",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=com.canarabank.mobility",
+      "requiredTerms": [
+        "Canara ai1"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://www.canarabank.bank.in/documents/d/guest/annual-20report-202025-26",
+      "requiredTerms": [
+        "Accounts and deposits"
+      ]
+    }
+  ]
+}

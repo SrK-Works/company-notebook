@@ -1,0 +1,27 @@
+{
+  "id": "sbi-life",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "19ecd5e55b85d3fb95c1d85887999afbc41104c4e1b1124ae817cc05a6043189",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=com.sbilife.smartcare",
+    "groupStructure": "https://www.sbilife.co.in/documents/d/annual-reports-fy-2025-26/microsites_annualreports26_pdf_sbi-life-integrated-annual-report-fy2026"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "SBI Life Smart Care",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=com.sbilife.smartcare",
+      "requiredTerms": [
+        "SBI Life Smart Care"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://www.sbilife.co.in/documents/d/annual-reports-fy-2025-26/microsites_annualreports26_pdf_sbi-life-integrated-annual-report-fy2026",
+      "requiredTerms": [
+        "Protection plans"
+      ]
+    }
+  ]
+}

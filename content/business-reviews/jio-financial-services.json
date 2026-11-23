@@ -1,0 +1,27 @@
+{
+  "id": "jio-financial-services",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "0cf243a2eb508c7de32ce99df6f22a3db14db548bbdd2350335a30d2de7dc41a",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=in.jfs.jiofinance",
+    "groupStructure": "https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_03082026124905_JFSLNoticeandAR.pdf"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "JioFinance app",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=in.jfs.jiofinance",
+      "requiredTerms": [
+        "JioFinance app"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_03082026124905_JFSLNoticeandAR.pdf",
+      "requiredTerms": [
+        "Loans"
+      ]
+    }
+  ]
+}

@@ -146,6 +146,14 @@
   },
   "offerings": [
     {
+      "name": "JioBharat V4",
+      "category": "A keypad phone with a screen, navigation keys and a number pad.",
+      "image": "assets/products/reliance-industries-service-refresh-reliance-jiobharat-v4.webp",
+      "url": "https://www.jio.com/devices/jiobharat/",
+      "kind": "pack",
+      "alt": "Official Jio catalogue image showing the actual JioBharat V4 handset, with a screen and physical keypad."
+    },
+    {
       "name": "JioMart",
       "category": "Retail / digital brand",
       "image": "assets/products/reliance-industries-130.webp",
@@ -178,20 +186,12 @@
       "alt": "AJIO brand mark from Reliance’s official brand directory"
     },
     {
-      "name": "JioPhone",
-      "category": "Digital devices",
-      "image": "assets/products/reliance-industries-134.webp",
-      "url": "https://www.ril.com/about/products-brands",
-      "kind": "brand",
-      "alt": "JioPhone brand mark from Reliance’s official brand directory"
-    },
-    {
-      "name": "JioBharat",
-      "category": "Digital devices",
-      "image": "assets/products/reliance-industries-135.webp",
-      "url": "https://www.ril.com/about/products-brands",
-      "kind": "brand",
-      "alt": "JioBharat brand mark from Reliance’s official brand directory"
+      "name": "JioPhone Prima 2",
+      "category": "A keypad phone sold through the Jio device range.",
+      "image": "assets/products/reliance-industries-service-refresh-reliance-jiophone-prima2.webp",
+      "url": "https://www.jio.com/devices/jiobharat/",
+      "kind": "pack",
+      "alt": "Official Jio catalogue image showing the actual JioPhone Prima 2 handset, with a screen and physical keypad."
     },
     {
       "name": "Hamleys",

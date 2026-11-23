@@ -1,0 +1,27 @@
+{
+  "id": "union-bank-of-india",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "24fed488bc89537abe4320f822eae1c4e41af8c45cd3f435d0086fe55d131645",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=com.infrasoft.uboi",
+    "groupStructure": "https://www.unionbankofindia.bank.in/pdf/financial-result-april-2026.pdf"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "Union ease",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=com.infrasoft.uboi",
+      "requiredTerms": [
+        "Union ease"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://www.unionbankofindia.bank.in/pdf/financial-result-april-2026.pdf",
+      "requiredTerms": [
+        "Accounts and deposits"
+      ]
+    }
+  ]
+}

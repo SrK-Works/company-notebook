@@ -63,11 +63,11 @@
   "offerings": [
     {
       "name": "Consulting and AI advice",
-      "category": "Advice on how a business can use technology and AI",
-      "image": "assets/products/wipro-consulting.svg",
+      "category": "Help companies plan business and technology changes.",
+      "image": "assets/products/wipro-service-refresh-workflow.svg",
       "url": "https://www.wipro.com/content/dam/nexus/staticsites/annual-report-2025/pdf/Integrated-annual-report-2025-26.pdf",
       "kind": "illustration",
-      "alt": "A light bulb — conceptual illustration; not a photograph"
+      "alt": "An illustrative consulting sequence: a company explains a problem, Wipro helps plan technology changes, and the customer pays for the agreed advice. This is an explanatory drawing, not a photograph or real system screenshot."
     },
     {
       "name": "Technology services",

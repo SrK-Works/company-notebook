@@ -10,13 +10,19 @@
     "color": "#382679",
     "bg": "#f0ecfc",
     "tag": "Loans for people and small businesses",
-    "sources": [],
+    "sources": [
+      [
+        "Poonawalla Fincorp app · official publisher’s app demonstration",
+        "https://play.google.com/store/apps/details?hl=en&id=com.poonawallafincorp.loan.emi.payment.card.upi.mf"
+      ]
+    ],
     "productSource": "https://poonawallafincorp.com/",
     "checked": "18 November 2026",
     "reviewed": "18 November 2026",
     "aliases": [
       "Poonawalla Fincorp",
-      "Poonawalla Finance"
+      "Poonawalla Finance",
+      "Poonawalla Fincorp app"
     ],
     "products": [
       [
@@ -54,10 +60,24 @@
       [
         "Supply-chain finance",
         "Loans that help firms bridge the wait between paying suppliers and collecting from customers."
+      ],
+      [
+        "Poonawalla Fincorp app",
+        "Apply for loans, view loan details and manage payments."
       ]
-    ]
+    ],
+    "productNote": "Selected offerings. App screens are company-published demonstrations, not actual customer accounts; use the source for current features and terms."
   },
   "offerings": [
+    {
+      "name": "Poonawalla Fincorp app",
+      "category": "Apply for loans, view loan details and manage payments.",
+      "image": "assets/products/poonawalla-fincorp-service-refresh-app.webp",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.poonawallafincorp.loan.emi.payment.card.upi.mf",
+      "kind": "pack",
+      "fit": "wide",
+      "alt": "Company-published demonstration of Poonawalla Fincorp app; example app screen, not an actual customer account."
+    },
     {
       "name": "Personal loans",
       "category": "Money for individual expenses, repaid over time",

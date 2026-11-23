@@ -153,6 +153,10 @@
     {
       "title": "Year ended 31 March 2026, audited",
       "text": "These figures are consolidated, meaning GAIL and its subsidiaries together, including its wholly owned city gas company. Joint ventures and associates such as Indraprastha Gas and Mahanagar Gas are not added line by line; only GAIL’s share of their profit is counted. Segment result is a business’s profit before interest and tax. Segment revenue counts sales between segments, so the rows add up to more than the group’s revenue. Petrochemicals lost money. There were no exceptional (one-off) items this year, but tax includes a credit for earlier periods. The year before included a one-off ₹2,440 crore from an LNG supplier, paid to settle a dispute over undelivered cargoes."
+    },
+    {
+      "title": "The source’s operating measures",
+      "text": "The report says GAIL carries about 65% of the gas moved through India’s transmission pipes. A network that is hard to copy gives it steady fee income whoever sells the gas."
     }
   ],
   "stepsTitle": "From gas well or ship to factory and kitchen.",
@@ -177,7 +181,7 @@
   "helps": [
     {
       "title": "Pipes that many gas buyers rely on",
-      "text": "The report says GAIL carries about 65% of the gas moved through India’s transmission pipes. A network that is hard to copy gives it steady fee income whoever sells the gas."
+      "text": "Its extensive pipeline network is difficult to copy. Gas sellers can pay to use those pipes, giving GAIL transport-fee income as well as income from its own gas sales."
     },
     {
       "title": "Several ways to get gas",
@@ -202,7 +206,7 @@
       "text": "The report says GAIL largely imports LNG, capital goods and spares, and has a policy to manage the exposure. For example, a weaker rupee makes these dearer."
     }
   ],
-  "checked": "14 November 2026",
+  "checked": "23 November 2026",
   "products": [
     [
       "Gas pipelines",

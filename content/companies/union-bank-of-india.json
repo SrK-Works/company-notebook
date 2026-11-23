@@ -33,7 +33,7 @@
       ],
       [
         "Union ease",
-        "Personal mobile banking for accounts and payments"
+        "View accounts, send money and control debit-card settings by phone."
       ],
       [
         "Union e-biz",
@@ -56,22 +56,36 @@
       [
         "National Stock Exchange stock page",
         "https://www.nseindia.com/get-quote/slb/UNIONBANK/Union-Bank-of-India"
+      ],
+      [
+        "Union ease · official publisher’s app demonstration",
+        "https://play.google.com/store/apps/details?hl=en&id=com.infrasoft.uboi"
       ]
     ],
     "productSource": "https://www.unionbankofindia.bank.in/en/home",
-    "productNote": "Selected services named by the bank. The illustrations explain how the services are used and do not show real cards, forms or app screens.",
+    "productNote": "Selected offerings. App screens are company-published demonstrations, not actual customer accounts; use the source for current features and terms.",
     "aliases": [
       "Union Bank",
       "UBI",
       "Union Bank of India",
       "Union Mutual Fund",
       "Star Union Dai-ichi",
-      "SUD Life"
+      "SUD Life",
+      "Union ease"
     ],
     "checked": "15 November 2026",
     "reviewed": "15 November 2026"
   },
   "offerings": [
+    {
+      "name": "Union ease",
+      "category": "View accounts, send money and control debit-card settings by phone.",
+      "image": "assets/products/union-bank-of-india-service-refresh-app.webp",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.infrasoft.uboi",
+      "kind": "pack",
+      "fit": "wide",
+      "alt": "Company-published demonstration of Union ease; example app screen, not an actual customer account."
+    },
     {
       "name": "Savings accounts",
       "category": "An everyday place to keep money and make payments",
@@ -111,14 +125,6 @@
       "url": "https://www.unionbankofindia.bank.in/en/details/union-msme-suvidha",
       "kind": "illustration",
       "alt": "Illustration of a small shop with stocked shelves, representing borrowing for business"
-    },
-    {
-      "name": "Union ease",
-      "category": "Personal mobile banking for accounts and payments",
-      "image": "assets/products/union-bank-of-india-mobile.svg",
-      "url": "https://www.unionbankofindia.bank.in/en/details/union-ease",
-      "kind": "illustration",
-      "alt": "Illustration of a phone sending a payment; no real app screen is shown"
     },
     {
       "name": "Union e-biz",

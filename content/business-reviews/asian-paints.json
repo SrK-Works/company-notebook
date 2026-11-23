@@ -1,0 +1,54 @@
+{
+  "id": "asian-paints",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "d0735fc9cacb67c955f2d9c7e81cca34e64d123e4f49d58f9f4006cd958fc6bc",
+  "checkedSources": {
+    "businessDirectory": "https://www.asianpaints.com/content/annualreport/annual-report-25-26.html",
+    "groupStructure": "https://nsearchives.nseindia.com/annual_reports/AR_29385_ASIANPAINT_2025_2026_A_26278926_12062026160918.pdf"
+  },
+  "scopeNotes": "Added concise secondary business group and searchable product names. Kept the core paint/home-decor opening concise. No financial amounts added or changed. Business family coverage, not exhaustive SKU/overseas subsidiary review. The previous PDF retrieval limit is now cleared.",
+  "activities": [
+    {
+      "name": "Paints and surface preparation",
+      "requiredTerms": [
+        "Royale",
+        "SmartCare",
+        "WoodTech"
+      ],
+      "payment": "Goods sold through dealers and to other buyers.",
+      "source": "https://www.asianpaints.com/content/annualreport/annual-report-25-26.html"
+    },
+    {
+      "name": "Home improvement services and products",
+      "requiredTerms": [
+        "Beautiful Homes",
+        "kitchen",
+        "lighting"
+      ],
+      "payment": "Materials, fitted products and agreed work; labour and completion costs differ from paint tins.",
+      "source": "https://www.asianpaints.com/content/annualreport/annual-report-25-26.html"
+    },
+    {
+      "name": "Factory coatings and international paints",
+      "requiredTerms": [
+        "industrial coatings",
+        "overseas"
+      ],
+      "payment": "Coating and paint product sales; group entity/joint-arrangement scope matters.",
+      "source": "https://www.asianpaints.com/content/annualreport/annual-report-25-26.html"
+    },
+    {
+      "name": "White cement and clinker",
+      "requiredTerms": [
+        "Asian White",
+        "white cement",
+        "clinker"
+      ],
+      "payment": "Manufacture/export product sales from the UAE business.",
+      "costs": "Materials, energy, staff and transport.",
+      "boundary": "Controlled group business through AWCHL/AWI, with outside owners; not a newly invented paint brand or claim of wholly owned holding company.",
+      "source": "https://www.asianpaints.com/content/annualreport/annual-report-25-26.html"
+    }
+  ],
+  "reviewKind": "business-scope"
+}

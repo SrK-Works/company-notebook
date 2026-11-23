@@ -31,7 +31,7 @@ Hand-written site files in `dist/`:
 
 ## The company page
 
-Every company has a lesson and the same page: photos (a mosaic when the company has at least five) or the product shelf, four quick answers, how the work moves (`steps`, under an optional `stepsTitle`), what helps and what could hurt, then the figures and the sources. Everything else in the lesson (service groups, words worth knowing, what makes the business different, risks, what to check next, the latest development, any made-up example and the full product list) sits under "Go deeper", collapsed. A made-up example is always labelled "Illustration · made-up numbers, not the company’s figures".
+Every company has a lesson and the same page: photos (a mosaic when the company has at least five) or the product shelf, four quick answers, how the work moves (`steps`, under an optional `stepsTitle`), what helps and what could hurt, a primary research question with expandable investigation steps, then the figures and the sources. The primary question and its practical steps stay before the figures. The other research questions remain available under “Go deeper”. Everything else in the lesson (service groups, words worth knowing, what makes the business different, risks, what to check next, the latest development, any made-up example and the full product list) sits under "Go deeper", collapsed. A made-up example is always labelled "Illustration · made-up numbers, not the company’s figures".
 
 The format is defined once in `content/lesson-template/template.json`: the sections, what each answers for a beginner, size limits and the rules (money amounts only in `financialNotes`, https sources, a dated check). `node scripts/check-lessons.cjs [company…]` checks lessons against it. Errors block publishing; warnings (for example an abbreviation used without a definition) need a person to read them.
 
@@ -106,3 +106,9 @@ The checked-in records remain the source for publication on GitHub Pages. Use th
 - The quick answers, helps and hurts for 36 companies were rewritten on 11 November 2026 from each lesson's own checked sections, and the ITC, Nestlé India, Britannia, Marico and DMart lessons were rebuilt from their earlier checked pages. No person has read them yet.
 - Nestlé India's website blocks automated reading, so its sources were last read on 29 October 2026.
 - The lesson checker still reports 38 warnings, mostly abbreviations used before they are defined. They need a content pass.
+
+### Business-scope checks
+
+New companies and changes to summaries, quick answers, business groups or product lists need a source-backed map in `content/business-reviews/<id>.json`. Record the official business-directory and group-structure sources, the material activities a reader must see, and the review limits. `scripts/lib/business-coverage.cjs` computes a fingerprint for those scope fields; the tests reject a stale map or a missing activity in the rendered page. Existing unchanged profiles use an explicitly unverified compatibility baseline. It is not a claim of complete coverage and must not be refreshed to bypass a review.
+
+These checks catch regressions and force an explicit source review; identifying every material business still requires reading current company disclosures. `npm test` also checks all five research instructions reach every page and keeps financial percentages and selected accounting acronyms out of the default business-first reading flow.

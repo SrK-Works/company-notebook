@@ -68,11 +68,11 @@
   "offerings": [
     {
       "name": "Protection plans",
-      "category": "Cover that pays a lump sum to the family on death",
-      "image": "assets/products/hdfc-life-protection.svg",
+      "category": "Provide life cover and pay valid claims under the policy.",
+      "image": "assets/products/hdfc-life-service-refresh-workflow.svg",
       "url": "https://hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/annual-reports/Integrated-Annual-Report-FY-2025-26.pdf",
       "kind": "illustration",
-      "alt": "A shield with a tick — conceptual illustration; not a photograph"
+      "alt": "An illustrative life-policy sequence: a customer pays for cover, the policy remains in force under its terms, and the insurer pays the benefit for a valid claim. This is an explanatory drawing, not a photograph or real system screenshot."
     },
     {
       "name": "Savings plans",

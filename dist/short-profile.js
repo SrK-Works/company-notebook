@@ -10,7 +10,6 @@ window.shortProfile=(()=>{
   },
   rentomojo:{
    lead:'Customers pay Rentomojo monthly to use furniture and appliances they don’t need to buy.',
-   watch:['How often is its furniture out on rent?','A sofa in storage still costs money but earns no rent.'],
    cue:'Compare profit before and after tax. A tax credit lifted reported profit without adding rental income.',
    skipContext:true
   },
@@ -20,27 +19,22 @@ window.shortProfile=(()=>{
   },
   'glass-wall-systems':{
    lead:'Developers pay for glass exterior walls that Glass Wall Systems designs, makes and fits.',
-   watch:['Are signed projects turning into finished walls?','Signed orders still need crews, materials and site access.'],
    cue:'This is whole-company profit. There’s no separate figure for glass walls.'
   },
   delhivery:{
    lead:'Online shops and other senders pay Delhivery to collect, sort and deliver parcels like this one.',
-   watch:['Are parcels growing faster than costs?','More deliveries help when the extra fees cover the extra work.'],
    cue:'Compare delivery and other service fees with the profit left after costs and tax.'
   },
   'polycab-india':{
    lead:'Dealers buy insulated wire like this from Polycab and sell it to electricians and builders.',
-   watch:['Did Polycab sell more wire, or did prices rise?','Higher copper prices can lift sales even when the same length of wire is sold.'],
    cue:'Compare Wires and Cables with the group that sells fans, lights and switches. The result column shows what each business earned on the company’s reporting basis.'
   },
   ntpc:{
    lead:'At this coal-fired station, NTPC makes electricity and sells it to buyers such as local power suppliers.',
-   watch:['Are new stations ready to sell electricity?','A station costs money to build before it can earn by supplying power.'],
    cue:'Start with Generation of energy. This row combines power sources, so it does not show separate profits for coal and renewables.'
   },
   swiggy:{
    lead:'A food order helps Swiggy earn fees from restaurants and delivery charges from customers.',
-   watch:['Are customers coming back to order again?','Discounts can bring in orders without showing whether customers will return.'],
    cue:'Compare Food Delivery with Quick Commerce (Instamart). Which shows a loss?'
   }
  };
@@ -49,7 +43,7 @@ window.shortProfile=(()=>{
   const trial=pilot[c.id];
   const lead=trial?.lead||l.photoCaption;
   const cue=trial?.cue||l.financialCue;
-  const watch=trial?.watch||((lead||cue)?l.watch[0]:null);
+  const watch=l.watch[0];
   const offerings=window.PRODUCT_VISUALS?.[c.id]||[];
   const photos=offerings.filter(p=>p.kind==='photo');
   const extraVisuals=offerings.filter(p=>p.kind==='generic'||p.kind==='pack');
@@ -67,7 +61,7 @@ window.shortProfile=(()=>{
    ['How the business works',`<p>${safe(l.description)}</p><div class="sp-blocks">${l.basics.map(block).join('')}</div>`],
    ['What makes this business different',`<div class="sp-blocks">${l.specifics.map(block).join('')}</div>`],
    ['What else could go wrong',`<div class="sp-blocks">${l.risks.map(([n,d])=>`<div><h4>${safe(n)}</h4><p>${safe(d)}</p></div>`).join('')}</div>`],
-   ['What to check next',`<div class="sp-blocks">${(watch?l.watch.slice(1):l.watch).map(([q,why,how])=>`<div><h4>${safe(q)}</h4><p>${safe(why)}</p><p class="sp-how"><strong>How to look:</strong> ${safe(how)}</p></div>`).join('')}</div><p class="source-note">Research prompts, not findings.</p>`],
+   ['What to check next',`<div class="sp-blocks">${l.watch.slice(1).map(([q,why,how])=>`<div><h4>${safe(q)}</h4><p>${safe(why)}</p><p class="sp-how"><strong>How to look:</strong> ${safe(how)}</p></div>`).join('')}</div><p class="source-note">Research prompts, not findings.</p>`],
    ...(trial?.skipContext?[]:[['A recent development',`<div class="sp-blocks"><div><h4>${safe(l.context[0])}</h4><p>${safe(l.context[1])}</p></div></div>`]]),
    ...(l.illustration?.length?[['A made-up example',l.illustration.map(madeUp).join('')]]:[]),
   ];
@@ -78,9 +72,9 @@ window.shortProfile=(()=>{
 ${visuals}
 <section class="sp-section" id="quick"><div class="number">In one minute</div><h2>What is this business?</h2><div class="sp-quick">${l.quick.map(q=>`<div class="sp-card"><h3>${safe(q.title)}</h3><p>${safe(q.text)}</p></div>`).join('')}</div></section>
 <section class="sp-section" id="how"><div class="number">How the work moves</div><h2>${safe(l.stepsTitle||'From the work to the payment.')}</h2><ol class="sp-flow">${l.steps.map(s=>`<li><strong>${safe(s.title)}</strong><span>${safe(s.text)}</span></li>`).join('')}</ol></section>
-<section class="sp-section" id="balance"><div class="number">Weighing it up</div><h2>What helps, and what could hurt.</h2><div class="sp-balance"><div class="sp-helps"><h3>What helps</h3>${l.helps.map(block).join('')}</div><div class="sp-hurts"><h3>What could hurt</h3>${l.hurts.map(block).join('')}</div></div><p class="source-note">What the company’s own documents show, not a forecast or advice.</p></section>
+<section class="sp-section" id="balance"><div class="number">Weighing it up</div><h2>What helps, and what could hurt.</h2><div class="sp-balance"><div class="sp-helps"><h3>What helps</h3>${l.helps.map(block).join('')}</div><div class="sp-hurts"><h3>What could hurt</h3>${l.hurts.map(block).join('')}</div></div><p class="source-note">What the company’s own documents show, not a forecast or advice.</p><aside class="sp-research" aria-labelledby="research-question"><h3 id="research-question">A question to take with you</h3><p class="sp-watch"><strong>${safe(watch[0])}</strong> ${safe(watch[1])}</p><details class="sp-more"><summary>How to check</summary><p>${safe(watch[2])}</p><p class="source-note">A research prompt, not a finding.</p></details></aside></section>
 <section class="sp-section" id="deeper"><div class="number">If you want more</div><h2>Go deeper.</h2>${deeper.map(([t,body])=>`<details class="sp-more"><summary>${safe(t)}</summary>${body}</details>`).join('')}${fullList}</section>
-<section class="sp-section" id="money"><div class="number">The numbers</div><h2>Check the figures.</h2>${watch?`<p class="sp-watch"><strong>${safe(watch[0])}</strong> ${safe(watch[1])}</p>`:''}${quarterly}${window.companyFinancials.render(c,{readingCue:cue,showAnnualLabel:!!quarterly})}<details class="sp-more"><summary>How to read these figures</summary>${older}<div class="sp-blocks">${l.financialNotes.map(block).join('')}</div></details></section>
+<section class="sp-section" id="money"><div class="number">The numbers</div><h2>Check the figures.</h2>${quarterly}${window.companyFinancials.render(c,{readingCue:cue,showAnnualLabel:!!quarterly})}<details class="sp-more"><summary>How to read these figures</summary>${older}<div class="sp-blocks">${l.financialNotes.map(block).join('')}</div></details></section>
 <section class="sp-section" id="sources"><div class="number">Check the original</div><h2>Go straight to the source.</h2>${profileSources(c).map(([name,url])=>`<a class="source-link" href="${safe(url)}" target="_blank" rel="noopener">${safe(name)} ↗</a>`).join('')}<p class="source-note">Business lesson checked ${safe(l.checked)}. Check current filings before making a financial decision. For learning, not a stock recommendation.</p>
 <div class="sp-feedback"><span>Did the business make more sense?</span><button class="button secondary" data-feedback="clear" data-company="${c.id}">Yes, clearer now</button><button class="button secondary" data-feedback="unclear" data-company="${c.id}">Still have questions</button><button class="button secondary" data-correction="${c.id}">Suggest a correction</button></div><div id="feedback-form"></div></section>`;
  };

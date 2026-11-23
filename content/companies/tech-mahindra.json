@@ -64,11 +64,11 @@
   "offerings": [
     {
       "name": "Engineering services",
-      "category": "Designing and testing products, software inside devices, and chips",
-      "image": "assets/products/tech-mahindra-engineering-services.svg",
+      "category": "Design and test parts, equipment and software for manufacturers.",
+      "image": "assets/products/tech-mahindra-service-refresh-workflow.svg",
       "url": "https://insights.techmahindra.com/investors/tml-integrated-annual-report-fy-2025-2026.pdf",
       "kind": "illustration",
-      "alt": "A cog wheel — conceptual illustration; not a photograph"
+      "alt": "An illustrative engineering-service sequence: an equipment maker states what it needs, Tech Mahindra engineers design and test, and the customer pays under its contract. This is an explanatory drawing, not a photograph or real system screenshot."
     },
     {
       "name": "Business process services",

@@ -13,6 +13,8 @@ The intended reader is beginning an investing journey and may never have encount
 - Build from basic understanding to company-specific questions and risks, then actual financial figures at the end. Preserve verified financial definitions, sources, dates and reporting scope. Never invent product or brand profit.
 - Rewrite unclear text instead of stacking another repetitive explanation on top. The one-minute overview should be a short orientation; deeper sections must add concrete understanding.
 
+New companies and changes to a company’s business scope require a source-backed record in `content/business-reviews/<id>.json`. Compare the current official business directory and group-company disclosures, name the material operating activities independently of the existing page, then check that each reaches the rendered page and search catalogue. Explain omissions or uncertain boundaries in the review. A passing page-layout test is not evidence that the business list is complete. The legacy baseline is a compatibility record, not a verified business inventory; do not refresh it to bypass a review.
+
 Before publishing, read the opening as someone unfamiliar with the industry. They should be able to answer: What does the company actually do? Who pays it and for what? What costs money? What could make the business harder? Explain any word required to answer those questions.
 
 For the rollout plan, batch status, pipeline and push rules, read `docs/rollout.md`.

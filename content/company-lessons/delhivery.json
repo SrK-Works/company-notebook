@@ -87,13 +87,13 @@
     },
     {
       "title": "Delhivery bills the sender and collects the money",
-      "text": "Delhivery bills the sender, not the buyer, and the sender pays under agreed terms. Revenue (the bill), profit (what is left after costs) and cash received (money in the bank) are three different things. On its own measure, Delhivery’s gap between collecting from customers and paying suppliers was 5 days in September 2026, down from 11 days in March 2026."
+      "text": "Delhivery bills the sender, not the buyer, under agreed terms. Revenue is the service earned; cash arrives when collected. Cash-on-delivery money collected for the seller is different from Delhivery’s own fee."
     }
   ],
   "helps": [
     {
       "title": "More parcels are moving through the network",
-      "text": "Delhivery carried 40% more express parcels in the year to March 2026 than a year earlier, and 32% more in the quarter to 30 September 2026. Part of this came from buying Ecom Express. More parcels through the same hubs and trucks can lower the cost of each one."
+      "text": "More parcels through the same hubs and trucks can spread the cost of each delivery. Some growth came from buying Ecom Express, so it is worth separating acquired work from growth in the existing network."
     },
     {
       "title": "Parcels and freight share one network",
@@ -107,7 +107,7 @@
   "hurts": [
     {
       "title": "Very little of each fee becomes profit",
-      "text": "In the year to March 2026, profit after tax was about 1.4% of total income. A small rise in costs, or a small fall in fees, can remove most of it."
+      "text": "Little of each fee remained after costs in the annual accounts. Higher costs or lower delivery fees can quickly reduce what is left."
     },
     {
       "title": "Fuel and wages push costs up first",
@@ -119,7 +119,7 @@
     },
     {
       "title": "New services are still losing money",
-      "text": "Delhivery Local, Delhivery Rapid and its financial services business together lost money at the adjusted EBITDA level in every quarter shown in its latest presentation. They may take time to grow, or may not."
+      "text": "New delivery services and the financial-services business need spending before they can establish enough repeat business. Management reports losses for these activities on its adjusted earnings measure."
     }
   ],
   "specifics": [
@@ -147,8 +147,8 @@
   "watch": [
     [
       "Are parcels growing faster than costs?",
-      "Delhivery earns money only if each extra parcel adds more fee than cost.",
-      "Compare growth in express parcel volume and express revenue in each quarterly presentation, then compare both with growth in total costs. In the September 2026 quarter volume grew 32% and express revenue grew 22%."
+      "Extra parcels help profit when their additional fees cover the extra work.",
+      "Compare growth in express parcel volume and express revenue in each quarterly presentation, then compare both with growth in total costs."
     ],
     [
       "Is each parcel earning more or less?",
@@ -218,7 +218,7 @@
   "financialNotes": [
     {
       "title": "Year ended 31 March 2026: what the audited accounts show",
-      "text": "These are consolidated figures from the audited annual report: Delhivery and its subsidiaries together. Revenue from customers was ₹10,508 crore, split by service as Express Parcel ₹6,687 crore, Part Truckload ₹2,254 crore, Supply Chain Services ₹750 crore, Full Truckload ₹626 crore, cross-border ₹119 crore and others ₹72 crore. Delhivery reports one business segment, so it does not report profit by service. Profit for the year was ₹152.5 crore, after exceptional items of ₹25.9 crore (a loss on an investment and the impact of the Labour Codes) and with a tax credit of ₹12.1 crore. Delhivery calculates that profit would have been about ₹321 crore without the Ecom Express integration costs; that is its own measure."
+      "text": "These are consolidated figures from the audited annual report: Delhivery and its subsidiaries together. Revenue from customers was ₹10,508 crore, split by service as Express Parcel ₹6,687 crore, Part Truckload ₹2,254 crore, Supply Chain Services ₹750 crore, Full Truckload ₹626 crore, cross-border ₹119 crore and others ₹72 crore. Delhivery reports one business segment, so it does not report profit by service. Profit for the year was ₹152.5 crore, after exceptional items of ₹25.9 crore (a loss on an investment and the impact of the Labour Codes) and with a tax credit of ₹12.1 crore. Delhivery calculates that profit would have been about ₹321 crore without the Ecom Express integration costs; that is its own measure. In the year to March 2026, profit after tax was about 1.4% of total income. Delhivery Local, Delhivery Rapid and financial services together recorded losses on the company’s adjusted EBITDA measure in every quarter shown in the cited presentation. EBITDA is earnings before interest, tax and the accounting cost of long-lived assets. Check the company’s additional adjustments before comparing it with final profit."
     },
     {
       "title": "Where the money goes",
@@ -226,7 +226,7 @@
     },
     {
       "title": "One quarter is not a year",
-      "text": "For the quarter ended 30 September 2026, unaudited, revenue from services was ₹3,066 crore, reported EBITDA ₹205 crore, Adjusted EBITDA ₹123 crore and profit after tax ₹41 crore. Adjusted EBITDA is lower than reported EBITDA here because it subtracts ₹110 crore of rent actually paid. Cash and investments were ₹4,676 crore. A quarter and a year cover different periods and should not be compared directly."
+      "text": "For the quarter ended 30 September 2026, unaudited, revenue from services was ₹3,066 crore, reported EBITDA ₹205 crore, Adjusted EBITDA ₹123 crore and profit after tax ₹41 crore. Adjusted EBITDA is lower than reported EBITDA here because it subtracts ₹110 crore of rent actually paid. Cash and investments were ₹4,676 crore. A quarter and a year cover different periods and should not be compared directly. The September 2026 update put its measure of the collection-to-supplier-payment gap at 5 days, compared with 11 days in March. Express parcel volumes grew 40% in the year to March 2026 and 32% in the September quarter, partly following the Ecom Express acquisition. More volume and faster collection do not by themselves establish higher profit. The September 2026 presentation put express parcel volume growth at 32% and express revenue growth at 22%; compare both with the corresponding cost growth."
     }
   ],
   "products": [
@@ -255,5 +255,5 @@
       "Parcels and freight to other countries"
     ]
   ],
-  "checked": "3 November 2026"
+  "checked": "23 November 2026"
 }

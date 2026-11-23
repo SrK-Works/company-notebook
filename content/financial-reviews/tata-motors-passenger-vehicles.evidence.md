@@ -1,5 +1,6 @@
 # Tata Motors Passenger Vehicles — numerical verification
 Checked: 14 November 2026
+Scope wording corrected: 23 November 2026. The basis label now includes the already reported Others (IT services) segment, alongside passenger vehicles and JLR. Numerical figures, units, period and earnings definition are unchanged; see note 44 below.
 Primary audited PDF (filed on BSE): https://www.bseindia.com/xml-data/corpfiling/AttachHis/b37e4ca4-826d-4b6c-b250-fcdf423e6bc4.pdf
 Document: Tata Motors Passenger Vehicles Limited, 81st Integrated Annual Report 2025-26, consolidated financial statements (auditors B S R & Co. LLP, dated 14 May 2026). Unit ₹ crore as printed. Year ended 31 March 2026. PDF page and printed page are given.
 

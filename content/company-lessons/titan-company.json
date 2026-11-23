@@ -1,8 +1,8 @@
 {
-  "summary": "The business behind Tanishq jewellery, Titan and Fastrack watches, Titan Eye+ eyewear and other lifestyle products.",
+  "summary": "Titan sells Tanishq jewellery, Titan and Fastrack watches, Titan Eye+ eyewear and other lifestyle products. Its Titan Engineering & Automation (TEAL) subsidiary builds factory machines and precisely made aircraft parts.",
   "description": "Titan makes or arranges products and sells them through shops and online. For example, a wedding shopper may buy a Tanishq necklace, while another customer buys spectacles at Titan Eye+. These purchases need different materials, staff and services, even though they belong to one group.",
-  "money": "Customers pay for jewellery, watches, spectacles and other products. Titan must pay for materials or finished goods, making products, shop staff, rent, advertising and running the business. It also needs money to keep unsold products in its shops. The whole customer bill is not profit.",
-  "customers": "People buying jewellery, gifts, watches, spectacles, clothing, fragrances or bags. Some outlets are operated by business partners, so the route by which Titan receives payment can differ between shops.",
+  "money": "Shoppers pay for lifestyle products. Manufacturers also buy factory equipment and components from TEAL. Titan pays for materials, production, engineers, shop staff, rent, advertising and stock. A customer bill must cover those costs before it contributes profit.",
+  "customers": "Shoppers buy jewellery, watches, spectacles and other lifestyle products, sometimes through partner-operated shops. Manufacturers pay TEAL for assembly or testing machines and precisely made aerospace components.",
   "drivers": "How much customers buy, what they choose, gold and other material costs, discounts, shop costs and how long products wait before being sold.",
   "groups": [
     {
@@ -24,6 +24,11 @@
       "title": "Other lifestyle products",
       "examples": "Taneira clothing, SKINN fragrances and IRTH bags.",
       "explanation": "These products serve different shopping needs from jewellery. Each range needs stock, staff and promotion; using a familiar group name does not guarantee that it earns a profit."
+    },
+    {
+      "title": "Factory machines and aerospace parts",
+      "examples": "Titan Engineering & Automation Limited (TEAL), a wholly owned subsidiary.",
+      "explanation": "Manufacturers pay TEAL for machines that assemble or test products, and for precisely shaped aircraft and defence parts. Engineers, materials, machining and tests cost money. These are customer orders beyond Titan making its own watches."
     }
   ],
   "basics": [
@@ -149,6 +154,14 @@
     [
       "Signed FY26 results, note 8: Damas accounting from January 2026",
       "https://www.titancompany.in/sites/default/files/2026-05/Q4FY26%20-%20Financial%20results%20Uploaded_0.pdf"
+    ],
+    [
+      "TEAL ownership, factory machines and aerospace components",
+      "https://www.titanteal.com/"
+    ],
+    [
+      "Titan explanation of TEAL manufacturing and automation",
+      "https://www.titancompany.in/TEAL"
     ]
   ],
   "financialNotes": [
@@ -165,24 +178,24 @@
       "text": "The unallocated corporate line is a loss, so the segment total is lower than Jewellery alone. Do not mix the headline and table definitions to calculate a margin."
     }
   ],
-  "checked": "22 November 2026",
+  "checked": "23 November 2026",
   "stepsTitle": "From the workshop to the shop counter.",
   "quick": [
     {
       "title": "What it does",
-      "text": "Titan sells Tanishq jewellery, Titan and Fastrack watches, Titan Eye+ glasses and other lifestyle products."
+      "text": "Titan sells jewellery, watches, glasses and other lifestyle products. Its TEAL business also builds factory machines and aircraft parts."
     },
     {
       "title": "Who pays",
-      "text": "Shoppers buying jewellery, gifts, watches, glasses, clothing, fragrances or bags. Some shops are run by business partners, so payment can reach Titan by different routes."
+      "text": "Shoppers pay for lifestyle products, through company or partner shops. Manufacturers buy equipment and components from TEAL."
     },
     {
       "title": "How it earns",
-      "text": "Customers pay for the products. For jewellery, the bill includes the gold and stones and a making charge."
+      "text": "It earns from products and equipment sold. A jewellery bill includes metal, stones and making charges; a factory customer pays for the ordered machine or component."
     },
     {
       "title": "What it spends on",
-      "text": "Gold and other materials or finished goods, making products, shop staff, rent, advertising, and money to keep stock in shops."
+      "text": "Materials, engineers and production, shop staff, rent, advertising, and holding stock before it sells."
     }
   ],
   "helps": [

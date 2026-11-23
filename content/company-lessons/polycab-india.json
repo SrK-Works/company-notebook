@@ -69,7 +69,7 @@
     },
     {
       "title": "Build contract projects",
-      "text": "For EPC work, Polycab designs and builds the project over a period that can run for years, and timing can move revenue from one period to another."
+      "text": "For contract projects, Polycab designs the network, buys equipment and builds it. Work can take years, and delays can move sales into a later reporting period."
     },
     {
       "title": "Bill and collect",
@@ -165,6 +165,10 @@
     {
       "title": "How to read the figures",
       "text": "These are consolidated figures, meaning Polycab and its subsidiaries together, for the year to 31 March 2026. The figures count only sales to outside customers, so sales between Polycab's own segments are not counted twice. Segment result is a segment's operating profit after depreciation but before interest and tax, so it is not profit after tax. Segment income also includes a small amount of other income, so it is slightly above revenue from operations. Profit is after a one-off cost of ₹20.1 crore: the government's new Labour Codes, revised labour laws, raised the provision for retirement pay and paid leave."
+    },
+    {
+      "title": "The source’s operating measures",
+      "text": "Based on industry estimates, the report says Polycab's share of the organised wires and cables market improved to about 30 to 31 percent. A larger share can help it buy and sell on better terms."
     }
   ],
   "stepsTitle": "From metal on a coil to a switched-on building.",
@@ -189,7 +193,7 @@
   "helps": [
     {
       "title": "A large share of the organised cable market",
-      "text": "Based on industry estimates, the report says Polycab's share of the organised wires and cables market improved to about 30 to 31 percent. A larger share can help it buy and sell on better terms."
+      "text": "The report describes a strong position in the organised wires and cables market. Scale can help spread factory costs and support dealer availability, but competitors can still win orders."
     },
     {
       "title": "Making much of its own inputs",
@@ -207,12 +211,12 @@
     },
     {
       "title": "Contract work can slip",
-      "text": "The report says EPC revenue fell because of the timing of project work, so a project that starts later or finishes later moves its revenue into another year."
+      "text": "The report says sales from contract projects fell because work moved between reporting periods. A delayed start or finish can delay billing and collection."
     },
     {
       "title": "Margins can narrow when orders change mix",
       "text": "The press release says the cables business's margin fell year on year because of a shift towards higher institutional sales, which are large direct orders, and operating deleverage, meaning costs that do not fall when sales slow."
     }
   ],
-  "checked": "22 November 2026"
+  "checked": "23 November 2026"
 }

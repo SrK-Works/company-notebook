@@ -1,0 +1,27 @@
+{
+  "id": "muthoot-finance",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "054d99db2c1f752e752b0557e719391b04dd2ff3045f349bba0d9d080a8c7dff",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=com.muthootfinance.imuthoot",
+    "groupStructure": "https://cdn.muthootfinance.com/sites/default/files/files/2026-05/MFIN-BM-OUTCOME-14-05-2026.pdf"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "iMuthoot",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=com.muthootfinance.imuthoot",
+      "requiredTerms": [
+        "iMuthoot"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://cdn.muthootfinance.com/sites/default/files/files/2026-05/MFIN-BM-OUTCOME-14-05-2026.pdf",
+      "requiredTerms": [
+        "Gold loans"
+      ]
+    }
+  ]
+}

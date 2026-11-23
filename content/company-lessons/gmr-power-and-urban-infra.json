@@ -1,7 +1,7 @@
 {
   "summary": "GMR installs smart electricity meters in Uttar Pradesh and keeps them sending readings to the local electricity supplier. It also runs power plants, trades electricity, operates highways and develops industrial sites.",
   "description": "When a home uses electricity, the meter records how much it used. The smart version sends readings to the electricity supplier, which can track usage without a visit. On a prepaid connection, a household tops up its electricity balance before using power. In parts of Uttar Pradesh, GMR’s project companies put these meters in, connect them to the supplier’s billing system and keep them working.",
-  "money": "Electricity suppliers pay GMR’s project companies under contracts that cover installing and running the meter system. GMR has to buy meters, pay installation crews, run the software and pay for funding. Its power plants earn by selling electricity, and its road companies earn through tolls or payments set in road contracts. Each business has its own costs.",
+  "money": "Electricity suppliers pay GMR’s project companies for installing and running smart meters. The meter contracts include a recurring service charge per meter per month, subject to their terms. GMR buys meters and pays installers, software, maintenance and funding costs. Its other businesses sell electricity or earn road-contract income.",
   "customers": "The electricity suppliers in Uttar Pradesh pay for the meter service. A household uses the meter but pays its own electricity supplier for electricity. GMR’s power customers include other electricity suppliers, and drivers pay tolls on roads where the contract allows it.",
   "drivers": "For meters, watch how many are working, how reliably they send readings and when the supplier pays. For the rest of GMR, power-plant output, fuel costs and the cost of borrowing matter too.",
   "quick": [
@@ -15,7 +15,7 @@
     },
     {
       "title": "How does it earn?",
-      "text": "GMR earns under contracts for installing and running the meter system, alongside power sales and road income."
+      "text": "Meter contracts include a monthly service charge for each qualifying meter, alongside installation-related payments. The group also earns from electricity sales and road contracts."
     },
     {
       "title": "What does it spend on?",
@@ -26,12 +26,12 @@
     {
       "title": "Smart meters and installation",
       "examples": "Kashi, Triveni and Agra are three meter projects in Uttar Pradesh.",
-      "explanation": "GMR puts in prepaid meters that report power use back to the local electricity supplier."
+      "explanation": "GMR installs electronic meters that send power-use readings to the local electricity supplier. The supplier uses those readings to bill its customers."
     },
     {
       "title": "Meter network operation",
       "examples": "Connected readings, software and long-term maintenance.",
-      "explanation": "Keeping a meter connected helps the supplier use the reading for billing, check unusual usage and see where a meter needs attention."
+      "explanation": "The electricity supplier pays a service charge per meter per month under the contract. GMR keeps the readings, software and equipment working; it does not simply sell the box once and leave."
     },
     {
       "title": "Generating and trading electricity",
@@ -79,7 +79,7 @@
     },
     {
       "title": "Bill and collect",
-      "text": "GMR earns and bills under the project agreement. Profit is what remains after costs, and cash arrives when the electricity supplier pays. Some spending comes before collection."
+      "text": "The contract provides installation-related payments and a monthly service charge per qualifying meter. GMR bills under those terms and collects when the supplier pays. Meters, installation and maintenance can cost money before collection."
     }
   ],
   "specifics": [
@@ -89,7 +89,7 @@
     },
     {
       "title": "The same meter earns its place over years",
-      "text": "The Uttar Pradesh projects include long-term operation after installation. A meter that stops sending data can still require a technician visit even after the initial fitting work is finished."
+      "text": "Installation starts a long service period. A connected meter can support recurring charges under the contract, but faults still need repair and the payment conditions matter. More meters fitted does not automatically mean the same increase in cash collected."
     },
     {
       "title": "Power plants still matter to the listed business",
@@ -207,12 +207,12 @@
       "https://nsearchives.nseindia.com/corporate/HPL_02052026151205_Signed_Award_of_Order_Details.pdf"
     ],
     [
-      "GMR Group listing and investor relations",
-      "https://www.gmrgroup.com/investors"
-    ],
-    [
       "Private aircraft charter service",
       "https://www.gmrpowerurbaninfra.com/companies/gmr-aviation-private-limited"
+    ],
+    [
+      "GMR Kashi audited accounts, note 37: installation payments and monthly meter service charges",
+      "https://www.holdinggepl.com/pdf/2023-24/65.%20GMR%20Kashi%20Smart%20Meters%20Limited.pdf"
     ]
   ],
   "financialNotes": [
@@ -226,5 +226,5 @@
     }
   ],
   "financialCue": "Compare Smart Meter Infrastructure with Power in the full-year table to see how much each contributes before group costs.",
-  "checked": "18 November 2026"
+  "checked": "23 November 2026"
 }

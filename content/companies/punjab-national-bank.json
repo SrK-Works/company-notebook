@@ -32,7 +32,7 @@
       ],
       [
         "PNB ONE",
-        "Use personal accounts and make transfers on a phone"
+        "Send bank transfers and manage PNB accounts by phone."
       ],
       [
         "PNB ONE BIZ",
@@ -51,19 +51,33 @@
       [
         "NSE listing for Punjab National Bank",
         "https://www.nseindia.com/get-quote/equity/PNB/Punjab-National-Bank?series=T0"
+      ],
+      [
+        "PNB ONE · official publisher’s app demonstration",
+        "https://play.google.com/store/apps/details?hl=en&id=com.Version1"
       ]
     ],
     "productSource": "https://www.pnb.bank.in/",
-    "productNote": "Selected examples from the bank’s official offerings. Images are original illustrations of the services.",
+    "productNote": "Selected offerings. App screens are company-published demonstrations, not actual customer accounts; use the source for current features and terms.",
     "checked": "15 November 2026",
     "reviewed": "15 November 2026",
     "aliases": [
       "PNB",
-      "Punjab National"
+      "Punjab National",
+      "PNB ONE"
     ],
     "logo": "assets/logos/punjab-national-bank-official.png"
   },
   "offerings": [
+    {
+      "name": "PNB ONE",
+      "category": "Send bank transfers and manage PNB accounts by phone.",
+      "image": "assets/products/punjab-national-bank-service-refresh-app.webp",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.Version1",
+      "kind": "pack",
+      "fit": "wide",
+      "alt": "Company-published demonstration of PNB ONE; example app screen, not an actual customer account."
+    },
     {
       "name": "Savings accounts",
       "category": "Keep personal money and make payments",
@@ -103,14 +117,6 @@
       "url": "https://www.pnb.bank.in/agriculture-credit-schemes.html",
       "kind": "illustration",
       "alt": "A plant growing in a field — original illustration, not a photograph"
-    },
-    {
-      "name": "PNB ONE",
-      "category": "Use personal accounts and make transfers on a phone",
-      "image": "assets/products/punjab-national-bank-one.svg",
-      "url": "https://www.pnb.bank.in/retail-internet-banking.html",
-      "kind": "illustration",
-      "alt": "A smartphone with payment arrows — original illustration, not a photograph"
     },
     {
       "name": "PNB ONE BIZ",

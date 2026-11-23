@@ -1,0 +1,42 @@
+{
+  "id": "shriram-finance",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "ea30f16ddf6c1897e2c8d1ce923d09c5944622bd0d8918f90908d1b5ad0d7f89",
+  "checkedSources": {
+    "businessDirectory": "https://www.shriramfinance.in/",
+    "groupStructure": "https://cdn.shriramfinance.in/sfl-kalam/files/2026-06/Annual-Report-2025-26.pdf"
+  },
+  "scopeNotes": "Corrected cash-versus-profit explanation in money, visible workflow, quick answers and basics. Explained principal repayment and expected-loss charges. Added omitted bill-payment/insurance-distribution group and catalogue names without asserting bill-payment fee income. No new financial figures or brand/commission profit allocated. No income inferred from the advertised vehicle marketplace.",
+  "activities": [
+    {
+      "name": "Loans",
+      "requiredTerms": [
+        "Vehicle loans",
+        "Gold loans",
+        "Personal loans"
+      ],
+      "payment": "Borrowers pay interest and applicable loan fees; principal repayment returns the amount lent.",
+      "source": "https://www.shriramfinance.in/"
+    },
+    {
+      "name": "Funding through deposits",
+      "requiredTerms": [
+        "fixed deposits"
+      ],
+      "payment": "Depositors lend to the company and receive interest; deposits are not sales.",
+      "source": "https://www.shriramfinance.in/"
+    },
+    {
+      "name": "Bill payments and insurance access",
+      "requiredTerms": [
+        "Shriram One",
+        "insurance agent",
+        "commission"
+      ],
+      "payment": "Insurance commission is recorded in audited note31. Bill payments go to the biller; neither the entire bill nor premium is lending income.",
+      "boundary": "SFL is an agent; the named insurer provides cover and pays valid claims. No insurance-underwriting ownership asserted.",
+      "source": "https://www.shriramfinance.in/"
+    }
+  ],
+  "reviewKind": "business-scope"
+}

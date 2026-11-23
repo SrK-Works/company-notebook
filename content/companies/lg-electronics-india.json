@@ -64,6 +64,15 @@
   },
   "offerings": [
     {
+      "name": "LG washing machines",
+      "category": "Washing machines from LG Electronics India’s 2026 semi-automatic range.",
+      "image": "assets/products/core-photo-lg-washing-machines.webp",
+      "url": "https://www.lgindianewsroom.com/lg-india-introduces-new-range-of-semi-automatic-washing-machines-combining-powerful-performance-smart-convenience-and-bold-design",
+      "kind": "photo",
+      "alt": "Two washing machines cropped from LG India’s September 2026 product-launch photograph; selected examples rather than live stock.",
+      "credit": "LG Electronics India newsroom · September 2026 · cropped"
+    },
+    {
       "name": "LG smart television",
       "category": "A large screen for watching programmes and streaming video.",
       "image": "assets/products/lg-electronics-india-tv.svg",
@@ -78,14 +87,6 @@
       "url": "https://www.lg.com/in/refrigerators/",
       "kind": "illustration",
       "alt": "Illustration of a refrigerator with two doors"
-    },
-    {
-      "name": "LG washing machine",
-      "category": "Washes and spins clothes in a rotating drum.",
-      "image": "assets/products/lg-electronics-india-washer.svg",
-      "url": "https://www.lg.com/in/washing-machines/",
-      "kind": "illustration",
-      "alt": "Illustration of a washing machine with a front drum"
     },
     {
       "name": "LG washer dryer",

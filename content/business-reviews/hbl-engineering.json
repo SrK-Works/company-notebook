@@ -1,0 +1,45 @@
+{
+  "id": "hbl-engineering",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "905a66393fe5dd74fa0028c0af4d1ab4a7d8bc02f7e01ad2a427d6dfbe7b407b",
+  "checkedSources": {
+    "businessDirectory": "https://www.hbl.in/",
+    "groupStructure": "https://hbl.in/reports/hblannualreport2026.pdf"
+  },
+  "scopeNotes": "Compared the FY26 report’s industrial electronics, batteries and defence units with the page. This targeted correction restores defence fuzes and electric-drive equipment and explains those objects at first use. Approval stages differ by fuze; exploratory projects are not described as established sales. No every-variant inventory or numerical re-verification.",
+  "activities": [
+    {
+      "name": "Industrial and specialised batteries",
+      "source": "https://hbl.in/reports/hblannualreport2026.pdf",
+      "requiredTerms": [
+        "Industrial batteries",
+        "Aircraft batteries"
+      ]
+    },
+    {
+      "name": "Railway safety and monitoring",
+      "source": "https://hbl.in/reports/hblannualreport2026.pdf",
+      "requiredTerms": [
+        "Kavach",
+        "Train management systems"
+      ]
+    },
+    {
+      "name": "Defence electronic fuzes",
+      "source": "https://hbl.in/reports/hblannualreport2026.pdf",
+      "requiredTerms": [
+        "fuze",
+        "triggers ammunition"
+      ]
+    },
+    {
+      "name": "Electric drive equipment",
+      "source": "https://hbl.in/reports/hblannualreport2026.pdf",
+      "requiredTerms": [
+        "motor",
+        "electric trucks"
+      ]
+    }
+  ],
+  "reviewKind": "business-scope"
+}

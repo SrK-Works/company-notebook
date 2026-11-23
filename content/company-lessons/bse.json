@@ -148,6 +148,10 @@
     {
       "title": "Year ended 31 March 2026: what the audited results show",
       "text": "These are consolidated figures: BSE and its subsidiaries together. Revenue from operations, the fees BSE earns for running the exchange, was ₹4,834 crore, of which ₹3,795 crore was transaction charges, a small fee on each trade. Profit for the year, what is left after all costs and tax, was ₹2,487 crore. It includes ₹65.4 crore as BSE’s share of the profit of companies it part-owns, and ₹12.0 crore from selling BSE Institute, a training subsidiary. The group statement shows no exceptional items (one-off costs or gains shown separately). BSE reports one business segment, so profit is not split by product."
+    },
+    {
+      "title": "The source’s operating measures",
+      "text": "The report says BSE's mutual fund ordering system handles more than 85% of orders on exchange-based platforms, which gives it fees that do not depend only on share trading."
     }
   ],
   "stepsTitle": "From an order to BSE's fee",
@@ -180,7 +184,7 @@
     },
     {
       "title": "A large mutual fund ordering network",
-      "text": "The report says BSE's mutual fund ordering system handles more than 85% of orders on exchange-based platforms, which gives it fees that do not depend only on share trading."
+      "text": "BSE’s mutual fund ordering system brings fees from processing investment orders. This gives it a service used even by customers who are not directly trading company shares."
     }
   ],
   "hurts": [
@@ -197,7 +201,7 @@
       "text": "The report credits index derivatives for much of its recent growth. If the rules or popularity of such contracts change, income could change quickly."
     }
   ],
-  "checked": "13 November 2026",
-  "photoCaption": "When buyers and sellers trade shares and other contracts, BSE earns transaction fees.",
+  "checked": "23 November 2026",
+  "photoCaption": "Brokers send buy and sell orders to the exchange. BSE matches compatible orders and earns exchange charges.",
   "financialCue": "The table combines the group’s trading, listing and other service income."
 }

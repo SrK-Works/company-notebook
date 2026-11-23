@@ -54,7 +54,7 @@
       "minItems": 4,
       "maxItems": 4,
       "maxChars": 260,
-      "write": "Exactly four answers in this order: what it does, who pays, how it earns, what it mainly spends on. One or two plain sentences each. No amounts.",
+      "write": "Exactly four answers in this order: what it does, who pays, how it earns, what it mainly spends on. One or two plain sentences each. No amounts. Use everyday words in the default page; keep financial percentages and accounting measures for financialNotes.",
       "answers": "What is this business, in one minute?"
     },
     {
@@ -118,7 +118,7 @@
         "how to investigate"
       ],
       "answers": "What should I check next?",
-      "write": "Five research questions. Each has the question, a plain reason it matters and what evidence to compare. These are questions to investigate, not findings."
+      "write": "Five research questions. Each has the question, a plain reason it matters and what evidence to compare. These are questions to investigate, not findings. The final rendered page must retain the question, reason and investigation guidance for all five entries."
     },
     {
       "key": "risks",

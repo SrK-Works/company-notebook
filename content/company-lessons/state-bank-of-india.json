@@ -151,9 +151,13 @@
     {
       "title": "Verify the bank-specific financial measures",
       "text": "Use the consolidated annual column and its owners’ profit definition, including the adjustments for associates and minority shareholders. Interest earned, total income and net interest income are different measures. Deposit and loan balances are not product sales, and standalone-bank ratios should not be combined with group profit."
+    },
+    {
+      "title": "The source’s operating measures",
+      "text": "SBI’s FY 2025–26 annual report counts more than 23,000 branches and about 64,000 cash machines, and more than 60 per cent of new savings accounts were opened through YONO in April–June 2026. The network also costs money to run."
     }
   ],
-  "checked": "22 November 2026",
+  "checked": "23 November 2026",
   "stepsTitle": "From a deposit to a repaid loan.",
   "quick": [
     {
@@ -180,7 +184,7 @@
     },
     {
       "title": "A large network",
-      "text": "SBI’s FY 2025–26 annual report counts more than 23,000 branches and about 64,000 cash machines, and more than 60 per cent of new savings accounts were opened through YONO in April–June 2026. The network also costs money to run."
+      "text": "Branches, cash machines and YONO give customers several ways to use the bank. That reach can help it collect deposits and offer services, while the network costs money to run."
     },
     {
       "title": "Different loans, different risks",
@@ -205,6 +209,6 @@
       "text": "Lending more needs enough capital, the bank’s own cushion against losses, and dependable funding."
     }
   ],
-  "photoCaption": "Savers keep money at SBI, and the bank pays them interest on their balance.",
+  "photoCaption": "Customers use YONO SBI to manage accounts and make payments. The app is one way to use the bank; it is not a separate lender.",
   "financialCue": "Read the first column as the whole group’s income before costs."
 }

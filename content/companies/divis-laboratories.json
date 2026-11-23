@@ -28,20 +28,22 @@
   },
   "offerings": [
     {
-      "name": "Generic APIs",
-      "category": "Active ingredients for medicines whose patents have ended",
-      "image": "assets/products/divis-laboratories-generic-apis.svg",
-      "url": "https://divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
-      "kind": "illustration",
-      "alt": "Illustration of a laboratory flask with powder — conceptual picture; not a photograph or the company’s own image"
+      "name": "Making medicine ingredients",
+      "category": "A factory makes ingredients that customers use in finished medicines.",
+      "image": "assets/products/core-photo-divis-api-production.webp",
+      "url": "https://www.divislabs.com/",
+      "kind": "photo",
+      "alt": "Company-published photograph of workers and large chemical-processing equipment in a medicine-ingredient production area.",
+      "credit": "Divi’s Laboratories"
     },
     {
-      "name": "Custom synthesis",
-      "category": "Medicine ingredients made to a drug company’s own design",
-      "image": "assets/products/divis-laboratories-custom-synthesis.svg",
-      "url": "https://divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
-      "kind": "illustration",
-      "alt": "Illustration of a chemical reactor vessel with a stirrer — conceptual picture; not a photograph or the company’s own image"
+      "name": "Customer-ordered manufacturing",
+      "category": "Customers hire Divi’s to develop and make ingredients to their requirements.",
+      "image": "assets/products/core-photo-divis-custom-work.webp",
+      "url": "https://www.divislabs.com/",
+      "kind": "photo",
+      "alt": "Company-published photograph of a worker in protective clothing working with enclosed production equipment.",
+      "credit": "Divi’s Laboratories"
     },
     {
       "name": "Peptides",
@@ -52,12 +54,13 @@
       "alt": "Illustration of a chain of linked beads — conceptual picture; not a photograph or the company’s own image"
     },
     {
-      "name": "Carotenoids",
-      "category": "Nutrition ingredients such as beta-carotene and lycopene",
-      "image": "assets/products/divis-laboratories-carotenoids.svg",
-      "url": "https://divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
-      "kind": "illustration",
-      "alt": "Illustration of a carrot and a tomato — conceptual picture; not a photograph or the company’s own image"
+      "name": "Carotenoid ingredients",
+      "category": "Coloured ingredients supplied for food and nutrition products; the image shows material examples.",
+      "image": "assets/products/core-photo-divis-carotenoids.webp",
+      "url": "https://www.divislabs.com/",
+      "kind": "photo",
+      "alt": "Company-published photograph of several different coloured ingredient powders in white spoons, illustrating its nutraceutical ingredient range.",
+      "credit": "Divi’s Laboratories"
     },
     {
       "name": "Fat-soluble vitamins",

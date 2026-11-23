@@ -155,9 +155,13 @@
     {
       "title": "Verify scope before comparing generation businesses",
       "text": "Read the audited generation and other-business definitions, together with the internal-sales and other-income reconciliation. Capacity and power generation are operating measures, not revenue or profit. The reported segment result does not establish an individual plant’s net return or cash distribution."
+    },
+    {
+      "title": "The source’s operating measures",
+      "text": "The annual report expects India’s demand for electricity to grow by about 6 to 6.5 per cent a year, driven by wider use of electricity, electric vehicles and data centres. NTPC plans to add coal, renewable and nuclear capacity to meet it."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "23 November 2026",
   "stepsTitle": "From a power station to a paid bill.",
   "quick": [
     {
@@ -188,7 +192,7 @@
     },
     {
       "title": "More electricity needed",
-      "text": "The annual report expects India’s demand for electricity to grow by about 6 to 6.5 per cent a year, driven by wider use of electricity, electric vehicles and data centres. NTPC plans to add coal, renewable and nuclear capacity to meet it."
+      "text": "Wider use of electricity can support demand. NTPC plans additional power plants, but construction, approvals and customer demand determine when new capacity starts earning."
     }
   ],
   "hurts": [

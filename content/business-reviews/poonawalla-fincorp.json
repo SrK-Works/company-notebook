@@ -1,0 +1,27 @@
+{
+  "id": "poonawalla-fincorp",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "c765a900cce736e336a6ed6eca491fdfd3b20ead3aa4663ad5bf87b4cb68e6dd",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=com.poonawallafincorp.loan.emi.payment.card.upi.mf",
+    "groupStructure": "https://poonawallafincorp.com/documents/20121/0/PFL-Annual-Report-FY-2025-26.pdf"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "Poonawalla Fincorp app",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=com.poonawallafincorp.loan.emi.payment.card.upi.mf",
+      "requiredTerms": [
+        "Poonawalla Fincorp app"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://poonawallafincorp.com/documents/20121/0/PFL-Annual-Report-FY-2025-26.pdf",
+      "requiredTerms": [
+        "Loans based on ability to repay"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "state-bank-of-india",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "a5ea925b074258a29b771fb7f282289e2399f6884145c7ba30f313d28b950672",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=com.sbi.lotusintouch",
+    "groupStructure": "https://sbi.bank.in/documents/17836/58092042/Annual%2BReport%2BFY2026.pdf/0f165880-8752-4d67-6d87-422984f5cc3f?t=1778164340579"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "YONO SBI",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=com.sbi.lotusintouch",
+      "requiredTerms": [
+        "YONO SBI"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://sbi.bank.in/documents/17836/58092042/Annual%2BReport%2BFY2026.pdf/0f165880-8752-4d67-6d87-422984f5cc3f?t=1778164340579",
+      "requiredTerms": [
+        "Household accounts, payments and loans"
+      ]
+    }
+  ]
+}

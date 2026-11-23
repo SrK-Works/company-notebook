@@ -1,8 +1,8 @@
 {
-  "summary": "This company makes and sells cars: Tata cars and electric cars, mainly in India, and Jaguar, Land Rover, Range Rover, Defender and Discovery luxury vehicles built in the UK and sold around the world.",
-  "description": "The company designs, builds and sells passenger vehicles under two very different banners. In India it sells Tata cars, from small hatchbacks such as Tiago and Altroz to SUVs (sport utility vehicles, taller family cars) such as Nexon, Punch, Harrier, Safari and Sierra, in petrol, diesel, CNG (compressed natural gas) and electric versions. Its second business is Jaguar Land Rover (JLR), a British luxury carmaker with four brands: Range Rover, Defender, Discovery and Jaguar. The trucks and buses business was split off in 2025 and is a separate listed company, not covered here.",
-  "money": "The company earns when a car is sold: dealers and retailers buy vehicles from it and customers pay the dealer. Its main costs are the steel, aluminium, batteries and parts that go into each car, factories, workers, design and engineering, and the warranty it gives buyers. A car is only counted as sold once it goes to a dealer or customer, so cash arrives when sales happen, while money for new models is spent years earlier.",
-  "customers": "Buyers are families and individuals who buy a car, mostly through dealers in India and through retailers abroad for Jaguar Land Rover. As general explanation, not from the report, many Indian buyers take a car loan. The report says it is working to bring electric car prices closer to petrol ones and to improve range and charging speed. Luxury buyers abroad pay much more per car but are fewer and can delay purchases when economies weaken.",
+  "summary": "The company makes Tata cars and electric cars in India and owns Jaguar Land Rover. Its Tata Technologies subsidiary also helps other manufacturers design products and run engineering software.",
+  "description": "The vehicle businesses design cars, buy parts, build them in factories and sell through dealers or retailers. Tata Technologies is a different service business within the group: manufacturers hire its engineers to help design products, test designs and improve production systems.",
+  "money": "Dealers and retailers buy cars from the company; drivers pay those sellers. Manufacturing customers also pay Tata Technologies for engineering and software services. Materials, factories, workers, engineers and warranty repairs cost money. A recorded sale and cash collection can happen at different times under the payment terms.",
+  "customers": "Car buyers are households and businesses, mostly reached through dealers in India and retailers abroad for Jaguar Land Rover. Tata Technologies serves manufacturing businesses that pay for engineers and technology services. These service customers need not be buyers of Tata cars.",
   "drivers": "Mostly: how many cars it sells and at what price and model mix, the cost of materials and batteries, how fast buyers switch to electric cars, and trade rules such as tariffs (taxes on imports) that affect Jaguar Land Rover.",
   "groups": [
     {
@@ -29,6 +29,11 @@
       "title": "Jaguar Land Rover",
       "examples": "Range Rover, Defender, Discovery and Jaguar.",
       "explanation": "Luxury and off-road vehicles built mostly in the UK and sold in many countries. These sell at much higher prices than Tata cars."
+    },
+    {
+      "title": "Engineering services for manufacturers",
+      "examples": "Tata Technologies, a separately listed subsidiary controlled by this company.",
+      "explanation": "Other manufacturers hire its engineers to design and test products or improve the software and systems used in factories. They pay for this work. Staff, software and computing cost money; this is different from paying to design Tata’s own next car."
     }
   ],
   "basics": [
@@ -60,7 +65,7 @@
     },
     {
       "title": "Cars go to dealers and retailers",
-      "text": "The company sells to dealers in India and retailers abroad, and the customer pays the dealer, often with a loan."
+      "text": "The company sells to dealers in India and retailers abroad. They settle under the agreed payment terms, while the driver pays the seller. A sale does not by itself show that the company has already collected cash."
     },
     {
       "title": "Service and warranty",
@@ -69,8 +74,8 @@
   ],
   "specifics": [
     {
-      "title": "Two businesses under one company",
-      "text": "Tata cars in India and Jaguar Land Rover abroad are run differently: different customers, prices, currencies and rules. The report treats them as separate business segments inside one set of results."
+      "title": "Vehicle businesses and a separate engineering service",
+      "text": "Tata passenger vehicles and Jaguar Land Rover serve different buyers and markets. The group also controls Tata Technologies, which earns from engineering and technology services for manufacturers. It is separately listed but still part of this group’s reporting boundary."
     },
     {
       "title": "A company that was split in 2025",
@@ -142,31 +147,39 @@
     [
       "NSE Indices Limited, NIFTY 50 constituent list (Tata Motors Passenger Vehicles, symbol TMPV)",
       "https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv"
+    ],
+    [
+      "Tata Technologies current filing identifies its parent company",
+      "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_201189_14102026181813_iXBRL_WEB.html"
+    ],
+    [
+      "Tata Group description of Tata Technologies customer work",
+      "https://www.tata.com/business/tata-technologies"
     ]
   ],
   "financialNotes": [
     {
       "title": "Year ended 31 March 2026: what the audited results show",
-      "text": "These are consolidated figures, meaning the company and its subsidiaries together, covering cars and Jaguar Land Rover (JLR) only. Trucks and buses were split off (a demerger) into a separate company on 1 October 2025. Revenue was ₹335,582 crore, about four-fifths from JLR. These businesses made a loss of ₹1,377 crore after ₹4,142 crore of one-off costs, mainly claims and expenses tied to a cyber incident (₹2,786 crore) and staff separation (₹1,044 crore). The reported profit of ₹82,645 crore is mostly a ₹82,616 crore paper gain from valuing that split-off business. It is not cash and not money earned by selling cars, and the filing says it does not change net worth. The rest, about ₹1,400 crore, is the trucks and buses business’s trading profit before the split."
+      "text": "These are consolidated figures, meaning the company and its subsidiaries together, including the Tata car businesses, Jaguar Land Rover (JLR), and engineering and technology services. Trucks and buses were split off (a demerger) into a separate company on 1 October 2025. Revenue was ₹335,582 crore, about four-fifths from JLR. These businesses made a loss of ₹1,377 crore after ₹4,142 crore of one-off costs, mainly claims and expenses tied to a cyber incident (₹2,786 crore) and staff separation (₹1,044 crore). The reported profit of ₹82,645 crore is mostly a ₹82,616 crore paper gain from valuing that split-off business. It is not cash and not money earned by selling cars, and the filing says it does not change net worth. The rest, about ₹1,400 crore, is the trucks and buses business’s trading profit before the split."
     }
   ],
   "stepsTitle": "From design to a car on the road",
   "quick": [
     {
       "title": "What it does",
-      "text": "It makes Tata cars and electric cars for India, and Jaguar, Land Rover, Range Rover, Defender and Discovery luxury vehicles."
+      "text": "It makes Tata cars and electric cars in India and owns Jaguar Land Rover. Its Tata Technologies subsidiary provides engineering and software services to manufacturers."
     },
     {
       "title": "Who pays",
-      "text": "Dealers and retailers buy the cars; customers pay them, often with a loan."
+      "text": "Dealers and retailers buy the cars; drivers pay them. Other manufacturing companies also pay Tata Technologies for engineering services."
     },
     {
       "title": "How it earns",
-      "text": "From selling cars to dealers and retailers."
+      "text": "It earns from vehicle sales and from engineering and technology services. Customers pay under the agreed terms, so recording income and collecting cash can happen at different times."
     },
     {
       "title": "What it spends on",
-      "text": "Materials and batteries, factories and workers, design of new models, and warranty repairs."
+      "text": "Vehicle parts, batteries, factories, people, engineering and warranty repairs. The services business also pays engineers and buys software and computing services."
     }
   ],
   "helps": [
@@ -197,7 +210,7 @@
       "text": "The five-week pause in production after the cyber incident meant fewer cars to sell, and the report says it weighed on the year's results."
     }
   ],
-  "checked": "14 November 2026",
+  "checked": "23 November 2026",
   "photoCaption": "Dealers buy Tata cars like this Nexon and sell them to drivers.",
-  "financialCue": "Start with Tata passenger vehicles and Jaguar Land Rover as separate businesses."
+  "financialCue": "Compare Tata passenger vehicles with Jaguar Land Rover; the Others row covers information technology services."
 }

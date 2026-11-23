@@ -101,6 +101,10 @@
       [
         "Painting and waterproofing services",
         "Home services"
+      ],
+      [
+        "Asian White cement and clinker",
+        "White-cement manufacture and exports through the group’s UAE business."
       ]
     ],
     "sources": [
@@ -115,7 +119,11 @@
     ],
     "productSource": "https://www.asianpaints.com/products/product-template.html",
     "productNote": "Major official brand, product and business-offering families reviewed in October 2026. This groups variants, pack sizes, models, formulations or service subtypes where listing each one would obscure the company overview.",
-    "logo": "assets/logos/asian-paints.svg"
+    "logo": "assets/logos/asian-paints.svg",
+    "aliases": [
+      "Asian White",
+      "Asian White Cement Holding"
+    ]
   },
   "offerings": [
     {

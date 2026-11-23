@@ -6,13 +6,16 @@
     "ticker": "TITAN",
     "aliases": [
       "IRTH",
-      "SKINN"
+      "SKINN",
+      "TEAL",
+      "Titan Engineering and Automation",
+      "Titan Engineering & Automation"
     ],
     "sector": "Consumer & retail",
     "initial": "T",
     "color": "#8a6030",
     "bg": "#faf2e7",
-    "tag": "Lifestyle brands and retail",
+    "tag": "Lifestyle products and factory engineering",
     "products": [
       [
         "Tanishq",
@@ -117,6 +120,14 @@
       [
         "Helios",
         "Stores selling watches from multiple brands"
+      ],
+      [
+        "TEAL factory automation",
+        "Machines that assemble and test products for manufacturing customers."
+      ],
+      [
+        "TEAL aerospace and defence components",
+        "Precisely made parts supplied to equipment manufacturers."
       ]
     ],
     "sources": [

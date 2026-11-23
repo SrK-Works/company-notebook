@@ -62,25 +62,43 @@
       [
         "Nainital Bank",
         "Banking through a subsidiary"
+      ],
+      [
+        "bob World",
+        "Open or manage bank accounts and make payments by phone."
       ]
     ],
     "sources": [
       [
         "Bank of Baroda annual reports page",
         "https://bankofbaroda.bank.in/shareholders-corner/annual-reports"
+      ],
+      [
+        "bob World · official publisher’s app demonstration",
+        "https://play.google.com/store/apps/details?hl=en&id=com.bankofbaroda.bobworlddmb"
       ]
     ],
     "productSource": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/shareholders-corner2/2026/26-06/annualreport-03-26.pdf",
     "aliases": [
       "Bank of Baroda",
       "BoB",
-      "Baroda BNP Paribas"
+      "Baroda BNP Paribas",
+      "bob World"
     ],
-    "productNote": "Bank products and lending segments named in Bank of Baroda’s 2025–26 annual report. The report has no usable photographs of individual products, so every picture is an original, labelled illustration. Credit cards are issued by its subsidiary BOBCARD, which is part of its consolidated results.",
+    "productNote": "Selected offerings. App screens are company-published demonstrations, not actual customer accounts; use the source for current features and terms.",
     "checked": "14 November 2026",
     "reviewed": "14 November 2026"
   },
   "offerings": [
+    {
+      "name": "bob World",
+      "category": "Open or manage bank accounts and make payments by phone.",
+      "image": "assets/products/bank-of-baroda-service-refresh-app.webp",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.bankofbaroda.bobworlddmb",
+      "kind": "pack",
+      "fit": "wide",
+      "alt": "Company-published demonstration of bob World; example app screen, not an actual customer account."
+    },
     {
       "name": "Savings and current accounts",
       "category": "Everyday accounts for individuals and businesses",

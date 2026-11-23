@@ -1,0 +1,27 @@
+{
+  "id": "hdfc-asset-management",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "3a818d90251e91c985ff5df70556f98dce89a07c6d3698293f87dff4ed4269d4",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=com.hdfcfund.investor",
+    "groupStructure": "https://files.hdfcfund.com/s3fs-public/2026-06/Annual%20Report%20for%20the%20Financial%20Year%202025-26_0.pdf"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "HDFC Mutual Fund app",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=com.hdfcfund.investor",
+      "requiredTerms": [
+        "HDFC Mutual Fund app"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://files.hdfcfund.com/s3fs-public/2026-06/Annual%20Report%20for%20the%20Financial%20Year%202025-26_0.pdf",
+      "requiredTerms": [
+        "Funds that mainly buy shares"
+      ]
+    }
+  ]
+}

@@ -60,20 +60,21 @@
   },
   "offerings": [
     {
+      "name": "Industrial backup batteries",
+      "category": "A group of HBL battery cells used to keep equipment powered when normal supply stops.",
+      "image": "assets/products/core-photo-hbl-battery-cells.webp",
+      "url": "https://hblbatteries.com/product-pocket-plate.html",
+      "kind": "pack",
+      "alt": "HBL-published product image of several industrial battery cells with terminals; an actual product example, not a drawing of a train.",
+      "credit": "HBL Batteries"
+    },
+    {
       "name": "Kavach train protection",
       "category": "Equipment helps prevent trains from moving unsafely",
       "image": "assets/products/hbl-engineering-protection.svg",
       "url": "https://www.hblelectronics.com/Railway-app.html",
       "kind": "illustration",
       "alt": "Illustration of a train fitted with protection equipment"
-    },
-    {
-      "name": "Railway backup batteries",
-      "category": "Keep equipment working when the usual power supply is lost",
-      "image": "assets/products/hbl-engineering-backup.svg",
-      "url": "https://hblbatteries.com/Railway-app.html",
-      "kind": "illustration",
-      "alt": "Illustration of a battery supplying backup power"
     },
     {
       "name": "Train management systems",

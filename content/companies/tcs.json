@@ -131,11 +131,11 @@
   "offerings": [
     {
       "name": "AI and Data & Analytics",
-      "category": "Using data and software to help with decisions",
-      "image": "assets/products/tcs-ai-and-data-analytics.svg",
+      "category": "Build and test software that helps a business use its records.",
+      "image": "assets/products/tcs-service-refresh-workflow.svg",
       "url": "https://www.tcs.com/what-we-do/services/ai-data-and-analytics",
       "kind": "illustration",
-      "alt": "AI and Data & Analytics — conceptual brain illustration; not a photograph or product screenshot"
+      "alt": "An illustrative example: a business supplies records, TCS builds and tests software, and the customer pays for the agreed work. This is an explanatory drawing, not a photograph or real system screenshot."
     },
     {
       "name": "Cloud",

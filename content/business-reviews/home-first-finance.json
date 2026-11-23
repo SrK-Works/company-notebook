@@ -1,0 +1,27 @@
+{
+  "id": "home-first-finance",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "200940aac834283d8783f8c10868132a5d73d50596813a5d9ed06481a9230227",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=com.iexceed.hffc",
+    "groupStructure": "https://nsearchives.nseindia.com/corporate/HOMEFIRST_06052026185324_HomeFirstOutcomeofBM.pdf"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "HomeFirst Customer Portal",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=com.iexceed.hffc",
+      "requiredTerms": [
+        "HomeFirst Customer Portal"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://nsearchives.nseindia.com/corporate/HOMEFIRST_06052026185324_HomeFirstOutcomeofBM.pdf",
+      "requiredTerms": [
+        "Buying a home"
+      ]
+    }
+  ]
+}

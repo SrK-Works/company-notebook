@@ -64,7 +64,7 @@
       ],
       [
         "YONO SBI",
-        "Digital banking and commerce"
+        "View accounts, send money and pay bills by phone."
       ],
       [
         "Internet banking",
@@ -107,13 +107,29 @@
       [
         "SBI products and services",
         "https://sbi.bank.in/"
+      ],
+      [
+        "YONO SBI · official publisher’s app demonstration",
+        "https://play.google.com/store/apps/details?hl=en&id=com.sbi.lotusintouch"
       ]
     ],
     "productSource": "https://sbi.bank.in/",
-    "productNote": "Major official brand, product and business-offering families reviewed in October 2026. This groups variants, pack sizes, models, formulations or service subtypes where listing each one would obscure the company overview.",
-    "logo": "assets/logos/state-bank-of-india.svg"
+    "productNote": "Selected offerings. App screens are company-published demonstrations, not actual customer accounts; use the source for current features and terms.",
+    "logo": "assets/logos/state-bank-of-india.svg",
+    "aliases": [
+      "YONO SBI"
+    ]
   },
   "offerings": [
+    {
+      "name": "YONO SBI",
+      "category": "View accounts, send money and pay bills by phone.",
+      "image": "assets/products/state-bank-of-india-service-refresh-app.webp",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.sbi.lotusintouch",
+      "kind": "pack",
+      "fit": "wide",
+      "alt": "Company-published demonstration of YONO SBI; example app screen, not an actual customer account."
+    },
     {
       "name": "Savings accounts",
       "category": "Deposits and payments",

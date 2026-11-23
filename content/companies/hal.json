@@ -67,12 +67,13 @@
   },
   "offerings": [
     {
-      "name": "Tejas fighter (LCA Mk1A)",
-      "category": "A single-engine light combat aircraft built for the Indian Air Force",
-      "image": "assets/products/hal-lca-tejas.svg",
+      "name": "Tejas fighter aircraft",
+      "category": "A Tejas-family aircraft pictured in HAL’s annual report; the picture does not identify the exact variant.",
+      "image": "assets/products/core-photo-hal-tejas.webp",
       "url": "https://nsearchives.nseindia.com/annual_reports/AR_30166_HAL_2025_2026_U_12603450_04082026103759.pdf",
-      "kind": "illustration",
-      "alt": "A fighter jet seen from above with swept-back triangular wings — conceptual illustration; not a photograph"
+      "kind": "pack",
+      "alt": "HAL-published cutout image of a Tejas-family fighter aircraft from PDF page 2 of the FY2025–26 annual report; exact variant not asserted.",
+      "credit": "HAL annual report FY2025–26 · PDF page 2"
     },
     {
       "name": "Su-30MKI overhaul and upgrade",

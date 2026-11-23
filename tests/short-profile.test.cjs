@@ -72,3 +72,27 @@ test('every company gets a complete page: pictures, answers, flow, balance, figu
   if(co.products?.length)assert.ok(page.includes('id="products"'),id+': full product list for the shelf link');
  }
 });
+
+test('every authored research question and investigation instruction reaches its company page',()=>{
+ for(const co of c.COMPANIES){
+  const l=c.COMPANY_LESSONS[co.id],page=c.shortProfile.render(co,helpers),money=page.indexOf('id="money"');
+  for(const [question,reason,how] of l.watch){
+   assert.ok(page.includes(safe(question)),co.id+': missing research question');
+   assert.ok(page.includes(safe(reason)),co.id+': missing reason for the question');
+   assert.ok(page.includes(safe(how)),co.id+': missing practical investigation instructions');
+   assert.ok(!/₹\s*\d|\d[\d.,–—\s-]*(?:%|per cent\b|percent\b)/i.test(how),co.id+': research steps explain the check; actual financial comparisons belong at the end');
+  }
+  for(const part of l.watch[0])assert.ok(page.indexOf(safe(part))<money,co.id+': primary research guidance must precede actual figures');
+  assert.ok(page.includes('<summary>How to check</summary>'),co.id+': investigation steps available without expanding the whole lesson');
+ }
+});
+
+test('the default reading flow keeps financial percentages and unexplained accounting acronyms for later',()=>{
+ for(const co of c.COMPANIES){
+  const page=c.shortProfile.render(co,helpers);
+  const early=page.slice(0,page.indexOf('id="money"')).replace(/<details\b[^>]*>[\s\S]*?<\/details>/g,'').replace(/<[^>]+>/g,' ');
+  assert.ok(!/\d[\d.,–—\s-]*(?:%|per cent\b|percent\b)/i.test(early),co.id+': percentage in the default business explanation');
+  assert.ok(!/₹\s*\d|\bINR\s*\d|\d[\d,.]*\s*(?:crore|lakh)\b/i.test(early),co.id+': financial amounts belong at the end');
+  assert.ok(!/\b(?:EBITDA|EPC|FMEG)\b/.test(early),co.id+': use everyday words before the detailed definitions');
+ }
+});

@@ -1,0 +1,27 @@
+{
+  "id": "yes-bank",
+  "reviewKind": "recognition-update",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "189c824368b7939803ea7480392508a82d81180bb5196b866ba9bf35b2addad4",
+  "checkedSources": {
+    "businessDirectory": "https://play.google.com/store/apps/details?hl=en&id=in.irisbyyes.app",
+    "groupStructure": "https://www.yes.bank.in/sites/yesbank/about-us/investors-relation/financial-information/annual-reports"
+  },
+  "scopeNotes": "Targeted recognition update: inspected the official publisher’s app demonstration and added its service name/function to the catalogue. Existing business explanations and group boundaries are retained from the dated lesson and its cited disclosures; this is not a fresh full audit of every subsidiary or product.",
+  "activities": [
+    {
+      "name": "IRIS by YES BANK",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=in.irisbyyes.app",
+      "requiredTerms": [
+        "IRIS by YES BANK"
+      ]
+    },
+    {
+      "name": "Existing core service family",
+      "source": "https://www.yes.bank.in/sites/yesbank/about-us/investors-relation/financial-information/annual-reports",
+      "requiredTerms": [
+        "Savings and deposits"
+      ]
+    }
+  ]
+}

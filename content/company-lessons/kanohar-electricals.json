@@ -156,9 +156,13 @@
     {
       "title": "Compare matching accounting boundaries",
       "text": "Read the joint-operation policy, equipment and project revenue recognition and cash-flow statement with the totals. Profit also includes a one-off tax credit relating to earlier years, so a normal year’s profit may differ. Contract value, backlog, customer advances, recognised sales and profit are different measures and must not be added together."
+    },
+    {
+      "title": "The source’s operating measures",
+      "text": "Its offer document says its ten largest customers gave more than 90 per cent of revenue in each of the last three years, many of them government-controlled power companies that buy through tenders. Losing one, or losing a tender, can make sales swing."
     }
   ],
-  "checked": "11 November 2026",
+  "checked": "23 November 2026",
   "stepsTitle": "From an order to accepted equipment.",
   "quick": [
     {
@@ -195,7 +199,7 @@
   "hurts": [
     {
       "title": "A few large customers",
-      "text": "Its offer document says its ten largest customers gave more than 90 per cent of revenue in each of the last three years, many of them government-controlled power companies that buy through tenders. Losing one, or losing a tender, can make sales swing."
+      "text": "A small number of large buyers account for much of its sales. Many are government-controlled power companies choosing suppliers through bids. Losing one major buyer or bid can sharply change sales."
     },
     {
       "title": "Materials or work cost more",

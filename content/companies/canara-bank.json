@@ -32,7 +32,7 @@
       ],
       [
         "Canara ai1",
-        "Check balances, transfer money or manage cards from a phone"
+        "View accounts, send payments and manage cards by phone."
       ],
       [
         "Current accounts",
@@ -67,19 +67,33 @@
       [
         "Official Canara Bank masthead",
         "https://www.canarabank.bank.in/documents/20126/0/logo-white.png"
+      ],
+      [
+        "Canara ai1 · official publisher’s app demonstration",
+        "https://play.google.com/store/apps/details?hl=en&id=com.canarabank.mobility"
       ]
     ],
     "productSource": "https://www.canarabank.bank.in/",
-    "productNote": "Selected examples from the bank’s official offerings. Images are original illustrations of the services.",
+    "productNote": "Selected offerings. App screens are company-published demonstrations, not actual customer accounts; use the source for current features and terms.",
     "checked": "15 November 2026",
     "reviewed": "15 November 2026",
     "aliases": [
       "Canara",
-      "CANBK"
+      "CANBK",
+      "Canara ai1"
     ],
     "logo": "assets/logos/canara-bank-official.png"
   },
   "offerings": [
+    {
+      "name": "Canara ai1",
+      "category": "View accounts, send payments and manage cards by phone.",
+      "image": "assets/products/canara-bank-service-refresh-app.webp",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.canarabank.mobility",
+      "kind": "pack",
+      "fit": "wide",
+      "alt": "Company-published demonstration of Canara ai1; example app screen, not an actual customer account."
+    },
     {
       "name": "Savings accounts",
       "category": "Store personal money and pay from it",
@@ -119,14 +133,6 @@
       "url": "https://www.canarabank.bank.in/pages/kisan-credit-card-scheme",
       "kind": "illustration",
       "alt": "A crop sprouting from fields — original illustration, not a photograph"
-    },
-    {
-      "name": "Canara ai1",
-      "category": "Check balances, transfer money or manage cards from a phone",
-      "image": "assets/products/canara-bank-mobile.svg",
-      "url": "https://canarites.canarabank.bank.in/QR_CANARA/Home/CanaraAi1",
-      "kind": "illustration",
-      "alt": "A smartphone with transfer arrows — original illustration, not a photograph"
     },
     {
       "name": "Current accounts",

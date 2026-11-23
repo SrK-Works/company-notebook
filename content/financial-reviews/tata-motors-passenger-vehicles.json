@@ -1,6 +1,6 @@
 {
   "period": "FY 2025–26 · year ended 31 March 2026",
-  "basis": "Consolidated · continuing operations (passenger vehicles and Jaguar Land Rover)",
+  "basis": "Consolidated · continuing operations (passenger vehicles, Jaguar Land Rover and other services)",
   "unit": "₹ crore",
   "sourceLabel": "Audited consolidated financial statements (integrated annual report)",
   "checked": "14 November 2026",
@@ -8,9 +8,21 @@
   "profitMetric": "Segment result (earnings before other income, finance costs, foreign exchange, exceptional items and tax)",
   "definition": "Each segment’s earnings before other income (excluding incentives), finance costs, foreign exchange gain or loss, exceptional items and tax. It is not profit after tax.",
   "rows": [
-    { "name": "Tata and other brand vehicles – passenger vehicles", "revenue": 58465.0, "profit": 825.0 },
-    { "name": "Jaguar Land Rover", "revenue": 273303.0, "profit": 2680.0 },
-    { "name": "Others (information technology services)", "revenue": 5513.0, "profit": 721.0 }
+    {
+      "name": "Tata and other brand vehicles – passenger vehicles",
+      "revenue": 58465.0,
+      "profit": 825.0
+    },
+    {
+      "name": "Jaguar Land Rover",
+      "revenue": 273303.0,
+      "profit": 2680.0
+    },
+    {
+      "name": "Others (information technology services)",
+      "revenue": 5513.0,
+      "profit": 721.0
+    }
   ],
   "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b37e4ca4-826d-4b6c-b250-fcdf423e6bc4.pdf",
   "location": "Integrated Annual Report 2025-26, consolidated financial statements: note 44 segment reporting (PDF page 422, printed page 417), consolidated statement of profit and loss (PDF pages 332–333, printed pages 327–328), note 39 exceptional items (PDF page 401, printed page 396) and note 50 discontinued operation (PDF pages 436–437, printed pages 431–432)",

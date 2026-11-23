@@ -103,6 +103,24 @@
   },
   "offerings": [
     {
+      "name": "Making medicine ingredients",
+      "category": "Other drug manufacturers buy ingredients made and checked in facilities like this.",
+      "image": "assets/products/core-photo-dr-reddys-api-work.webp",
+      "url": "https://api.drreddys.com/manufacturing-capabilities",
+      "kind": "photo",
+      "alt": "Company-published photograph of laboratory work used to develop or check medicine ingredients; not an image of a finished branded medicine.",
+      "credit": "Dr. Reddy’s API Solutions"
+    },
+    {
+      "name": "Checking ingredients",
+      "category": "Laboratory equipment helps check the materials customers will use in medicines.",
+      "image": "assets/products/core-photo-dr-reddys-api-check.webp",
+      "url": "https://api.drreddys.com/manufacturing-capabilities",
+      "kind": "photo",
+      "alt": "Company-published image of automated laboratory equipment used in quality-control work.",
+      "credit": "Dr. Reddy’s API Solutions"
+    },
+    {
       "name": "Global Generics",
       "category": "Medicines based on established active ingredients",
       "image": "assets/products/dr-reddys-global-generics.svg",
@@ -117,14 +135,6 @@
       "url": "https://www.drreddys.com/our-business",
       "kind": "illustration",
       "alt": "Biosimilars — conceptual chemistry illustration; not a photograph or product screenshot"
-    },
-    {
-      "name": "API Solutions",
-      "category": "Ingredients used to make medicines",
-      "image": "assets/products/dr-reddys-api-solutions.svg",
-      "url": "https://www.drreddys.com/our-business",
-      "kind": "illustration",
-      "alt": "API Solutions — conceptual chemistry illustration; not a photograph or product screenshot"
     },
     {
       "name": "Aurigene Pharmaceutical Services",

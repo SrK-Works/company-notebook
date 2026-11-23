@@ -41,16 +41,24 @@
       [
         "YES Securities share trading",
         "Customers buy and sell investments through the bank’s brokerage subsidiary."
+      ],
+      [
+        "IRIS by YES BANK",
+        "Make payments and manage YES Bank accounts by phone."
       ]
     ],
     "sources": [
       [
         "NSE equity listing",
         "https://www.nseindia.com/get-quotes/equity?symbol=YESBANK"
+      ],
+      [
+        "IRIS by YES BANK · official publisher’s app demonstration",
+        "https://play.google.com/store/apps/details?hl=en&id=in.irisbyyes.app"
       ]
     ],
     "productSource": "https://www.yes.bank.in/home",
-    "productNote": "The gallery uses labelled illustrations where a particular product or service is hard to photograph.",
+    "productNote": "Selected offerings. App screens are company-published demonstrations, not actual customer accounts; use the source for current features and terms.",
     "checked": "18 Nov 2026",
     "reviewed": "18 November 2026",
     "aliases": [
@@ -59,11 +67,21 @@
       "YES Securities",
       "savings accounts",
       "fixed deposits",
-      "business banking"
+      "business banking",
+      "IRIS by YES BANK"
     ],
     "logo": "assets/logos/yes-bank-official.webp"
   },
   "offerings": [
+    {
+      "name": "IRIS by YES BANK",
+      "category": "Make payments and manage YES Bank accounts by phone.",
+      "image": "assets/products/yes-bank-service-refresh-app.webp",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=in.irisbyyes.app",
+      "kind": "pack",
+      "fit": "wide",
+      "alt": "Company-published demonstration of IRIS by YES BANK; example app screen, not an actual customer account."
+    },
     {
       "name": "Savings accounts",
       "category": "Accounts for people to keep and use cash",

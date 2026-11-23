@@ -38,21 +38,40 @@
       [
         "Commercial property purchase loan",
         "Helps eligible customers pay for premises used for business."
+      ],
+      [
+        "HomeFirst Customer Portal",
+        "View home-loan details, request services and make repayments."
       ]
     ],
-    "sources": [],
+    "sources": [
+      [
+        "HomeFirst Customer Portal · official publisher’s app demonstration",
+        "https://play.google.com/store/apps/details?hl=en&id=com.iexceed.hffc"
+      ]
+    ],
     "productSource": "https://homefirstindia.com/product",
-    "productNote": "Illustrations show what the loans can pay for. Product terms and eligibility depend on the application.",
+    "productNote": "Selected offerings. App screens are company-published demonstrations, not actual customer accounts; use the source for current features and terms.",
     "checked": "18 Nov 2026",
     "reviewed": "18 November 2026",
     "aliases": [
       "Home First Finance",
       "HomeFirst",
       "Home First housing finance",
-      "house construction loan"
+      "house construction loan",
+      "HomeFirst Customer Portal"
     ]
   },
   "offerings": [
+    {
+      "name": "HomeFirst Customer Portal",
+      "category": "View home-loan details, request services and make repayments.",
+      "image": "assets/products/home-first-finance-service-refresh-app.webp",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.iexceed.hffc",
+      "kind": "pack",
+      "fit": "wide",
+      "alt": "Company-published demonstration of HomeFirst Customer Portal; example app screen, not an actual customer account."
+    },
     {
       "name": "Loan to buy a home",
       "category": "Money goes towards buying a house or flat; the borrower pays it back in instalments.",

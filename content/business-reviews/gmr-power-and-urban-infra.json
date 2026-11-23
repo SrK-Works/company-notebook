@@ -1,0 +1,53 @@
+{
+  "id": "gmr-power-and-urban-infra",
+  "reviewedOn": "2026-11-23",
+  "scopeHash": "b7b442d080226dbdfe869816d308d266c0871a1fe321bc839e7c34d8f6769334",
+  "checkedSources": {
+    "businessDirectory": "https://nsearchives.nseindia.com/annual_reports/AR_30758_GMRP%26UI_2025_2026_A_12149324_27082026212350.pdf",
+    "groupStructure": "https://nsearchives.nseindia.com/annual_reports/AR_30758_GMRP%26UI_2025_2026_A_12149324_27082026212350.pdf"
+  },
+  "scopeNotes": "Explained recurring payment unit in quick answer, service group and visible workflow. Kept contract conditions and collection timing; no invented monthly rate or automatic cash-from-every-installation claim. Removed prepaid-only wording from generic meter explanation. The detailed inspected project contract is FY24; currentFY26 annual risk excerpt confirms continuing monthly-fee mechanism. No exact fee rate, availability deduction or universal payment condition inferred.",
+  "activities": [
+    {
+      "name": "Smart meter installation and operation",
+      "requiredTerms": [
+        "smart electricity meters",
+        "service charge",
+        "per meter per month"
+      ],
+      "payment": "Electricity supplier pays installation-related and recurring monthly meter-service charges under the agreement; households pay the electricity supplier.",
+      "costs": "Meters, installation crews, software, communications, repairs and funding.",
+      "boundary": "Meter-service project companies buy hardware; they are not simply meter manufacturers.",
+      "source": "https://www.holdinggepl.com/pdf/2023-24/65.%20GMR%20Kashi%20Smart%20Meters%20Limited.pdf"
+    },
+    {
+      "name": "Electricity generation and trading",
+      "requiredTerms": [
+        "Kamalanga",
+        "Warora",
+        "trading"
+      ],
+      "payment": "Electricity sales and trading.",
+      "source": "https://nsearchives.nseindia.com/annual_reports/AR_30758_GMRP%26UI_2025_2026_A_12149324_27082026212350.pdf"
+    },
+    {
+      "name": "Road and industrial work",
+      "requiredTerms": [
+        "highways",
+        "Krishnagiri"
+      ],
+      "payment": "Road-contract/toll income and industrial-site development.",
+      "source": "https://nsearchives.nseindia.com/annual_reports/AR_30758_GMRP%26UI_2025_2026_A_12149324_27082026212350.pdf"
+    },
+    {
+      "name": "Aircraft charter",
+      "requiredTerms": [
+        "GMR Aviation",
+        "Private aircraft charter"
+      ],
+      "payment": "Hire an aircraft for a trip; separate from listed GMR Airports.",
+      "source": "https://nsearchives.nseindia.com/annual_reports/AR_30758_GMRP%26UI_2025_2026_A_12149324_27082026212350.pdf"
+    }
+  ],
+  "reviewKind": "business-scope"
+}

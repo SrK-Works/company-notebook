@@ -1,7 +1,7 @@
 {
-  "summary": "Shriram Finance lends money to truck owners, small businesses, farmers and individuals, mostly against vehicles, equipment and gold. It earns the interest borrowers pay, and pays interest on the money it borrows.",
+  "summary": "Shriram Finance lends to truck owners, small businesses, farmers and individuals, mostly against vehicles, equipment and gold. It earns interest and fees for lending, while paying to obtain the money it lends.",
   "description": "Many truck drivers, shopkeepers and farmers cannot get a loan from a large bank because they have little paperwork to show. Shriram Finance lends to them. A typical customer buys a used truck, tractor or digger with a loan and repays it in instalments, with interest, while using the machine to earn a living. The company also lends for new and used cars, scooters, small business needs, personal needs and against gold jewellery. It is a non-banking financial company (NBFC): a lender regulated by the Reserve Bank of India (RBI) that cannot offer ordinary current accounts the way a bank does, but can take fixed deposits.",
-  "money": "Shriram Finance earns interest on the loans it gives, plus some fees. Its main cost is the interest it pays on the money it borrowed to lend onwards: from banks, from fixed deposits placed by the public, from bonds and from selling loans to other investors. Other costs are branch and staff costs, and losses when borrowers stop paying, which it must set aside money for. Interest due is not cash received: profit counts only once borrowers actually repay.",
+  "money": "Shriram Finance earns loan interest and fees, plus commission for arranging insurance. It pays interest on funding from banks, deposits and bonds, along with staff and branch costs, and records charges for expected loan losses. Interest is recorded as earned under accounting rules; cash arrives when borrowers pay. Returning the original loan is not new income.",
   "customers": "The report names its core customers as self-employed people, small business owners and first-generation earners, for example a transporter who owns a few trucks. Farmers borrow for tractors and farm machines, and builders for construction equipment. Customers pay the company a monthly instalment of interest and loan repayment. People who deposit money with the company are lenders to it, and receive interest.",
   "drivers": "Mostly three things: how much it lends and at what interest rate, what it pays to borrow, and how many borrowers fail to repay. Freight activity, small-business demand and rural incomes all affect these.",
   "groups": [
@@ -29,12 +29,17 @@
       "title": "Personal loans and deposits",
       "examples": "Personal loans, and fixed deposits from the public.",
       "explanation": "Personal loans are given for personal needs. Fixed deposits go the other way: the public lends money to the company for a fixed time and earns interest, and the company uses it to fund loans."
+    },
+    {
+      "title": "Bill payments and insurance access",
+      "examples": "Shriram One bill payments and policies from Shriram Life and Shriram General insurers.",
+      "explanation": "Users can pay utility bills or buy insurance through Shriram’s services. As an insurance agent, it earns commission for selling policies. The insurer provides cover and pays valid claims. Bill payments go to the biller; the full payment or premium is not Shriram’s income."
     }
   ],
   "basics": [
     {
-      "title": "How does a lender make money?",
-      "text": "It earns more interest from borrowers than it pays on the money it borrowed. The gap, after costs and losses, is the profit."
+      "title": "Why repayment is not all income",
+      "text": "Returning the original borrowed amount reduces the outstanding loan. Interest and fees pay for lending. Profit reflects income earned less funding, operating and loan-loss costs and tax; cash collection can happen at a different time."
     },
     {
       "title": "What is a loan against a vehicle?",
@@ -46,7 +51,7 @@
     },
     {
       "title": "What does a bad loan mean?",
-      "text": "A loan whose borrower has stopped paying. The lender must set aside money to cover the likely loss, which reduces its profit."
+      "text": "A borrower is overdue on the agreed payments. The lender records charges for expected credit losses, which reduce profit. These charges do not mean the same amount of cash has already left the company."
     }
   ],
   "steps": [
@@ -64,11 +69,11 @@
     },
     {
       "title": "The customer repays in instalments",
-      "text": "Each month the borrower pays interest and part of the loan. Staff follow up on late payments in person."
+      "text": "Each instalment can return part of the original loan and pay interest. Cash comes in when the borrower pays. Staff follow up on late payments."
     },
     {
-      "title": "Profit is what is left",
-      "text": "Interest received, less interest paid, running costs and money set aside for loans that go bad."
+      "title": "Earned income and collections are different",
+      "text": "Profit reflects earned interest and fees, less funding costs, running costs, loan-loss charges and tax. It can differ from cash collected, and expected losses can reduce profit before the final loss is known."
     }
   ],
   "specifics": [
@@ -146,6 +151,26 @@
     [
       "Official fixed-deposit product and current terms",
       "https://www.shriramfinance.in/fixed-deposit"
+    ],
+    [
+      "FY26 annual report, revenue recognition and effective-interest accounting",
+      "https://nsearchives.nseindia.com/content/debt/WDM/Mathew_17062026172558_BSENSEAnnualReportFY202526.pdf"
+    ],
+    [
+      "Shriram bill-payment service and payment-facilitator terms",
+      "https://www.shriramfinance.in/bharat-bill-payment-system-terms-and-conditions"
+    ],
+    [
+      "Shriram general-insurance corporate-agency terms",
+      "https://www.shriramfinance.in/general-insurance-terms-and-conditions"
+    ],
+    [
+      "Shriram life-insurance corporate-agency terms",
+      "https://www.shriramfinance.in/life-insurance-terms-and-conditions"
+    ],
+    [
+      "Official loans, deposits and Shriram One services",
+      "https://www.shriramfinance.in/"
     ]
   ],
   "financialNotes": [
@@ -166,11 +191,11 @@
     },
     {
       "title": "How it earns",
-      "text": "From the interest borrowers pay, less the interest it pays on the money it borrows."
+      "text": "It earns interest and loan fees, plus commission for arranging insurance. Returning the original borrowed amount repays the loan and is not new income."
     },
     {
       "title": "What it spends on",
-      "text": "Interest on deposits and borrowings, branch and staff costs, and money set aside for loans that go bad."
+      "text": "Interest on deposits and borrowings, staff and branches, plus charges for expected loan losses."
     }
   ],
   "helps": [
@@ -201,7 +226,7 @@
       "text": "Many small loans mean staff must collect repayments in person, and the report says customers' cash flow can be uneven."
     }
   ],
-  "checked": "22 November 2026",
+  "checked": "23 November 2026",
   "photoCaption": "Truck operators can borrow to buy vehicles like this and pay Shriram interest.",
   "financialCue": "Read profit after tax as the result for all types of loans together."
 }
