@@ -1,6 +1,6 @@
 {
   "summary": "Varun Beverages makes and sells PepsiCo drinks such as Pepsi, Mountain Dew, Sting, Tropicana and Aquafina water in India and several other countries, under licence from PepsiCo. It is also starting to sell snacks and beer in parts of Africa.",
-  "description": "PepsiCo owns the brands, and Varun Beverages (VBL) holds the right to make and sell them in set territories. VBL buys the flavour concentrate from PepsiCo and turns it into finished drinks in its own plants. It fills bottles, stores them in depots, and delivers them to distributors and shops, where it often places glass-fronted fridges to keep drinks cold. It covers 26 states and 6 union territories in India and nine other countries with franchise rights, and about two-thirds of its revenue comes from India. Its financial year is the calendar year, January to December.",
+  "description": "PepsiCo owns brands such as Pepsi and Gatorade, and Varun Beverages (VBL) holds the right to make and sell them in set territories. VBL buys the flavour concentrate from PepsiCo and turns it into finished drinks in its own plants. It fills bottles, stores them in depots, and delivers them to distributors and shops, where it often places glass-fronted fridges to keep drinks cold. It covers 26 states and 6 union territories in India and nine other countries with franchise rights, and about two-thirds of its revenue comes from India. Its financial year is the calendar year, January to December. The group also sells its own drinks in selected markets.",
   "money": "VBL earns money by selling cases of drinks to distributors and shops, which sell them to consumers. Its main costs are the sugar, PET (a common plastic) chips, which are granules moulded into bottles, and flavour concentrate it buys, plus staff, electricity, trucks and fridges placed in shops. Plants and fridges also cost money to buy and run over many years. Most sales fall in the hot months. A customer's payment is revenue, not profit.",
   "customers": "Consumers drink the products, but VBL's direct buyers are distributors and shops, reached through its own sales and distribution teams across urban, semi-urban and rural areas. PepsiCo is not a customer. It licenses the brands to VBL and supplies the concentrate.",
   "drivers": "How many cases it sells, especially in the hot months, the cost of sugar and PET chips, and how fully its plants, depots and fridges are used.",
@@ -29,6 +29,11 @@
       "title": "Beer test in Africa",
       "examples": "Carlsberg beer in selected African territories.",
       "explanation": "VBL signed an exclusive distribution agreement with Carlsberg to test-market the beer. A test market means selling in a few places first to see whether demand justifies more."
+    },
+    {
+      "title": "Own-brand drinks in Africa",
+      "examples": "Twizza, Coo-ee, Jive and Reboost.",
+      "explanation": "The Beverage Company (BevCo), its South African subsidiary, sells its own fizzy and energy drinks to wholesalers and retailers. It took over Twizza’s operations after the two businesses merged in August 2026."
     }
   ],
   "basics": [
@@ -135,8 +140,8 @@
     ]
   ],
   "context": [
-    "December 2025 to August 2026: Twizza bought and merged in South Africa",
-    "On 21 December 2025 a South African subsidiary of VBL agreed to buy 100 percent of Twizza, a South African soft-drink maker, subject to regulatory approvals. VBL's results release of 27 April 2026 says it completed the purchase through that subsidiary and that Twizza became a subsidiary from 18 March 2026. The company's 30 October 2026 results release says Twizza was merged into that subsidiary from 1 August 2026 and that Twizza added 15.3 million cases in July to September 2026. Press reports of 31 March 2026 (Business Report, quoting Standard Bank, adviser to the seller) also describe the sale as complete after regulatory approvals."
+    "Twizza joined BevCo as Varun explored a new drinks business",
+    "Varun Beverages took control of Twizza in March 2026 and combined it with its South African subsidiary BevCo in August. Twizza sells its own soft drinks. Varun also set up Kiva Spirits in India to explore ready-to-drink products and alcoholic beverages. Incorporation is an early step. Check for a product launch or first reported sales."
   ],
   "sources": [
     [
@@ -154,6 +159,18 @@
     [
       "Varun Beverages Limited press release, 30 October 2026, Q3 and nine-month CY2026 results (Twizza merged into its South African subsidiary)",
       "https://www.varunbeverages.com/wp-content/uploads/2026/10/4.-PressRelease.pdf"
+    ],
+    [
+      "Official results and product presentation",
+      "https://www.varunbeverages.com/financial-results/"
+    ],
+    [
+      "September-quarter call on Twizza and KIVA Spirits",
+      "https://www.varunbeverages.com/wp-content/uploads/2026/11/Transcript.pdf"
+    ],
+    [
+      "Company presentation on BevCo brand ownership",
+      "https://nsearchives.nseindia.com/corporate/VBL_19122023162200_InvestorPresentation.pdf#page=7"
     ]
   ],
   "financialNotes": [
@@ -209,41 +226,7 @@
       "text": "The report says investment in route-to-market expansion and visi-cooler deployment remains critical, so money goes out for equipment before the sales it enables arrive."
     }
   ],
-  "checked": "14 November 2026",
-  "products": [
-    [
-      "Cola drinks",
-      "Pepsi and Pepsi Zero, made under licence"
-    ],
-    [
-      "Other fizzy drinks",
-      "Mountain Dew, Sting, Seven-Up, Mirinda and Evervess"
-    ],
-    [
-      "Energy drinks",
-      "Energy drinks, one of the licensed categories"
-    ],
-    [
-      "Juice-based drinks",
-      "Slice and Tropicana juices"
-    ],
-    [
-      "Sports drink",
-      "Gatorade"
-    ],
-    [
-      "Packaged drinking water",
-      "Aquafina bottled water"
-    ],
-    [
-      "Snacks",
-      "Cheetos and other PepsiCo snacks in parts of Africa"
-    ],
-    [
-      "Beer test in Africa",
-      "Carlsberg beer on trial in select territories"
-    ]
-  ],
+  "checked": "14 December 2026",
   "photoCaption": "Varun makes drinks such as Pepsi under licence and sells them to distributors and shops.",
   "financialCue": "The total covers drinks from all markets and brands together."
 }

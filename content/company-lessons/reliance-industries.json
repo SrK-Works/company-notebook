@@ -124,17 +124,13 @@
     ]
   ],
   "context": [
-    "Jio’s shares began trading separately on 28 October 2026",
-    "A BSE notice dated 27 October 2026 says shares of Jio Platforms, the Reliance company that runs Jio’s mobile, broadband and digital services, were listed and admitted to trading from 28 October 2026. Listing means its shares can be bought and sold on the stock exchange in their own right. The offer document names Reliance Industries as Jio’s promoter, meaning the shareholder in control, and describes the offer as new shares only, so the money raised went to Jio. Jio stays in the Reliance group, but it now also has public shareholders, so not all of Jio’s profit belongs to Reliance’s shareholders. Two days later, Reliance’s results release for July–September 2026 reported record quarterly revenue and profit, led by fuels and chemicals in a very tight world fuel market. The annual figures below cover the period before the listing."
+    "December 2026: Reliance agrees to settle an offshore gas dispute",
+    "Reliance and the Government of India agreed on 11 December to settle a dispute about gas moving underground between neighbouring fields off India’s east coast. Reliance agreed to pay in two instalments. The Supreme Court closed Reliance’s appeal under the terms of the settlement, and Reliance’s obligations under the settlement end once it pays. Separately, Jio Platforms has traded on the stock exchange since 28 October 2026 and remains a Reliance group company."
   ],
   "sources": [
     [
       "FY 2025–26 integrated annual report",
       "https://www.ril.com/ar2025-26/index.html"
-    ],
-    [
-      "Management discussion and analysis",
-      "https://www.ril.com/ar2025-26/mda.html"
     ],
     [
       "Annual report: risk management (commodity, customer, partner, safety, cyber and financial risks)",
@@ -167,6 +163,10 @@
     [
       "Chairman’s statement: RCPL direct-subsidiary boundary and consumer brands",
       "https://www.ril.com/sites/default/files/2026-06/SE_Chairmans_Statement_signed.pdf"
+    ],
+    [
+      "Reliance release on the KG-D6 gas dispute settlement · 11 December 2026",
+      "https://www.ril.com/sites/default/files/2026-12/11122026_MEDIA_RELEASE.pdf"
     ]
   ],
   "financialNotes": [
@@ -179,8 +179,8 @@
       "text": "In the audited accounts, Media & Entertainment sits inside Others, the filing’s group for businesses outside its four reported segments. The earnings column is EBITDA (profit before interest, tax and the yearly cost of using up equipment and software). It includes interest income and is not net profit or cash."
     },
     {
-      "title": "Most sales is not most earnings",
-      "text": "Most sales and highest EBITDA belong to different businesses."
+      "title": "December 2026 gas settlement",
+      "text": "Reliance agreed to pay ₹16,371 crore in two equal instalments, due in December 2026 and April 2027. This is a payment agreed after the period covered by the audited annual figures below."
     }
   ],
   "checked": "23 November 2026",

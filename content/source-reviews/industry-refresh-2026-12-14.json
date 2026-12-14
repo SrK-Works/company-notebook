@@ -1,0 +1,624 @@
+{
+  "reviewedOn": "2026-12-14",
+  "searchWindow": {
+    "from": "2026-11-22",
+    "through": "2026-12-14"
+  },
+  "scope": "Existing industrial, energy, automotive, aviation and diversified-business profiles. Earlier filings were reviewed when they resolved an outdated claim.",
+  "limits": "Recent-announcement screening used indexed issuer and exchange notices. Signed filings or company releases support corrections. This pass does not cover every filing, independently re-transcribe every annual snapshot or verify every product description. Separate quarterly work is tracked independently.",
+  "companyCount": 51,
+  "companyUpdates": 27,
+  "companies": [
+    {
+      "id": "abb-india",
+      "annualPeriodInRepo": "Calendar year 2025 · year ended 31 December 2025",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/ABB_27112026171942_Analyst_call_Intimation_03122026.pdf",
+      "screeningNote": "Analyst call notice. Robotics payment date remains unresolved."
+    },
+    {
+      "id": "adani-ports",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Adani Ports acquisition of Karanja Terminal, NSE filing · 5 December 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/rkbhagia_05122026235820_Intimation05122026.pdf"
+        },
+        {
+          "label": "Adani Ports agreement to buy European liquid storage terminals, NSE filing · 5 November 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/rkbhagia_05112026150844_APSEZSEIntimation.pdf"
+        }
+      ],
+      "finding": "December 2026: Adani Ports completes a terminal acquisition near Mumbai"
+    },
+    {
+      "id": "azad-engineering",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/AZAD2356_03122026193724_Covering.pdf",
+      "screeningNote": "Board filing on changes in directors and management."
+    },
+    {
+      "id": "bharat-electronics",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Bharat Electronics stock-exchange filing on new orders · 10 December 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/BEL_10122026151429_Lettersigned.pdf"
+        }
+      ],
+      "finding": "December 2026: Bharat Electronics reports new equipment and service orders"
+    },
+    {
+      "id": "concord-control-systems",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Concord Control Systems half-year results press release · 2 November 2026",
+          "url": "https://www.concordgroup.in/investor-documents/Final%20Press%20Release.pdf"
+        }
+      ],
+      "finding": "Six months ended 30 September 2026"
+    },
+    {
+      "id": "cummins-india",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/CUMMINSIND_07122026172851_SEIntimationVRandScrutinizerReportFinal.pdf",
+      "screeningNote": "December postal ballot results."
+    },
+    {
+      "id": "dcx-systems",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://dcxindia.com/investors/disclosure-under-regulation-30/",
+      "screeningNote": "Most recent indexed order is dated 13 November."
+    },
+    {
+      "id": "deepak-nitrite",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/DEEPAKNTR_02122026213702_Deepak_Nitrite_Corporate_Deck_Nov-26-F.pdf",
+      "screeningNote": "December deck distinguishes commissioning from established commercialised products."
+    },
+    {
+      "id": "delhivery",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://www.delhivery.com/company/investor-relations",
+      "screeningNote": "Corporate announcement centre and September group results."
+    },
+    {
+      "id": "glass-wall-systems",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Glass Wall Systems September results and project update · 3 November 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/GLASSWALL_03112026202718_2026_11_03_-_Press_Release_Intimation.pdf"
+        }
+      ],
+      "finding": "November 2026 update on the planned glass-processing unit"
+    },
+    {
+      "id": "hal",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Ministry of Defence contract for Coast Guard aircraft upgrades, exchange filing · 9 December 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/HAL_09122026153234_Dornier_contract.pdf"
+        }
+      ],
+      "finding": "December 2026: the Ministry of Defence orders upgrades for Coast Guard aircraft"
+    },
+    {
+      "id": "hbl-engineering",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Exchange filing on the investment in Apollyon Dynamics · December 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/TONBO_08122026212620_Intimation_Press_Release_Final.pdf"
+        }
+      ],
+      "finding": "December 2026: investment in Apollyon Dynamics"
+    },
+    {
+      "id": "hindalco",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Novelis filings: September 2026 quarter and Oswego recovery · 5 November 2026",
+          "url": "https://investors.novelis.com/sec-filings/all-sec-filings/content/0001304280-26-000042/nvl-20260930.htm"
+        }
+      ],
+      "finding": "Novelis restarted its Oswego aluminium mill after the 2025 fires"
+    },
+    {
+      "id": "hpl-electric-and-power",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://investor.hplindia.com/investor-relation.php",
+      "screeningNote": "Company investor directory and late November notice."
+    },
+    {
+      "id": "jsw-steel",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "JSW Steel November 2026 production and comparison basis · 8 December 2026",
+          "url": "https://nsearchives.nseindia.in/corporate/jessydenny_08122026124202_covering__1_.pdf"
+        }
+      ],
+      "finding": "November 2026: a furnace returns to steady production"
+    },
+    {
+      "id": "kanohar-electricals",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/KANOHARNSE2026_02112026232430_Intimation-Press_Release.pdf",
+      "screeningNote": "Transformers and substations operating update."
+    },
+    {
+      "id": "larsen-and-toubro",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "L&T exchange filing on proposed L&T Power Development merger · 9 December 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/AB_09122026184434_LT_SE_Intimation_PDLMerger1stMotionOrder_091226.pdf"
+        }
+      ],
+      "finding": "Hyderabad metro sale and internal power-company merger"
+    },
+    {
+      "id": "mahindra-logistics",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/MAHLOG18_08122026171156_SEIntimationPBNoticesigned.pdf",
+      "screeningNote": "December postal ballot notice for managing director appointment."
+    },
+    {
+      "id": "polycab-india",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/POLYCAB_24112026104607_Intimationtostockexchange.pdf",
+      "screeningNote": "November analyst meeting notice."
+    },
+    {
+      "id": "refex-industries",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Refex management’s update on the mobility separation · October 2026 earnings call",
+          "url": "https://nsearchives.nseindia.com/corporate/REFEX2002_02112026160819_RIL__Reg_30_Earnings_Call_Transcript_Sd.pdf"
+        }
+      ],
+      "finding": "The cab business still operates while the separation goes through approvals"
+    },
+    {
+      "id": "rolex-rings",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/ROLEXRINGS_03122026163406_Intimation_of_Analyst_Call.pdf",
+      "screeningNote": "December analyst meeting notice."
+    },
+    {
+      "id": "sedemac-mechatronics",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://www.sedemac.com/static/media/SEDEMAC_Investor_Presentation_Q2_26-27.af3543e92680df627d72.pdf",
+      "screeningNote": "Company presentation for September quarter."
+    },
+    {
+      "id": "siemens",
+      "annualPeriodInRepo": "18 months · 1 October 2024 to 31 March 2026 (not a 12-month year)",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Siemens notice confirming transfer of its motor business · 1 June 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/SIEMENS_01062026085411_LEMON.pdf"
+        }
+      ],
+      "finding": "Siemens completes the sale of two motor lines"
+    },
+    {
+      "id": "tata-steel",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Tata Steel exchange filing confirming the first APL Apollo Tubes share purchase · 23 November 2026",
+          "url": "https://www.tatasteel.com/media/26685/tata-steel-limited-announcement-acquisition.pdf"
+        },
+        {
+          "label": "Tata Steel exchange filing on the revised APL Apollo transaction · 1 December 2026",
+          "url": "https://www.tatasteel.com/media/26729/outcome-board-meeting.pdf"
+        }
+      ],
+      "finding": "November–December 2026: Tata Steel buys an initial stake in a steel tube maker"
+    },
+    {
+      "id": "tonbo-imaging",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Exchange filing on the investment in Apollyon Dynamics · December 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/TONBO_08122026212620_Intimation_Press_Release_Final.pdf"
+        },
+        {
+          "label": "Tonbo offer allotment notice and both exchanges’ trading approval · October 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0LDG01026_22OCT2026.pdf"
+        }
+      ],
+      "finding": "December 2026: investment in Apollyon Dynamics"
+    },
+    {
+      "id": "ultratech-cement",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_01122026114408_SE_Letter_-_BM_Notice.pdf",
+      "screeningNote": "The 1 December notice schedules a January 18 board meeting to consider results for the quarter ending 31 December 2026."
+    },
+    {
+      "id": "adani-enterprises",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Adani Enterprises media release on public bond issue · 7 December 2026",
+          "url": "https://www.adanienterprises.com/-/media/project/enterprisesv1/investors/corporate-announcement/aelintimationmediarelease07122026.pdf"
+        },
+        {
+          "label": "Adani Enterprises notice of early closure of the bond issue · 10 December 2026",
+          "url": "https://www.adanienterprises.com/-/media/project/enterprisesv1/investors/corporate-announcement/ael-3-intimation-for-early-closure-of-the-issue-10122026.pdf"
+        }
+      ],
+      "finding": "December 2026: Adani Enterprises seeks funding through bonds"
+    },
+    {
+      "id": "grasim",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://www.grasim.com/Upload/PDF/grasim-earnings-call-transcript-q2fy27.pdf",
+      "screeningNote": "PaintCraft services discussed. Follow up on billing arrangements."
+    },
+    {
+      "id": "reliance-industries",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Reliance release on the KG-D6 gas dispute settlement · 11 December 2026",
+          "url": "https://www.ril.com/sites/default/files/2026-12/11122026_MEDIA_RELEASE.pdf"
+        }
+      ],
+      "finding": "December 2026: Reliance agrees to settle an offshore gas dispute"
+    },
+    {
+      "id": "bharat-coking-coal",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Bharat Coking Coal provisional November production and deliveries · 1 December 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/BCCL_01122026132006_Production_Report_Nov_signed.pdf"
+        }
+      ],
+      "finding": "November 2026: monthly coking coal output rose while the year-to-date total fell"
+    },
+    {
+      "id": "bharat-petroleum",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "BPCL board approval for the Ramayapatnam project · 28 November 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/BPCL22_28112026131021_SEintimationAPrefienryV6sd.pdf"
+        },
+        {
+          "label": "BPCL clarification on possible refinery partners · 2 December 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/BPCL22_02122026160943_stexrumourverificationreply021226-NSEsd.pdf"
+        }
+      ],
+      "finding": "November 2026: BPCL’s board approves a proposed Andhra Pradesh refinery"
+    },
+    {
+      "id": "coal-india",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Coal India provisional November 2026 supplies to the power sector · 1 December 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/COALINDIA_01122026160515_Press_Release.pdf"
+        },
+        {
+          "label": "Coal India exchange filing confirming Mahanadi Coalfields listing · 27 November 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/COALINDIA_27112026111158_mcl-letter_to_stock_exchage.pdf"
+        }
+      ],
+      "finding": "November 2026: Mahanadi Coalfields lists separately"
+    },
+    {
+      "id": "gail",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "GAIL operating businesses",
+          "url": "https://www.gailonline.com/About.html"
+        },
+        {
+          "label": "GAIL group companies and interests in audited results · annexure",
+          "url": "https://www.gailonline.com/pdf/InvestorsZone/financial_results/OutcomeReults_Signed_210526.pdf"
+        },
+        {
+          "label": "GAIL petrochemical product directory",
+          "url": "https://www.gailonline.com/PetroChemical.html"
+        },
+        {
+          "label": "GAIL Mangalore Petrochemicals commissioning release · 5 November 2026",
+          "url": "https://www.gailonline.com/PressRelease_05112026.html"
+        },
+        {
+          "label": "GAIL group-company activities and ownership directory",
+          "url": "https://www.gailonline.com/Our%20Alliances.html"
+        },
+        {
+          "label": "GAIL September 2026 quarter call · 30 October 2026",
+          "url": "https://gailebank.gail.co.in/InvestorsZone/GAIL-Earnings-Call-Q2-FY27.pdf"
+        }
+      ],
+      "finding": "November 2026: a polyester ingredient plant finishes commissioning"
+    },
+    {
+      "id": "genus-power",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Genus September 2026 results call, filed with NSE · 24 November 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/GENUSPOWER_24112026180241_Transcript_signed.pdf"
+        }
+      ],
+      "finding": "November 2026: Genus discusses the next markets for smart meters"
+    },
+    {
+      "id": "gmr-power-and-urban-infra",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/GPUIL_05112026164148_Announcementincorporationofsubs.pdf",
+      "screeningNote": "A new subsidiary was incorporated and had yet to begin operating."
+    },
+    {
+      "id": "indian-oil",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://iocl.com/intimation-stock-exchange",
+      "screeningNote": "Company disclosure index and November compliance notice."
+    },
+    {
+      "id": "ntpc",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "NTPC exchange filing on technical support agreement with Eskom · 2 December 2026",
+          "url": "https://ntpc.co.in/sites/default/files/announcement/2026/2026-12/02122026_Press%20Release%20%281%29.pdf"
+        }
+      ],
+      "finding": "December 2026: NTPC agrees to help a South African power utility"
+    },
+    {
+      "id": "ongc",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://ongcindia.com/en/web/eng/media/press-release",
+      "screeningNote": "Chairman change on 7 December and 17 November well-control update."
+    },
+    {
+      "id": "power-grid",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Power Grid exchange filing on its India–Nepal project company · 10 December 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/POWERGRID1_10122026233712_JVIntimation10122026.pdf"
+        }
+      ],
+      "finding": "December 2026: Power Grid sets up a company for links to Nepal"
+    },
+    {
+      "id": "suzlon-energy",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/SUZLON1_04122026143821_Suzlon04122026.pdf",
+      "screeningNote": "December investor meeting."
+    },
+    {
+      "id": "tata-power",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Tata Power September 2026 results and Mundra operating update · 11 November 2026",
+          "url": "https://www.tatapower.com/news-and-media/media-releases/tata-power-delivers-highest-ever-quarterly-profit-driven-by-broad-based-growth-across-businesses"
+        }
+      ],
+      "finding": "November 2026: the Mundra power station is running again"
+    },
+    {
+      "id": "bajaj-auto",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/lkwalimbe_bajajauto_co_in_08122026152607_SE_VRPB_08122026.pdf",
+      "screeningNote": "December voting results."
+    },
+    {
+      "id": "bosch",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Bosch proposes a share split and bonus shares",
+      "reviewedSources": [
+        {
+          "label": "Bosch exchange filing on proposed share split and bonus issue · 27 November 2026",
+          "url": "https://www.bosch.in/media/our_company/shareholder_information/2026/l2serecorddateintimationupdated.pdf"
+        }
+      ]
+    },
+    {
+      "id": "eicher-motors",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Eicher Motors September 2026 results and product update · 13 November 2026",
+          "url": "https://eicher.in/content/dam/eicher-motors/investor/media/press-release/eicher-motors-delivers-best-ever-quarter-with-highest-ever-revenue-and-ebitda.pdf"
+        }
+      ],
+      "finding": "July–September 2026: more motorcycles, trucks and buses sold"
+    },
+    {
+      "id": "hyundai-motor-india",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "Hyundai India release on the Bayon and domestic sales milestone · 3 December 2026",
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/hyundai-story/announcements/press-release-03.pdf"
+        }
+      ],
+      "finding": "December 2026: a Bayon marks ten million Hyundai vehicles sold in India"
+    },
+    {
+      "id": "indigo",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://www.goindigo.in/content/dam/s6web/in/en/assets/investor-relations/press-releases/2026/261119_Press-Note_IndiGo-Expands-Southeast-Asia-Connectivity-from-Delhi.pdf",
+      "screeningNote": "Additional Delhi to Southeast Asia services."
+    },
+    {
+      "id": "mahindra-and-mahindra",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/ferozebaria_01122026111643_SEIntimationDecember2026PR.pdf",
+      "screeningNote": "December release gives provisional November vehicle sales."
+    },
+    {
+      "id": "maruti-suzuki",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.com/corporate/MARUTI_01122026124211_STxIntimation_Prod_Nov2026.pdf",
+      "screeningNote": "November factory production released on 1 December."
+    },
+    {
+      "id": "subros",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://www.nseindia.in/companies-listing/corporate-integrated-filing?symbol=SUBROS&tabIndex=equity",
+      "screeningNote": "September group results indexed. Later order needs original filing."
+    },
+    {
+      "id": "tata-motors-passenger-vehicles",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "targeted-search",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "finding": "Company-specific recent-announcement search completed. A full comparison of the primary sources and the existing profile is still pending.",
+      "primarySourceLead": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_01122026125935_NSEBSEINTIMATION.pdf",
+      "screeningNote": "December passenger-vehicle volumes. Jaguar Land Rover figures have a separate scope."
+    },
+    {
+      "id": "tvs-motor",
+      "annualPeriodInRepo": "FY 2025–26 · year ended 31 March 2026",
+      "status": "supported-correction",
+      "annualNumbers": "not individually re-transcribed in this pass",
+      "reviewedSources": [
+        {
+          "label": "TVS Motor exchange filing on acquisition of an interest in REDS · 10 December 2026",
+          "url": "https://nsearchives.nseindia.com/corporate/TVSMOTOR_10122026192817_NSEBSEAcquisitionreds_sd.pdf"
+        }
+      ],
+      "finding": "December 2026: TVS buys a half stake in an Italian motorcycle racing business"
+    }
+  ]
+}

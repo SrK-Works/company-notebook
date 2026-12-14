@@ -12,13 +12,13 @@
     },
     {
       "title": "Pharmacies and the Apollo 24|7 app",
-      "examples": "7,289 pharmacies and an app for online consultations and medicine orders.",
+      "examples": "Apollo Pharmacy stores and an app for online consultations and medicine orders.",
       "explanation": "The pharmacy business is run by a subsidiary called Apollo HealthCo. It sells a very large number of medicines at a thin gap over what they cost."
     },
     {
       "title": "Clinics",
-      "examples": "Apollo Clinics, Apollo Sugar for diabetes, Apollo Spectra for planned surgery, Apollo Cradle for mothers and babies.",
-      "explanation": "Smaller sites closer to where people live, for check-ups and treatments that do not need a hospital stay."
+      "examples": "Apollo Clinics for appointments, Apollo Sugar for diabetes, Apollo Dental, Apollo Dialysis Clinics and Apollo Spectra for planned surgery.",
+      "explanation": "Patients and their insurers can pay for visits, dental care, dialysis to filter waste from the blood when kidneys cannot, and planned surgery."
     },
     {
       "title": "Diagnostic centres",
@@ -131,8 +131,8 @@
     ]
   ],
   "context": [
-    "2025-26: pharmacy and digital business to be reorganised",
-    "The 2025-26 annual report describes a proposed reorganisation in which the pharmacy distribution, Apollo 24|7 app and telehealth businesses would move into a separate company, and Apollo HealthCo would merge with Keimed Private Limited. It also describes a plan to combine the Cradle and Fertility clinics with Cloudnine, subject to competition-regulator approval. These are plans, not completed changes."
+    "Apollo sold its Cradle and Fertility businesses to Cloudnine",
+    "Apollo said on 4 November that it had sold its holdings in the companies that ran Apollo Cradle and Apollo Fertility to Kids Clinic India, which operates Cloudnine. Apollo received cash and a minority stake in Cloudnine. Apollo Spectra, which offers planned surgery, remains in the Apollo group. The separate plan to combine pharmacy distribution and digital care with Keimed under Apollo Healthtech remains subject to approval."
   ],
   "sources": [
     [
@@ -146,6 +146,14 @@
     [
       "Apollo Hospitals Q2 FY27 investor presentation, 4 November 2026: proposed HealthCo scheme",
       "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_04112026184717_SE_Investors_Presentation.pdf"
+    ],
+    [
+      "4 November filing confirming sale of Cradle and Fertility companies",
+      "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_04112026181106_SE_Communication_04112026_s.pdf"
+    ],
+    [
+      "Company documents on the proposed pharmacy and digital reorganisation",
+      "https://www.apollohospitals.com/investor-relations/composite-scheme-of-arrangement"
     ]
   ],
   "financialNotes": [
@@ -201,7 +209,7 @@
       "text": "Much of its income is received in cash, but the report says what is owed by insurance companies, corporate customers and governments carries credit risk, so cash can arrive late or fall short."
     }
   ],
-  "checked": "22 November 2026",
+  "checked": "14 December 2026",
   "photoCaption": "A hospital stay like this can be paid for by the patient or their insurer.",
   "financialCue": "Find hospital earnings under Healthcare services and compare them with pharmacy distribution."
 }

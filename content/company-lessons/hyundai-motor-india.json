@@ -7,7 +7,7 @@
   "groups": [
     {
       "title": "SUVs",
-      "examples": "Creta, Venue, Exter and Alcazar.",
+      "examples": "Creta, Venue, Exter, Bayon and Alcazar.",
       "explanation": "SUVs are taller cars with more space. The report says they made up most of domestic sales. The models differ by size and price, from the small Exter to the larger Alcazar, which the report calls a premium 7-seater."
     },
     {
@@ -135,8 +135,8 @@
     ]
   ],
   "context": [
-    "October 2025 to February 2026: the Pune plant starts",
-    "The report says the Talegaon plant at Pune began operations in October 2025 and rolled out its first export vehicle on 26 February 2026. The first model built there was the new Venue."
+    "December 2026: a Bayon marks ten million Hyundai vehicles sold in India",
+    "Hyundai reported that a Bayon was the ten millionth Hyundai vehicle sold in India since it started selling cars here. The company identified the i10 and Creta as its two most sold model lines over that period. This is a lifetime sales count, so use the quarterly section to assess how many cars it is selling now."
   ],
   "sources": [
     [
@@ -150,6 +150,10 @@
     [
       "Hyundai India current car catalogue",
       "https://www.hyundai.com/in/en"
+    ],
+    [
+      "Hyundai India release on the Bayon and domestic sales milestone · 3 December 2026",
+      "https://www.hyundai.com/content/dam/hyundai/in/en/data/hyundai-story/announcements/press-release-03.pdf"
     ]
   ],
   "financialNotes": [

@@ -1,0 +1,54 @@
+{
+  "id": "meesho",
+  "reviewKind": "business-scope",
+  "reviewedOn": "2026-12-14",
+  "scopeHash": "ae466c7c21992293da376d51ee8c5f703845ea6f2f14229a57c22014cacec054",
+  "checkedSources": {
+    "businessDirectory": "https://investor.meesho.com/",
+    "groupStructure": "https://nsearchives.nseindia.in/annual_reports/AR_31078_MEESHO_2025_2026_A_8578643_02092026133711.pdf#page=22"
+  },
+  "activities": [
+    {
+      "name": "Shopping marketplace and Mall",
+      "source": "https://investor.meesho.com/",
+      "requiredTerms": [
+        "Meesho Mall",
+        "independent sellers"
+      ]
+    },
+    {
+      "name": "Delivery via Valmo",
+      "source": "https://investor.meesho.com/",
+      "requiredTerms": [
+        "Valmo",
+        "Parcel pickup"
+      ]
+    },
+    {
+      "name": "Seller advertising and creator shopping",
+      "source": "https://investor.meesho.com/",
+      "requiredTerms": [
+        "Paid ads",
+        "creators"
+      ]
+    },
+    {
+      "name": "Grocery shop network and commissions",
+      "source": "https://nsearchives.nseindia.com/corporate/MEESHO_07112026173212_MLBM_Intimation_under_reg_30_-_KC_acqusition__1_.pdf",
+      "requiredTerms": [
+        "Kirana Club",
+        "Retail Pulse Labs",
+        "commissions"
+      ]
+    },
+    {
+      "name": "Lending support",
+      "source": "https://nsearchives.nseindia.com/corporate/MEESHO_03112026072231_MLIntimtionRightissueallotment03Nov2026.pdf#page=2",
+      "requiredTerms": [
+        "Meesho Payments",
+        "lending service provider"
+      ]
+    }
+  ],
+  "scopeNotes": "Compared the issuer business overview, FY26 group notes and November exchange filings. Meesho Finance was newly formed and had not started commercial operations. Meesho Payments already reports turnover as a lending service provider. Meesho Grocery is a controlled vehicle that received the grocery undertaking; its current standalone consumer offering, scale and external revenue were not established by the disclosures reviewed. Technology and delivery work are carried out across controlled entities. The catalogue lists material confirmed activities and representative brands, without allocating unreported profit."
+}

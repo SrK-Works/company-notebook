@@ -73,6 +73,14 @@
       [
         "Faringosept",
         "Throat-care consumer health"
+      ],
+      [
+        "Organon women’s health medicines",
+        "Contraception and fertility treatments."
+      ],
+      [
+        "Organon biosimilars and established brands",
+        "Medicines made to closely match existing biologic treatments, and long-established branded medicines."
       ]
     ],
     "sources": [
@@ -83,7 +91,9 @@
     ],
     "productSource": "https://sunpharma.com/products/",
     "productNote": "Major official brand, product and business-offering families reviewed in October 2026. This groups variants, pack sizes, models, formulations or service subtypes where listing each one would obscure the company overview.",
-    "logo": "assets/logos/sun-pharma.png"
+    "logo": "assets/logos/sun-pharma.png",
+    "checked": "14 Dec 2026",
+    "reviewed": "14 December 2026"
   },
   "offerings": [
     {

@@ -1,0 +1,31 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-11-06",
+  "checkedOn": "2026-12-14",
+  "basis": "Consolidated",
+  "assurance": "Unaudited",
+  "coverage": "Whole group",
+  "sourceUnit": "million",
+  "metrics": [
+    {
+      "label": "Revenue from operations",
+      "current": 1909.35,
+      "previous": 1456.25
+    },
+    {
+      "label": "Profit after tax",
+      "current": 309.27,
+      "previous": 326.09
+    }
+  ],
+  "change": "Revenue rose, but the group recorded less profit after tax. It reported lower other income and higher materials and borrowing costs.",
+  "watch": "Compare revenue with material expenses and borrowing costs to see whether the extra sales are producing more profit.",
+  "sources": [
+    {
+      "label": "Azad’s NSE results filing",
+      "url": "https://nsearchives.nseindia.com/corporate/AZAD2356_06112026182458_Covering.pdf",
+      "location": "Consolidated statement, September 2026 and September 2025 quarter columns, rows I, II, IV and VII."
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "periodEnd": "2026-09-30",
   "comparisonEnd": "2025-09-30",
   "filedOn": "2026-11-04",
-  "checkedOn": "2026-11-18",
+  "checkedOn": "2026-12-14",
   "basis": "Consolidated",
   "assurance": "Unaudited",
   "coverage": "Continuing operations",
@@ -22,6 +22,11 @@
   "change": "Revenue and profit from the businesses Apollo continues to run rose. The profit comparison excludes earnings separately reported for discontinued operations.",
   "watch": "Read the hospital, pharmacy and clinic segment results to see which activities contributed more after costs.",
   "sources": [
+    {
+      "label": "Signed consolidated statement filed with NSE",
+      "url": "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_04112026181106_SE_Communication_04112026_s.pdf",
+      "location": "Unaudited consolidated September-quarter columns, lines 1(a) and 9 for continuing operations, comparative quarter and discontinued operations shown separately."
+    },
     {
       "label": "Apollo Hospitals’ NSE filing",
       "url": "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_04112026174756_SE_Communication_04112026_s.pdf",

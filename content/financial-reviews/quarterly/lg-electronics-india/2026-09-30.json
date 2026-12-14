@@ -1,0 +1,36 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-11-05",
+  "checkedOn": "2026-12-14",
+  "basis": "Standalone",
+  "assurance": "Unaudited",
+  "coverage": "LG Electronics India",
+  "sourceUnit": "million",
+  "metrics": [
+    {
+      "label": "Revenue from operations",
+      "current": 73800.45,
+      "previous": 61740.28
+    },
+    {
+      "label": "Profit after tax",
+      "current": 4893.48,
+      "previous": 3894.34
+    }
+  ],
+  "change": "Revenue and profit rose. Both home appliances and air conditioning and home entertainment brought in more revenue than a year earlier.",
+  "watch": "Compare the two divisions’ sales and earnings to see whether the higher cost of imported components puts pressure on profit.",
+  "sources": [
+    {
+      "label": "LG Electronics India’s NSE results filing",
+      "url": "https://nsearchives.nseindia.com/corporate/LGEINDIA_05112026105734_OutcomeBM.pdf",
+      "location": "PDF page 7, September quarter columns, Revenue from operations and Profit for the period/year. Segment revenue is in the following table."
+    },
+    {
+      "label": "LG Electronics India’s results release",
+      "url": "https://www.lg.com/content/dam/lge/in/migration/lginvestorrelations/IRPdf/advertisement/Press-Release-dated-05-11-2026.pdf",
+      "location": "PDF page 2, operating performance and the cost of imports."
+    }
+  ]
+}

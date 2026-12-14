@@ -161,8 +161,8 @@
     }
   ],
   "context": [
-    "November 2026: Cupid publishes a breakdown of its sales by product",
-    "The latest investor presentation separates sales of male and female condoms, test kits and consumer products. It also distinguishes these sales from other operating revenue."
+    "December 2026: Cupid increased its investment in Style Baazar",
+    "Cupid turned more of its warrants into shares in Baazar Style Retail, the company behind Style Baazar’s value-fashion stores. A warrant gives the holder the right to buy a share at an agreed price. Cupid describes the investment as a way to support access to value retail for its personal care and wellness brands. Store sales belong to the retailer."
   ],
   "sources": [
     [
@@ -184,6 +184,10 @@
     [
       "September 2026 investor presentation",
       "https://nsearchives.nseindia.com/corporate/CUPID_11112026203934_SE_Intimation_Investor_Presentation_Q2H1FY27.pdf"
+    ],
+    [
+      "11 December exchange filing on the Style Baazar investment",
+      "https://nsearchives.nseindia.com/corporate/CUPID_11122026170823_SE_Intimation_Press_Release_Baazar_Style_Warrants.pdf"
     ]
   ],
   "financialNotes": [
@@ -197,5 +201,5 @@
     }
   ],
   "financialCue": "Read operating revenue alongside group profit, and check the change in investment values shown in the accounts.",
-  "checked": "22 November 2026"
+  "checked": "14 December 2026"
 }

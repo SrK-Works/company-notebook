@@ -10,15 +10,20 @@ window.companyQuarterly = (() => {
 
   function render(company, safe) {
     const result = window.QUARTERLY_RESULTS?.[company.id];
-    const pending = latest && (!result || result.periodEnd < latest)
-      ? `<p class="source-note">Quarter ended ${date.format(new Date(latest))} · Awaiting review in Company Notebook.</p>`
-      : '';
-    if (!result) return pending;
+    const halfYear = company.halfYearResults;
+    let notice = '';
+    if (latest && (!result || result.periodEnd < latest)) {
+      const end = date.format(new Date(latest));
+      notice = halfYear?.periodEnd === latest
+        ? `<p class="source-note">The company reported results for the six months to ${end}. The comparison is under “How to read these figures”. <a href="${safe(halfYear.source)}" target="_blank" rel="noopener">Company release ↗</a></p>`
+        : `<p class="source-note">Quarter ended ${end} · Awaiting review in Company Notebook.</p>`;
+    }
+    if (!result) return notice;
     const { periodEnd, comparisonEnd, filedOn, checkedOn, basis, assurance, coverage, change, watch, sourceUnit, metrics, sources } = result;
     const period = date.format(new Date(periodEnd));
     const comparison = date.format(new Date(comparisonEnd));
     const format = value => amount.format(value / sourceUnitsPerCrore[sourceUnit]);
-    return `${pending}<section class="financial-panel" id="quarterly" aria-labelledby="quarterly-title">
+    return `${notice}<section class="financial-panel" id="quarterly" aria-labelledby="quarterly-title">
 <div class="eyebrow">Quarterly update</div>
 <h3 id="quarterly-title">Quarter ended ${period}</h3>
 <p class="financial-period">${safe(basis === 'Consolidated' ? 'Group results' : 'Company only')} · ${safe(coverage)} · ${safe(assurance)}</p>

@@ -1,0 +1,31 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-11-03",
+  "checkedOn": "2026-12-14",
+  "basis": "Standalone",
+  "assurance": "Unaudited",
+  "coverage": "Sai Silks (Kalamandir)",
+  "sourceUnit": "crore",
+  "metrics": [
+    {
+      "label": "Revenue from operations",
+      "current": 434.05,
+      "previous": 444.33
+    },
+    {
+      "label": "Profit after tax",
+      "current": 31.08,
+      "previous": 40.08
+    }
+  ],
+  "change": "Revenue slipped and profit fell by more. Staff costs rose even as the company brought in less revenue.",
+  "watch": "Compare sales at stores open in both years and staff costs to see whether new shops are earning enough to cover their costs.",
+  "sources": [
+    {
+      "label": "Sai Silks’ NSE results filing",
+      "url": "https://nsearchives.nseindia.com/corporate/SSKL_03112026170922_Outcome_of_BM_031126.pdf",
+      "location": "PDF page 2, September quarter columns, rows I, IV(c) and IX."
+    }
+  ]
+}

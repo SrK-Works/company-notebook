@@ -5,6 +5,10 @@
     "name": "Concord Control Systems Limited",
     "ticker": "CNCRD",
     "listingLabel": "BSE: CNCRD · scrip 543619",
+    "halfYearResults": {
+      "periodEnd": "2026-09-30",
+      "source": "https://www.concordgroup.in/investor-documents/Final%20Press%20Release.pdf"
+    },
     "sector": "Industrials & infrastructure",
     "initial": "CC",
     "logo": "assets/logos/concord-control-systems-official.webp",

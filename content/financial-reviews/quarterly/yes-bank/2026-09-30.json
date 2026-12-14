@@ -1,0 +1,46 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-10-17",
+  "checkedOn": "2026-12-14",
+  "basis": "Consolidated",
+  "assurance": "Unaudited",
+  "coverage": "Group results after outside shareholders’ share",
+  "sourceUnit": "lakh",
+  "metrics": [
+    {
+      "label": "Total income",
+      "current": 1060199,
+      "previous": 911313
+    },
+    {
+      "label": "Net profit after minority interests",
+      "current": 108408,
+      "previous": 66431
+    }
+  ],
+  "change": "Reported income and profit rose. The auditors flagged the unresolved accounting effect of a court judgment on bonds issued to help the bank absorb losses.",
+  "watch": "Check the next filing for any amount recorded for the bonds and compare operating profit before amounts set aside for loan losses.",
+  "sources": [
+    {
+      "label": "YES BANK’s October 2026 NSE filing",
+      "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_BANKING_202173_17102026211928_iXBRL_WEB.html",
+      "location": "Consolidated Rs lakh statement, current September quarter, rows 3 and 17."
+    },
+    {
+      "label": "YES BANK’s January 2026 statutory results",
+      "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTF298B0F30AA043E69F8F14137A04BE18/native/q3_fy26_statutory_release.pdf?download=false",
+      "location": "PDF page 13, September 2025 comparative quarter, consolidated rows 3 and 16. Also cross-checked to the comparative quarter in the October results (ref. YBL/CS/2026-27/115)."
+    },
+    {
+      "label": "YES BANK’s clarification on the auditors’ conclusion",
+      "url": "https://nsearchives.nseindia.com/corporate/YESBANK_20102026091917_YBL_SE_Intimation_Outcome_FR_Signed.pdf",
+      "location": "The 20 October clarification identifies the qualified limited review. The October results explain its cause in the auditors’ report."
+    },
+    {
+      "label": "YES BANK’s bond case update",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2fc65dce-c23d-41f1-addb-7e4b3f84f193.pdf",
+      "location": "The 13 November filing says the bank filed a review petition."
+    }
+  ]
+}

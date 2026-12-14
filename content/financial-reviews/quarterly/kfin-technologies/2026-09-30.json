@@ -2,7 +2,7 @@
   "periodEnd": "2026-09-30",
   "comparisonEnd": "2025-09-30",
   "filedOn": "2026-10-26",
-  "checkedOn": "2026-11-18",
+  "checkedOn": "2026-12-14",
   "basis": "Consolidated",
   "assurance": "Unaudited",
   "coverage": "Whole group",
@@ -31,6 +31,11 @@
       "label": "Consolidated NSE structured filing",
       "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_204497_26102026204416_iXBRL_WEB.html",
       "location": "September 2026 current quarter, income and total profit for period."
+    },
+    {
+      "label": "September-quarter statements and investor factsheet filed with NSE",
+      "url": "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_26102026203237_Intimation.pdf",
+      "location": "Consolidated income statement and operating segments, PDF pages 43–44, September 2026 and September 2025 quarter columns in ₹ million."
     }
   ]
 }

@@ -10,13 +10,14 @@ const root = path.resolve(__dirname, '..');
 function reviewQueue(companies, quarterly, period) {
   return companies.map(company => {
     const verified = quarterly[company.id]?.find(record => record.periodEnd === period);
+    const halfYear = company.halfYearResults?.periodEnd === period ? company.halfYearResults : null;
     const isOtherListing = company.listingLabel && !company.listingLabel.startsWith('NSE:');
     return {
       id: company.id,
       company: company.name,
       ticker: company.ticker,
-      status: verified ? 'verified' : 'needs review',
-      filing: verified?.sources[0].url || null,
+      status: verified ? 'verified' : halfYear ? 'half-year results' : 'needs review',
+      filing: verified?.sources[0].url || halfYear?.source || null,
       exchange: !isOtherListing && company.ticker ? nseFilings + '?symbol=' + encodeURIComponent(company.ticker) : null,
       companySource: company.sources?.[0]?.[1] || null,
     };
@@ -41,7 +42,9 @@ if (require.main === module) {
       console.log([row.company, row.status, row.filing || row.exchange, row.companySource].filter(Boolean).join(' · '));
     }
     const verified = rows.filter(row => row.status === 'verified').length;
-    console.log(`\n${period}: ${verified} verified, ${rows.length - verified} need review across ${rows.length} profiles.`);
+    const halfYear = rows.filter(row => row.status === 'half-year results').length;
+    const pending = rows.length - verified - halfYear;
+    console.log(`\n${period}: ${verified} verified quarters, ${halfYear} with half-year results, ${pending} need review across ${rows.length} profiles.`);
   }
 }
 

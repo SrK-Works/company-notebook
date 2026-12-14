@@ -2,7 +2,7 @@
   "periodEnd": "2026-09-30",
   "comparisonEnd": "2025-09-30",
   "filedOn": "2026-10-31",
-  "checkedOn": "2026-11-18",
+  "checkedOn": "2026-12-14",
   "basis": "Consolidated",
   "assurance": "Unaudited",
   "coverage": "Whole group",
@@ -22,6 +22,11 @@
   "change": "Revenue and profit rose. Profit includes an adjustment for electricity charges that regulators may allow NTPC to collect in a different period.",
   "watch": "Compare profit before those adjustments to see how much the rest of the business earned.",
   "sources": [
+    {
+      "label": "Signed consolidated September results filed with NSE",
+      "url": "https://nsearchives.nseindia.com/corporate/9425178051_31102026145152_QFRQ2FY27_Final.pdf#page=11",
+      "location": "Consolidated statement, September 2026 and September 2025 quarter columns, rows 1(a) and 9. Figures in ₹ crore."
+    },
     {
       "label": "Quarterly results filing",
       "url": "https://nsearchives.nseindia.com/corporate/NTPC_31102026145929_RECORDDATE_06112026_STEX.pdf",

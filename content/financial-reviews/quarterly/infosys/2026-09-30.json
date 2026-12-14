@@ -2,7 +2,7 @@
   "periodEnd": "2026-09-30",
   "comparisonEnd": "2025-09-30",
   "filedOn": "2026-10-23",
-  "checkedOn": "2026-11-18",
+  "checkedOn": "2026-12-14",
   "basis": "Consolidated",
   "assurance": "Audited",
   "coverage": "Whole group",
@@ -23,9 +23,9 @@
   "watch": "See whether new contracts generate more revenue without raising delivery costs at the same pace.",
   "sources": [
     {
-      "label": "Quarterly results filing",
-      "url": "https://www.infosys.com/investors/documents/exchange-filings/2026/outcome-board-meeting23oct2026.pdf",
-      "location": "Audited consolidated Ind AS results, quarter columns for 30 September 2026 and 2025. Use revenue from operations and profit for the period before attribution."
+      "label": "Audited results filed with NSE",
+      "url": "https://archives.nseindia.com/corporate/Infosys_23102026160704_BM_Outcome_Oct232026_1.pdf#page=18",
+      "location": "PDF page 18, consolidated Ind AS September quarter columns, revenue from operations and profit for the period before attribution."
     },
     {
       "label": "Company quarterly fact sheet",

@@ -1,0 +1,54 @@
+{
+  "id": "vip-industries",
+  "reviewedOn": "2026-12-14",
+  "scopeHash": "52e3511b4d3661be6168bb1625d58cfd10d1551a7d86cc9df0901c7ac9af7fda",
+  "checkedSources": {
+    "businessDirectory": "https://www.vipindustries.co.in/our-brands",
+    "groupStructure": "https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_12112026182446_SEUpload.pdf"
+  },
+  "scopeNotes": "Compared the company brand directory with the September consolidated results, licensed and disputed brand disclosures, and December filing. Carlton is an overseas trademark right and an unresolved India restriction. The December board decision on raising shareholder funds has not been treated as a completed transaction. Group sales are of luggage and bags, with no inferred brand profit.",
+  "activities": [
+    {
+      "name": "Luggage and travel bags",
+      "requiredTerms": [
+        "VIP",
+        "Aristocrat",
+        "Alfa",
+        "suitcases"
+      ],
+      "payment": "Travellers and retailers pay for hard- or soft-sided luggage.",
+      "source": "https://www.vipindustries.co.in/our-brands"
+    },
+    {
+      "name": "Backpacks and laptop bags",
+      "requiredTerms": [
+        "Skybags",
+        "backpacks",
+        "laptop trolleys"
+      ],
+      "payment": "Students, commuters and travelling workers buy bags for school, work and trips.",
+      "source": "https://www.vipindustries.co.in/our-brands"
+    },
+    {
+      "name": "Handbags and accessories",
+      "requiredTerms": [
+        "Caprese",
+        "handbags"
+      ],
+      "payment": "Shoppers or retailers pay for shoulder bags and related accessories.",
+      "source": "https://www.vipindustries.co.in/our-brands"
+    },
+    {
+      "name": "Carlton brand outside India and disputed Indian rights",
+      "requiredTerms": [
+        "Carlton",
+        "India",
+        "outside India"
+      ],
+      "payment": "Shoppers outside India may buy luggage under the Carlton name where V.I.P. Industries holds selling rights.",
+      "source": "https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_12112026182446_SEUpload.pdf",
+      "boundary": "No new manufacture or sale under Carlton in India pending the court dispute. The temporary permission to clear existing Indian stock ended 31 May 2026."
+    }
+  ],
+  "reviewKind": "business-scope"
+}

@@ -1,0 +1,36 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-10-23",
+  "checkedOn": "2026-12-14",
+  "basis": "Consolidated",
+  "assurance": "Unaudited",
+  "coverage": "Group results after outside shareholders’ share",
+  "sourceUnit": "crore",
+  "metrics": [
+    {
+      "label": "Revenue from operations",
+      "current": 2095.43,
+      "previous": 1685.27
+    },
+    {
+      "label": "Profit attributable to the company’s shareholders",
+      "current": 26.25,
+      "previous": -10.35
+    }
+  ],
+  "change": "Revenue rose and shareholders’ share of earnings moved from a loss to a profit. Management reported more work for key warehousing and transport customers, including Mahindra’s auto business.",
+  "watch": "Look for the express parcel business to cover its costs for more than one quarter, including the costs of equipment and financing.",
+  "sources": [
+    {
+      "label": "Mahindra Logistics’ NSE results filing",
+      "url": "https://nsearchives.nseindia.com/corporate/MAHLOG24_23102026213305_OutcomeofBMQ2FY27FinancialResultsSigned.pdf",
+      "location": "Consolidated September quarter columns, rows 1(a) and 12(a). Row 12(a) excludes profit belonging to outside shareholders."
+    },
+    {
+      "label": "Mahindra Logistics’ operating update",
+      "url": "https://mahindralogistics.com/tabs/cms/files/Press-Release-for-Q2-FY27.pdf",
+      "location": "PDF pages 2–3, contract logistics and express parcel operating discussion."
+    }
+  ]
+}

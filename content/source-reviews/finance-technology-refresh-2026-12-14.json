@@ -1,0 +1,1059 @@
+{
+  "reviewDate": "2026-12-14",
+  "reviewWindow": {
+    "from": "2026-11-22",
+    "through": "2026-12-14"
+  },
+  "scope": "Existing banking, financial services and technology profiles except KFin Technologies, which is recorded separately.",
+  "methodology": "Screened indexed company and stock exchange disclosures by issuer, read relevant notices, opened annual sources, and spot-checked September figures where the source was accessible. Older official documents were used when needed to resolve the starting business boundary or confirm annual comparators.",
+  "limitations": "The exchange date-filtered feed was unavailable. Company archives and indexed searches can be incomplete. Source checks and figure comparisons below describe each result. A full claim-by-claim business-directory and group-company audit, complete transcription of every financial row, and follow-up on unanswered filing and closing questions remain open. Historical annual records retain their original verified dates.",
+  "records": [
+    {
+      "id": "axis-bank",
+      "ticker": "AXISBANK",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "June results document the outside investment in Axis Finance; the lesson correctly describes Axis Finance as controlled by Axis. The official press-release directory was screened.",
+        "checkedSources": [
+          "https://www.axis.bank.in/docs/default-source/shareholders/financial-results-and-other-information/quarterly-result/2026-2027/unaudited-financial-results-for-the-quarter-ended-30th-june-2026.pdf#page=4",
+          "https://www.axis.bank.in/about-us/press-releases"
+        ]
+      },
+      "lesson": {
+        "context": "July to September 2026: faster growth and fewer bad loans",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.axis.bank.in/docs/default-source/shareholders/financial-results-and-other-information/quarterly-result/2025-2026/audited-financial-results-for-the-quarter-ended-31st-march-2026.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Consolidated profit before tax, audited full-year column."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/corporate/AXISBANK1_17102026125236_AxisBank_Q2FY27_results.pdf",
+        "crossCheck": "Group profit comparison matched."
+      }
+    },
+    {
+      "id": "bajaj-finance",
+      "ticker": "BAJFINANCE",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Explained the gold-loan branch expansion as a management goal; investor material also sets out growth and cost ambitions.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: Bajaj Finance plans to expand gold lending",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.bajajfinserv.in/finance-digital-annual-report-fy26/bajaj-finance-ltd-ar-2025-26-assets/pdf/consolidated-financial-statements.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Audited consolidated profit after tax attributable to owners."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_19102026172017_BMOutcome_19102026.pdf",
+        "crossCheck": "A complete comparison remains open in this sector pass. Use the separate quarterly review evidence where available."
+      }
+    },
+    {
+      "id": "bajaj-finserv",
+      "ticker": "BAJAJFINSV",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Annual report confirms Allianz exited both insurers. The November issue of warrants by Bajaj Finance is funding within the group, with conversion terms; it does not establish a new line of business.",
+        "checkedSources": [
+          "https://www.bajajfinserv.in/finserv-digital-annual-report-fy26/chairmans-letter.html",
+          "https://nsearchives.nseindia.com/corporate/BAJFINANCE_10112026125828_BFL_Reg_30__Allotment_of_warrants_Final_1.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "January to March 2026: both insurers became fully owned",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.bajajfinserv.in/finserv-digital-annual-report-fy26/assets/pdf/CONSOLIDATED%20from%20Bajaj%20Finserv%20Limited%20BFS%20AR2025-26.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Consolidated profit before tax and segment reconciliation."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/corporate/walimbelk_03112026124657_BFSSEOUTCOMEOFBM_3NOV2026.pdf",
+        "crossCheck": "Current-quarter income and profit matched."
+      }
+    },
+    {
+      "id": "bank-of-baroda",
+      "ticker": "BANKBARODA",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Official release index surfaced in search. The bank’s page did not open in the web reader. The exchange-filed extraordinary meeting notice concerns a director election.",
+        "checkedSources": [
+          "https://bankofbaroda.bank.in/media/press-releases",
+          "https://nsearchives.nseindia.com/corporate/BANKBARODA_23112026105429_SEEGMNOTICE.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "March 2026: rupee trade accounts for overseas banks",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/pdfs2/2026/26-05/Financial-Results",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://links.sgx.com/FileOpen/SESGXFINAL.ashx?App=Announcement&FileID=909965",
+        "crossCheck": "A complete comparison remains open in this sector pass. Use the separate quarterly review evidence where available."
+      }
+    },
+    {
+      "id": "bharti-airtel",
+      "ticker": "BHARTIARTL",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Read December subscriber-verification notice, limited in the issuer’s filing to the penalty. No lesson update made from that specific notice.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.in/corporate/BHARTIARTL_09122026160631_BhartiAirtelReg30disclosure.pdf",
+          "https://www.airtel.in/about-bharti/equity/results/annual-results"
+        ]
+      },
+      "lesson": {
+        "context": "A record number of new monthly-bill customers",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://assets.airtel.in/static-assets/cms/investor/docs/quarterly_results/2025-26/Q4/Published-Results.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://assets.airtel.in/static-assets/cms/investor/docs/quarterly_results/2026-27/Q2/Published-Results.pdf",
+        "crossCheck": "Located audited statement on the company’s site; full four-value comparison pending."
+      }
+    },
+    {
+      "id": "bse",
+      "ticker": "BSE",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Screened announcements for business changes and opened the September results. The accessible results confirmed both continuing-operation profit figures.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/BSE1_04112026175851_NSEINTIMATION.pdf",
+          "https://foliopulse.in/stock/bse-limited"
+        ]
+      },
+      "lesson": {
+        "context": "2025-26: the mutual fund ordering system was rebuilt",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://bseindia.com/downloads1/5fb448fb-7894-41c0-93da-b43f2196b3e0.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/corporate/BSE1_04112026175851_NSEINTIMATION.pdf",
+        "crossCheck": "Both continuing-operation profit columns matched."
+      }
+    },
+    {
+      "id": "cams",
+      "ticker": "CAMS",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Screened the recent filing list. Read the annual audited consolidated profit figure in the official financial statements.",
+        "checkedSources": [
+          "https://samasar.in/company/computer-age-management-services",
+          "https://www.camsonline.com/Annual_Report/FY2025-26/consolidated-financial-statements.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "What changed by September 2026",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.camsonline.com/Annual_Report/FY2025-26/consolidated-financial-statements.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Consolidated group profit in lakh, prior to allocation to owners."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://digital.camsonline.com/cams/documents/quarterly_reports/Q2%20Financial%20Results.pdf",
+        "crossCheck": "A complete comparison remains open in this sector pass. Use the separate quarterly review evidence where available."
+      }
+    },
+    {
+      "id": "canara-bank",
+      "ticker": "CANBK",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "The December rating annexure confirms Canara Robeco and Canara HSBC Life are associates, which matches the lesson.",
+        "checkedSources": [
+          "https://www.canarabank.bank.in/documents/d/guest/lettertonsebse041226-1#page=3",
+          "https://www.canarabank.bank.in/pages/disclosure-of-events-or-information"
+        ]
+      },
+      "lesson": {
+        "context": "October 2025 · two businesses changed status",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.canarabank.bank.in/documents/d/guest/annual-20report-202025-26",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/corporate/CANBK_14102026121259_LettertoSE14102026IPsD.pdf",
+        "crossCheck": "Current-quarter standalone net profit matched."
+      }
+    },
+    {
+      "id": "cdsl",
+      "ticker": "CDSL",
+      "status": "quarter-source-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Matched all four September report figures and audited group scope against a company-filed extract; added the accessible copy. The December customer filing naming CDSL relates to CDSL helping cancel another issuer’s shares.",
+        "checkedSources": [
+          "https://www.cdslindia.com/downloads/IPO/Newspaper_31102026_Final_Signed.pdf#page=3",
+          "https://nsearchives.nseindia.com/corporate/FDC_11122026174434_SE_Intimation_signed_11122026_Upload.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "November 2026: CDSL discusses new-share activity",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.cdslindia.com/downloads/IPO/GeneralMeeting/CDSL%20IR%202025-26.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.cdslindia.com/downloads/InvestorRels/CorporateGovernance/OutcomeBM31102026_Signed.pdf",
+        "crossCheck": "All four displayed values checked in the company-filed audited extract."
+      }
+    },
+    {
+      "id": "cholamandalam-investment-and-finance",
+      "ticker": "CHOLAFIN",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Checked the postal ballot and annual income. Related search results for Cholamandalam Financial Holdings are for a different listed company.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/lakshmits_10122026205550_Postal_Ballot_Outcome_10_Nov_2026.pdf",
+          "https://files.cholamandalam.com/Despatch_of_Annual_Report_FY_2026_0a06eb6c37.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "Gold loans were a newer activity in the annual report",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://files.cholamandalam.com/Despatch_of_Annual_Report_FY_2026_0a06eb6c37.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Consolidated total income and segment income reconciliation."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://files.cholamandalam.com/Financials_f1d454b096.pdf",
+        "crossCheck": "Both September profit figures matched."
+      }
+    },
+    {
+      "id": "hcltech",
+      "ticker": "HCLTECH",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Recorded the completed Hewlett Packard Enterprise phone-network software purchase; HCLTech’s December clarification does not establish that a new investment fund launched.",
+        "checkedSources": [
+          "https://www.hcltech.com/sites/default/files/document/open/call-trans/2026-11/hcltech-earnings-q2-oct12-2026.pdf",
+          "https://nsearchives.nseindia.in/corporate/HCLTECH_08122026090001_Clarification_Letter.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "October 2026: more software for phone networks",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.hcltech.com/sites/default/files/documents/investor-reports/audited-financial-results-for-the-quarter-ended-march-31-2026.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.hcltech.com/sites/default/files/en/investors/3098/InvestorRelease_1.pdf",
+        "crossCheck": "Current quarter revenue and owners’ profit matched in signed consolidated statement."
+      }
+    },
+    {
+      "id": "hdfc-asset-management",
+      "ticker": "HDFCAMC",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Explained initial investor commitments to the new private-markets fund and when its management fees are charged.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/DEEPTI_06122026222918_NSEBSE_62.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: a fund that buys stakes in private businesses",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://files.hdfcfund.com/s3fs-public/2026-04/NSEBSE_05_0.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Consolidated group profit after tax in the audited annual column."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_NBFC_INDAS_201763_16102026152827_iXBRL_WEB.html",
+        "crossCheck": "Current consolidated profit matched; prior figures still need a fresh source comparison."
+      }
+    },
+    {
+      "id": "hdfc-bank",
+      "ticker": "HDFCBANK",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Confirmed the company’s management page lists Puneet Sharma as finance chief and screened the financial results library. Management turnover did not require a change to the existing business explanation.",
+        "checkedSources": [
+          "https://www.hdfc.bank.in/about-us/management-team/mr-puneet-sharma",
+          "https://www.hdfc.bank.in/about-us/investor-relations/financial-results"
+        ]
+      },
+      "lesson": {
+        "context": "Profit can grow more slowly than the everyday banking business",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2025-2026/quarter-4/financial-results-for-the-quarter-and-year-ended-March-31-2026.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.sec.gov/Archives/edgar/data/1144967/000119312526424680/d166042dex99.htm",
+        "crossCheck": "A complete comparison remains open in this sector pass. Use the separate quarterly review evidence where available."
+      }
+    },
+    {
+      "id": "hdfc-life",
+      "ticker": "HDFCLIFE",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "The regulator permitted ICICI Prudential Mutual Fund to acquire shares up to a limit. The filing is an approval; it does not establish a completed purchase or an operating change.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/HDFCLIFE2_12122026114453_SE_Intimation.pdf",
+          "https://www.hdfclife.com/about-us/investor-relations"
+        ]
+      },
+      "lesson": {
+        "context": "2025-26: spending on a technology overhaul",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/annual-reports/Integrated-Annual-Report-FY-2025-26.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/Bulletin-board/Outcome-of-board-meetings/Board-Meeting-October-15-2026.pdf",
+        "crossCheck": "September standalone shareholders’ profit comparisons matched."
+      }
+    },
+    {
+      "id": "hfcl",
+      "ticker": "HFCL",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Explained the proposed separation of network contracts and what requires approval. Verified all four stored quarterly figures against the company’s signed refile. The issuer confirms the resubmission improved searchability and did not change the numbers.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/AHMED_09122026174309_HFCL_STX_Outcome_BM_09122026.pdf",
+          "https://nsearchives.nseindia.com/corporate/AHMED_27112026185943_HFCL_NSE_Reply_27112026.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: HFCL proposed a split of its network-building business",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://cdn.prod.website-files.com/69e0036b695965871f0524ab/6a9bd8dd438c66dfaba5a878_HFCL_AR_2025-26.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "September refiling page 6 repeats audited annual sales and continuing-operations after-tax profit.",
+        "additionalSource": "https://nsearchives.nseindia.com/corporate/AHMED_27112026185943_HFCL_NSE_Reply_27112026.pdf#page=6"
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/corporate/AHMED_27112026185943_HFCL_NSE_Reply_27112026.pdf",
+        "crossCheck": "Both revenue and group continuing-operations profit comparisons matched in the refile."
+      }
+    },
+    {
+      "id": "home-first-finance",
+      "ticker": "HOMEFIRST",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Checked annual profit against the audited filing. Reviewed the results-call document surfaced in the date search. A complete December company filing scan remains open.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/HOMEFIRST_06052026185324_HomeFirstOutcomeofBM.pdf",
+          "https://homefirstindia.com/files/HomeFirstTranscriptQ2FY27.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "May 2026 annual results",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://nsearchives.nseindia.com/corporate/HOMEFIRST_06052026185324_HomeFirstOutcomeofBM.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Audited annual profit after tax in million."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://homefirstindia.com/files/HomeFirstQ2FY27Financials.pdf",
+        "crossCheck": "A complete comparison remains open in this sector pass. Use the separate quarterly review evidence where available."
+      }
+    },
+    {
+      "id": "icici-bank",
+      "ticker": "ICICIBANK",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Reviewed the bank’s stock-exchange disclosure list and September performance review. The reviewed annual group profit and the quarterly standalone profit deliberately describe different scopes.",
+        "checkedSources": [
+          "https://www.icici.bank.in/about-us/disclosures-to-stock-exchanges",
+          "https://www.icici.bank.in/about-us/news-room/2026/performance-review-quarter-ended-september-30-2026"
+        ]
+      },
+      "lesson": {
+        "context": "A jump in loans and deposits needs its explanation",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/about-us/2026/financial-results-march-31-2026.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Consolidated annual profit after tax attributable to the bank group."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.icici.bank.in/about-us/news-room/2026/performance-review-quarter-ended-september-30-2026",
+        "crossCheck": "Both September-quarter net interest income and after-tax profit values matched the company’s standalone performance review."
+      }
+    },
+    {
+      "id": "indian-railway-finance-corporation",
+      "ticker": "IRFC",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Explained the government’s Maharatna designation and the distinction between financing rail and other infrastructure borrowers.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/IRFC_11122026152307_SEINTIMATIONMAHARATNA11122026.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: the government granted Maharatna status",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://nsearchives.nseindia.com/corporate/IRFC_14052026141427_OUTCOMEOFBM.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Audited annual total income and profit after tax."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/corporate/IRFC_15102026153717_outcomeofmeeting15102026.pdf",
+        "crossCheck": "Both September quarterly after-tax profit figures matched."
+      }
+    },
+    {
+      "id": "infosys",
+      "ticker": "INFY",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Explained the work in the Titan Group agreement and replaced the inaccessible quarter-source link with the audited exchange filing checked during this review.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.in/corporate/Infosys_08122026152740_PR_08122026.pdf",
+          "https://archives.nseindia.com/corporate/Infosys_23102026160704_BM_Outcome_Oct232026_1.pdf#page=18"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: Infosys agreed to work with a building-materials group",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/managements-discussion-and-analysis.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Annual segment result total in management discussion; the September filing also repeats audited full-year sales."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://archives.nseindia.com/corporate/Infosys_23102026160704_BM_Outcome_Oct232026_1.pdf#page=18",
+        "crossCheck": "Both quarter columns for revenue and profit matched the audited NSE filing."
+      }
+    },
+    {
+      "id": "ireda",
+      "ticker": "IREDA",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Explained December funding from State Bank of India’s international banking unit and why the currency matters.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/IREDAEQ_03122026214526_IntimationSEECB03122026.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: IREDA arranged foreign-currency funding",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.ireda.in/IredaWebPortal/documents/investors/annual-reports/ar-2025-26.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://ireda.in/IredaWebPortal/press-releases/view/826c867c1c594f34a0183f164d7df4ee",
+        "crossCheck": "Both September comparison figures for revenue and profit matched the official release."
+      }
+    },
+    {
+      "id": "jio-financial-services",
+      "ticker": "JIOFIN",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Distinguished operating reinsurance from the general insurer awaiting approvals and the proposed life insurer in the October reporting. Later approval or launch remained unverified.",
+        "checkedSources": [
+          "https://www.jfs.in/docs/cms/assets/jfs/investor-relations/financials/quarterly-results/q2-fy2026-27-analyst-presentation.pdf#page=19"
+        ]
+      },
+      "lesson": {
+        "context": "October 2026: the Allianz ventures are at different stages",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.jfs.in/docs/cms/assets/jfs/investor-relations/financials/annual-reports/fy-2025-2026/annual-report-2025-2026.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.jfs.in/docs/cms/assets/jfs/investor-relations/financials/quarterly-results/q2-fy2026-27-analyst-presentation.pdf",
+        "crossCheck": "Current income-excluding-dividends amount matched the official presentation; a full four-value comparison was not done."
+      }
+    },
+    {
+      "id": "kotak-mahindra-bank",
+      "ticker": "KOTAKBANK",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Distinguished a completed transfer of assets between existing group companies from the proposed purchase of Deutsche Bank’s Indian private and retail banking and wealth business. Competition approval is verified; closing remains unverified.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/KMBLOMKAR_10122026205609_Final_SEIntimation09122026_vf.pdf",
+          "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332721&lang=1&reg=1"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: a transfer within Kotak’s group was completed",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.kotak.bank.in/content/dam/Kotak/investor-relation/governance/governance-sebi-tab/2026/q4-fy2026/financial_results_fy2026.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "Consolidated annual profit before tax, reconciled with segment reporting."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.kotak.bank.in/content/dam/Kotak/investor-relation/governance/governance-sebi-tab/2026/q2-fy27/board-meeting-q2-h1-fy27-results-september-30-2026.pdf",
+        "crossCheck": "Both September total income and group after-tax profit comparisons matched."
+      }
+    },
+    {
+      "id": "muthoot-finance",
+      "ticker": "MUTHOOTFIN",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Search surfaced bond servicing, earlier September statements and a GST search disclosed in November; no final tax outcome was established in this pass.",
+        "checkedSources": [
+          "https://cdn.muthootfinance.com/sites/default/files/files/2026-10/MFIN_BM%20Outcome%20Cover_Final-sd%20%281%29.pdf",
+          "https://alfafinder.com/filings/muthoot-finance/"
+        ]
+      },
+      "lesson": {
+        "context": "May 2026: the group explains its businesses beyond the parent",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://cdn.muthootfinance.com/sites/default/files/files/2026-05/MFIN-BM-OUTCOME-14-05-2026.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://cdn.muthootfinance.com/sites/default/files/files/2026-10/MFIN_BM%20Outcome%20Cover_Final-sd%20%281%29.pdf",
+        "crossCheck": "A complete comparison remains open in this sector pass. Use the separate quarterly review evidence where available."
+      }
+    },
+    {
+      "id": "nsdl",
+      "ticker": "NSDL",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Checked November depository statistics, September results information, and the company press-release table. It confirms the rounded quarterly after-tax figures. Its rounded total income includes investment income and is wider than the release’s revenue-from-operations measure.",
+        "checkedSources": [
+          "https://nsdl.com/about-us/statistics",
+          "https://nsdl.com/nsdl/2026-10/Signed%20Press%20Release%20-%20Q2%20and%20H1%20FY27%20Financial%20Results.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "October 2026: a new way to record some securities",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a61bc02b-657b-4b53-892b-eb4b45f08350.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ff398d7a-ad88-4629-b98b-77a78c6687ae.pdf",
+        "crossCheck": "Both group profit figures corroborated in the company’s rounded presentation; signed BSE copy access remains pending in this pass."
+      }
+    },
+    {
+      "id": "poonawalla-fincorp",
+      "ticker": "POONAWALLA",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Explained the completed issue to institutions separately from the proposed issue to controlling shareholder Rising Sun Holdings, which remains subject to approvals.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/PFLROHIT_04122026235653_IntimationAllotment04122026.pdf",
+          "https://nsearchives.nseindia.com/corporate/POONAWALLA_01122026203203_PB_Notice_01122026_final.pdf",
+          "https://nsearchives.nseindia.com/corporate/POONAWALLA_01122026180722_BM_Outcome.pdf",
+          "https://nsearchives.nseindia.com/content/debt/WDM/POONAWALLA_09102026163739_PFLoutcomeofBM09102026s.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: Poonawalla Fincorp issued more shares to raise money",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_NBFC_INDAS_155679_05052026203608_iXBRL_WEB.html",
+        "sourceAccess": "opened",
+        "crossCheck": "September signed results repeat the March audited profit after tax.",
+        "additionalSource": "https://nsearchives.nseindia.com/content/debt/WDM/POONAWALLA_09102026163739_PFLoutcomeofBM09102026s.pdf"
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/content/debt/WDM/POONAWALLA_09102026163739_PFLoutcomeofBM09102026s.pdf",
+        "crossCheck": "Both quarterly after-tax profits matched the signed table."
+      }
+    },
+    {
+      "id": "power-finance-corporation",
+      "ticker": "PFC",
+      "status": "quarter-source-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Checked the REC merger status in the company’s records. Approval and completion are different stages; completion remains unverified. Replaced the inaccessible quarter-source link with the signed results in the exchange debt archive, where all four displayed figures match.",
+        "checkedSources": [
+          "https://cms.pfcindia.co.in/media/filer_public/4d/50/4d50cbf0-e24e-4185-b7dd-1378b6aa7fcb/performance_review_-_q227.pdf",
+          "https://nsearchives.nseindia.com/content/debt/WDM/PFC1_04112026153340_FinalQ2result.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "November 2026: the proposed REC merger was still subject to approvals",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://nsearchives.nseindia.com/corporate/PFC2023_13052026134556_OUTCOME13052026SIGNED.pdf",
+        "sourceAccess": "opened",
+        "crossCheck": "September signed results repeat the audited group annual total income and profit.",
+        "additionalSource": "https://nsearchives.nseindia.com/content/debt/WDM/PFC1_04112026153340_FinalQ2result.pdf"
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/content/debt/WDM/PFC1_04112026153340_FinalQ2result.pdf",
+        "crossCheck": "Both quarter columns for consolidated total income and profit matched."
+      }
+    },
+    {
+      "id": "punjab-national-bank",
+      "ticker": "PNB",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Screened the official financial disclosure page and recent exchange search results. The existing direct annual file did not open in the web reader.",
+        "checkedSources": [
+          "https://pnb.bank.in/financials-current.HTML"
+        ]
+      },
+      "lesson": {
+        "context": "September 2026 · PNB tracks businesses using its app",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.pnb.bank.in/downloadprocess.aspx?fid=Tu2CTLp4Jkpden7I4IUmiQ%3D%3D",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://pnb.bank.in/downloadprocess.aspx?fid=56r%2FFN+wMBKdm1IfuyXckQ%3D%3D",
+        "crossCheck": "A complete comparison remains open in this sector pass. Use the separate quarterly review evidence where available."
+      }
+    },
+    {
+      "id": "sbi-life",
+      "ticker": "SBILIFE",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Reviewed company announcement sources. Recent innovation contest and tax-order disclosures did not establish a change to the life insurance products. Confirmed the September shareholders’ profit and annual comparator from the results filing.",
+        "checkedSources": [
+          "https://www.sbilife.co.in/en-IN/about/media-centre/press-release",
+          "https://www.sbilife.co.in/documents/d/sbil/SEIntimationsigned",
+          "https://www.sbilife.co.in/documents/d/sbil/bm-outcome_september-2026"
+        ]
+      },
+      "lesson": {
+        "context": "2025-26: new insurance law",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.sbilife.co.in/documents/d/annual-reports-fy-2025-26/microsites_annualreports26_pdf_sbi-life-integrated-annual-report-fy2026",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "September signed results repeat the audited annual shareholders’ profit.",
+        "additionalSource": "https://www.sbilife.co.in/documents/d/sbil/bm-outcome_september-2026"
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.sbilife.co.in/documents/d/sbil/bm-outcome_september-2026",
+        "crossCheck": "Both quarterly after-tax profit figures matched."
+      }
+    },
+    {
+      "id": "shriram-finance",
+      "ticker": "SHRIRAMFIN",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Checked the company release list and September exchange filing. The green-finance release in the company archive predates the date window; it is not evidence of a December transaction.",
+        "checkedSources": [
+          "https://www.shriramfinance.in/press-release",
+          "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_NBFC_INDAS_203529_23102026164339_iXBRL_WEB.html"
+        ]
+      },
+      "lesson": {
+        "context": "April 2026: a Japanese bank becomes a shareholder",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://cdn.shriramfinance.in/sfl-kalam/files/2026-06/Annual-Report-2025-26.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/corporate/Mathew_23102026161446_OutcomeofBoardMeetingOct23.pdf",
+        "crossCheck": "A complete comparison remains open in this sector pass. Use the separate quarterly review evidence where available."
+      }
+    },
+    {
+      "id": "state-bank-of-india",
+      "ticker": "SBIN",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "The 16 November CareEdge filing confirms a small minority stake and predates the review window. It did not add a controlled operating business to the bank explanation.",
+        "checkedSources": [
+          "https://sbi.bank.in/documents/17826/58023307/18112026_521.pdf/1b8f573c-41b9-a9df-7af1-6497429263b6?t=1794986342529#page=1",
+          "https://sbi.bank.in/web/corporate-governance/3rd-quarter-2026-27"
+        ]
+      },
+      "lesson": {
+        "context": "November 2026: loans still growing faster than deposits",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://sbi.bank.in/documents/17826/24401/08052026_SBIresultmar26.pdf/0ed50cb7-e059-7086-c1c4-37f7dd5f133d?t=1778233749961",
+        "sourceAccess": "opened",
+        "crossCheck": "Audited consolidated annual total income and owners’ net profit."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/corporate/SBIN_03112026134649_FR_DSC.pdf",
+        "crossCheck": "A complete comparison remains open in this sector pass. Use the separate quarterly review evidence where available."
+      }
+    },
+    {
+      "id": "tata-capital",
+      "ticker": "TATACAP",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Recorded the Reserve Bank of India’s approval of the proposed Yogloans purchase and kept closing conditional.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/TATACAPITAL_01122026185022_SEIntimationRBIApprovalSigned.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: the central bank approved the Yogloans purchase",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.tatacapital.com/tamil/content/dam/tata-capital/pdf/investors-and-financial-reports/annual-reports/25-26/tata-capital-limited-annual-report-fy-2025-26.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/financials/tcl/press-release-q2-fy-27.pdf",
+        "crossCheck": "Both net total income figures and current profit matched the company’s release."
+      }
+    },
+    {
+      "id": "tcs",
+      "ticker": "TCS",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Explained the December Agfa contract and corrected the status of the Best Buy India centre acquisition to complete. Searched official TCS corporate actions for a closing announcement for the proposed MHP deal; closing remains unverified.",
+        "checkedSources": [
+          "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-selected-by-agfa-to-support-ai-led-transformation-global-it-operations",
+          "https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/investor-relations/corporate-actions/2026-27/completion-of-acquisition-of-bby-services-india-llp.pdf",
+          "https://www.tcs.com/investor-relations/view-all-corporate-actions"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: a new contract to run technology for Agfa",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.ar.tcs.com/files/TCS_Annual_Report_2025-26.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Annual consolidated revenue in the company’s report and audited results release.",
+        "additionalSource": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/ar/annual-report-2025-2026.pdf#page=8"
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/IND%20AS/Consolidated.pdf",
+        "crossCheck": "Owners’ profit figures matched audited consolidated source."
+      }
+    },
+    {
+      "id": "tech-mahindra",
+      "ticker": "TECHM",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Explained Perigord’s packaging work and the proposed internal merger of the US subsidiary. The appointed date is conditional on approvals.",
+        "checkedSources": [
+          "https://insights.techmahindra.com/investors/intimation-of-merger-perigord-premedia.pdf",
+          "https://www.techmahindra.com/services/business-process-services/healthcare-life-sciences/packaging-branding/"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: Tech Mahindra proposed a merger within its US group",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://insights.techmahindra.com/investors/tml-integrated-annual-report-fy-2025-2026.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Consolidated annual revenue from operations in the audited board-results filing; millions converted to crore.",
+        "additionalSource": "https://insights.techmahindra.com/investors/outcome-of-board-meeting-22042026.pdf#page=14"
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.techmahindra.com/insights/press-releases/techmahindra-q2-fy27-results/",
+        "crossCheck": "Both quarterly profit figures matched the company’s release."
+      }
+    },
+    {
+      "id": "union-bank-of-india",
+      "ticker": "UNIONBANK",
+      "status": "screened-follow-up-open",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Reviewed the December disclosure reaffirming ratings on debt instruments. It does not establish a change in the group’s business mix.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/UNIONBANK_08122026170356_Disclosure_Rating_08122026.pdf",
+          "https://www.unionbankofindia.bank.in/en/common/investor-calendar"
+        ]
+      },
+      "lesson": {
+        "context": "Union e-biz launched for individual and sole proprietor business customers",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.unionbankofindia.bank.in/pdf/financial-result-april-2026.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.unionbankofindia.bank.in/pdf/UNIONBANK-19102026120305-Results-Sept2026.pdf",
+        "crossCheck": "A complete comparison remains open in this sector pass. Use the separate quarterly review evidence where available."
+      }
+    },
+    {
+      "id": "wipro",
+      "ticker": "WIPRO",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Explained the bp finance-operations supplier agreement as ongoing office work.",
+        "checkedSources": [
+          "https://www.wipro.com/newsroom/press-releases/2026/bp-signs-strategic-partnership-with-wipro-to-build-best-in-class-finance-operations/"
+        ]
+      },
+      "lesson": {
+        "context": "November 2026: Wipro agreed to help run finance work for bp",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/wipro-announces-results-for-the-quarter-and-year-ended-march-31-2026-16-apr-2026.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/intimation-under-regulation-30-of-sebi-listing-obligations-and-disclosure-requirements-regulations-2015-outcome-of-board-meeting-15-oct-2026.pdf",
+        "crossCheck": "Both quarterly group after-tax profits matched the company’s exchange filing."
+      }
+    },
+    {
+      "id": "yes-bank",
+      "ticker": "YESBANK",
+      "status": "lesson-updated",
+      "filingSearch": {
+        "from": "2026-11-22",
+        "through": "2026-12-14",
+        "finding": "Explained the unresolved consequences of the judgment on bonds cancelled in 2020. The December postponement is supported by court reporting; the bank’s October filing supports the basis of the dispute.",
+        "checkedSources": [
+          "https://nsearchives.nseindia.com/corporate/YESBANK_30102026212559_YBL_Stock_Exchange_Intimation_ATI_Judgement_30102026_Signed.pdf",
+          "https://www.moneycontrol.com/news/business/supreme-court-defers-hearing-of-yes-bank-at-1-bonds-case-to-january-2027-14099314.html",
+          "https://nsearchives.nseindia.com/corporate/YESBANK_13112026205543_YBL_StockExchangeDisclosure_Nov132026_Signed.pdf"
+        ]
+      },
+      "lesson": {
+        "context": "December 2026: a court case over bonds remained open",
+        "fullClaimReview": "pending"
+      },
+      "annual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://nsearchives.nseindia.com/corporate/YESBANK_18042026135748_YBL_SE_Intimation_Outcome_BM_signed.pdf",
+        "sourceAccess": "original link not accessible in web reader",
+        "crossCheck": "Original evidence and period retained; numerical check pending."
+      },
+      "quarter": {
+        "periodEnd": "2026-09-30",
+        "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_BANKING_202173_17102026211928_iXBRL_WEB.html",
+        "crossCheck": "Current-quarter after-tax profit matched the integrated filing."
+      }
+    }
+  ]
+}

@@ -39,6 +39,11 @@ test('a quarterly card appears after the business lesson and before separately l
   const pending = context.companyQuarterly.render({ id: 'company-without-a-reviewed-filing' }, String);
   assert.match(pending, /Quarter ended .+ · Awaiting review in Company Notebook/);
   assert.doesNotMatch(pending, /<table/);
+  const concord = context.COMPANIES.find(company => company.id === 'concord-control-systems');
+  const halfYear = context.companyQuarterly.render(concord, String);
+  assert.match(halfYear, /six months to 30 September 2026/);
+  assert.doesNotMatch(halfYear, /Awaiting review|Quarter ended/);
+  assert.equal(reviewQueue([concord], {}, record.periodEnd)[0].status, 'half-year results');
 });
 
 test('the review queue tracks the requested quarter by company without marking unseen filings verified', () => {

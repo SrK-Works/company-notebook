@@ -2,7 +2,7 @@
   "periodEnd": "2026-09-30",
   "comparisonEnd": "2025-09-30",
   "filedOn": "2026-10-31",
-  "checkedOn": "2026-11-18",
+  "checkedOn": "2026-12-14",
   "basis": "Consolidated",
   "coverage": "Whole group",
   "assurance": "Audited",
@@ -26,6 +26,11 @@
       "label": "Signed audited September-quarter results filed with NSE",
       "url": "https://www.cdslindia.com/downloads/InvestorRels/CorporateGovernance/OutcomeBM31102026_Signed.pdf",
       "location": "PDF pages 10–11, September quarter columns, rows 1(a) and 7 and segment note 2. Profit is before splitting the group total by ownership."
+    },
+    {
+      "label": "Company-filed newspaper extract of audited results",
+      "url": "https://www.cdslindia.com/downloads/IPO/Newspaper_31102026_Final_Signed.pdf#page=3",
+      "location": "PDF page 3, first and third consolidated quarter columns, rows 1 and 5."
     }
   ]
 }

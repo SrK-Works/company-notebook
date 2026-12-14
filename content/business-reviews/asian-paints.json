@@ -1,12 +1,12 @@
 {
   "id": "asian-paints",
-  "reviewedOn": "2026-11-23",
+  "reviewedOn": "2026-12-14",
   "scopeHash": "d0735fc9cacb67c955f2d9c7e81cca34e64d123e4f49d58f9f4006cd958fc6bc",
   "checkedSources": {
     "businessDirectory": "https://www.asianpaints.com/content/annualreport/annual-report-25-26.html",
     "groupStructure": "https://nsearchives.nseindia.com/annual_reports/AR_29385_ASIANPAINT_2025_2026_A_26278926_12062026160918.pdf"
   },
-  "scopeNotes": "Added concise secondary business group and searchable product names. Kept the core paint/home-decor opening concise. No financial amounts added or changed. Business family coverage, not exhaustive SKU/overseas subsidiary review. The previous PDF retrieval limit is now cleared.",
+  "scopeNotes": "Added concise secondary business group and searchable product names. Kept the core paint/home-decor opening concise. No financial amounts added or changed. Business family coverage, not exhaustive SKU/overseas subsidiary review. The previous PDF retrieval limit is now cleared. Nova merged into Harind effective 5 December 2026. This was a merger within the group.",
   "activities": [
     {
       "name": "Paints and surface preparation",
@@ -48,6 +48,14 @@
       "costs": "Materials, energy, staff and transport.",
       "boundary": "Controlled group business through AWCHL/AWI, with outside owners; not a newly invented paint brand or claim of wholly owned holding company.",
       "source": "https://www.asianpaints.com/content/annualreport/annual-report-25-26.html"
+    },
+    {
+      "name": "Surface protection materials through Harind",
+      "requiredTerms": [
+        "Harind",
+        "protect surfaces"
+      ],
+      "source": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_05122026191456_Intimation_of_effective_date_Harind_Nova.pdf"
     }
   ],
   "reviewKind": "business-scope"

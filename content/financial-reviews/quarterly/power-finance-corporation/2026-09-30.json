@@ -2,7 +2,7 @@
   "periodEnd": "2026-09-30",
   "comparisonEnd": "2025-09-30",
   "filedOn": "2026-11-04",
-  "checkedOn": "2026-11-18",
+  "checkedOn": "2026-12-14",
   "basis": "Consolidated",
   "assurance": "Unaudited",
   "coverage": "Whole group",
@@ -23,9 +23,9 @@
   "watch": "Compare the interest PFC earns with the interest it pays on the money it borrows.",
   "sources": [
     {
-      "label": "Quarterly results filing",
-      "url": "https://nsearchives.nseindia.com/corporate/PFC2023_04112026165511_Intimation04112026signedoutcome.pdf",
-      "location": "Unaudited consolidated financial results, September 2026 and September 2025 quarter columns, rows III and XII. Row I breaks down interest and other operating income."
+      "label": "Board results filed with NSE",
+      "url": "https://nsearchives.nseindia.com/content/debt/WDM/PFC1_04112026153340_FinalQ2result.pdf",
+      "location": "Statement of Un-Audited Consolidated Financial Results for the Quarter and Half Year ended 30.09.2026, September 2026 and September 2025 quarter columns, row III total income and row XII total profit after tax."
     }
   ]
 }

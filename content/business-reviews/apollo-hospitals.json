@@ -1,0 +1,48 @@
+{
+  "id": "apollo-hospitals",
+  "reviewKind": "business-scope",
+  "reviewedOn": "2026-12-14",
+  "scopeHash": "dd04c5c322c8a123ab1cc7a4ca03ebf986a39ffd4fcd3f380870cf40aec097a0",
+  "checkedSources": {
+    "businessDirectory": "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_01082026125623_SE_AR_25-26.pdf",
+    "groupStructure": "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_01082026125623_SE_AR_25-26.pdf"
+  },
+  "activities": [
+    {
+      "name": "Hospitals and specialist care",
+      "source": "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_01082026125623_SE_AR_25-26.pdf",
+      "requiredTerms": [
+        "hospitals",
+        "cancer"
+      ]
+    },
+    {
+      "name": "Pharmacy sales and digital care",
+      "source": "https://www.apollohospitals.com/investor-relations/composite-scheme-of-arrangement",
+      "requiredTerms": [
+        "Apollo 24|7",
+        "medicine orders"
+      ]
+    },
+    {
+      "name": "Retail clinics and check-ups",
+      "source": "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_01082026125623_SE_AR_25-26.pdf",
+      "requiredTerms": [
+        "Apollo Sugar",
+        "Health checks",
+        "Apollo Spectra",
+        "Apollo Dental",
+        "Apollo Dialysis Clinics"
+      ]
+    },
+    {
+      "name": "Diagnostic tests",
+      "source": "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_01082026125623_SE_AR_25-26.pdf",
+      "requiredTerms": [
+        "blood tests",
+        "diagnostic centres"
+      ]
+    }
+  ],
+  "scopeNotes": "The November filing confirms the Cradle and Fertility disposal; the retained stake is a minority holding in Cloudnine. The Apollo Healthtech scheme remains pending in the documents reviewed. Group activities were checked against the FY26 report and subsequent disclosures; network counts describe their stated reference dates."
+}

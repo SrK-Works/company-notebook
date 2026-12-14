@@ -1,0 +1,31 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-10-27",
+  "checkedOn": "2026-12-14",
+  "basis": "Standalone",
+  "assurance": "Unaudited",
+  "coverage": "Home First Finance Company India",
+  "sourceUnit": "million",
+  "metrics": [
+    {
+      "label": "Total income",
+      "current": 5670.42,
+      "previous": 4790.47
+    },
+    {
+      "label": "Profit after tax",
+      "current": 1701.92,
+      "previous": 1318.47
+    }
+  ],
+  "change": "Interest and fee income rose, and the lender earned more profit after tax. It also spent more on interest and other borrowing costs.",
+  "watch": "Track overdue home loan payments and the amounts Home First sets aside for loans it may be unable to collect.",
+  "sources": [
+    {
+      "label": "Home First’s exchange filing",
+      "url": "https://homefirstindia.com/files/HomeFirstQ2FY27Financials.pdf",
+      "location": "PDF page 5, reviewed September quarter columns, rows III and VII and the interest income, fees and finance costs lines. Note 9 explains reporting scope."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "gail",
+  "reviewedOn": "2026-12-14",
+  "reviewKind": "business-scope",
+  "scopeHash": "26f6540ba68f046f911b725e0a479389bea485e19724a3c6a122858102bb0ed8",
+  "checkedSources": {
+    "businessDirectory": "https://www.gailonline.com/About.html",
+    "groupStructure": "https://www.gailonline.com/pdf/InvestorsZone/financial_results/OutcomeReults_Signed_210526.pdf"
+  },
+  "scopeNotes": "Compared GAIL’s business and group directories, the signed annual group list, the September quarter management call and the Mangalore plant announcement. The current company directory presents some affiliates alongside subsidiaries. The audited March 2026 list classifies Brahmaputra Cracker and Polymer as an associate, meaning a company GAIL partly owns and can influence. GAIL sells its products without combining all of its sales into the parent’s. The Mangalore filing confirms commissioning, without dates or volumes for routine commercial sales. Planned Usar production and newer biogas projects are not counted as operating. Internal treasury and minor investments were not treated as external products.",
+  "activities": [
+    {
+      "name": "Regulated gas pipe network",
+      "requiredTerms": [
+        "Gas pipelines",
+        "fee"
+      ],
+      "payment": "Gas shippers pay to move gas through the network.",
+      "source": "https://www.gailonline.com/About.html"
+    },
+    {
+      "name": "Gas buying and resale",
+      "requiredTerms": [
+        "fertiliser",
+        "sells natural gas"
+      ],
+      "payment": "Factories, power companies and city gas networks pay for gas.",
+      "source": "https://www.gailonline.com/About.html"
+    },
+    {
+      "name": "City gas distribution",
+      "requiredTerms": [
+        "City gas",
+        "CNG"
+      ],
+      "payment": "Households and drivers pay the city supplier for gas.",
+      "source": "https://www.gailonline.com/Our%20Alliances.html"
+    },
+    {
+      "name": "Gas processing and cooking gas pipes",
+      "requiredTerms": [
+        "Cooking gas",
+        "LPG pipelines"
+      ],
+      "payment": "Oil marketing companies buy cooking gas and pay for pipe transport as applicable.",
+      "source": "https://www.gailonline.com/About.html"
+    },
+    {
+      "name": "Liquid gas imports and terminals",
+      "requiredTerms": [
+        "Dabhol terminal",
+        "shippers can pay"
+      ],
+      "payment": "Customers buy imported gas. Shippers can pay for terminal handling and turning liquid gas back into gas.",
+      "source": "https://www.gailonline.com/Our%20Alliances.html"
+    },
+    {
+      "name": "Plastic granules",
+      "requiredTerms": [
+        "Polyethylene",
+        "G Pro polypropylene"
+      ],
+      "payment": "Factories buy granules to make pipes, bags and other goods.",
+      "source": "https://www.gailonline.com/PetroChemical.html"
+    },
+    {
+      "name": "Polyester ingredient from Mangalore",
+      "requiredTerms": [
+        "G-Tex",
+        "purified terephthalic acid",
+        "Mangalore"
+      ],
+      "payment": "Polyester and packaging manufacturers buy the ingredient. The new plant’s routine sales have not been confirmed.",
+      "source": "https://www.gailonline.com/PressRelease_05112026.html"
+    },
+    {
+      "name": "Gas extraction and smaller energy activities",
+      "requiredTerms": [
+        "stakes in projects that produce gas",
+        "wind and solar",
+        "compressed biogas"
+      ],
+      "payment": "Buyers pay for extracted gas, generated electricity or processed fuel where commercially operating.",
+      "source": "https://gailebank.gail.co.in/InvestorsZone/GAIL-Earnings-Call-Q2-FY27.pdf"
+    }
+  ]
+}

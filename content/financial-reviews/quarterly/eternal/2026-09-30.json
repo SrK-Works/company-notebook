@@ -1,31 +1,36 @@
 {
   "periodEnd": "2026-09-30",
   "comparisonEnd": "2025-09-30",
-  "filedOn": "2026-10-23",
-  "checkedOn": "2026-11-18",
+  "filedOn": "2026-10-21",
+  "checkedOn": "2026-12-14",
   "basis": "Consolidated",
   "assurance": "Unaudited",
   "coverage": "Whole group",
   "sourceUnit": "crore",
   "metrics": [
     {
-      "label": "Total income from operations",
-      "current": 12873.86,
-      "previous": 10892.78
+      "label": "Revenue from operations",
+      "current": 24138,
+      "previous": 13590
     },
     {
       "label": "Profit after tax",
-      "current": 897.75,
-      "previous": 807.92
+      "current": 125,
+      "previous": 65
     }
   ],
-  "change": "Eternal recorded more income from operations and higher profit. This quarter’s reported profit also included a larger unusual gain than the same quarter last year.",
-  "watch": "Compare what the food-delivery and quick-commerce businesses earn before one-off items.",
+  "change": "Revenue and profit rose. Blinkit’s sales include more goods it buys and sells itself, so its sales can rise partly because it records the full price of an item instead of a fee.",
+  "watch": "Compare the value of orders placed through Blinkit and the amount left after paying for the goods, delivery and store costs.",
   "sources": [
     {
-      "label": "Company quarterly results filing",
-      "url": "https://nsearchives.nseindia.com/corporate/ekta_maheshwari_23102026144851_IEPFNewspaperOct26.pdf",
-      "location": "Company’s consolidated newspaper extract, rows 1, 3–5, September quarter columns. Consolidated income from operations and profit after tax are as presented."
+      "label": "Eternal’s consolidated NSE financial filing",
+      "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_202852_21102026184843_iXBRL_WEB.html",
+      "location": "Consolidated financial results current quarter rows 1 and 16 in lakh; divide by 100 for crore. The company’s explanatory text gives comparative revenue; the signed statement in the shareholders’ letter gives profit for both quarters."
+    },
+    {
+      "label": "Eternal’s September-quarter shareholders’ letter and results",
+      "url": "https://www.eternal.com/blog/q2fy27/",
+      "location": "Consolidated unaudited financial statements, September 2026 and September 2025 quarter columns. Revenue from operations and profit for the period in crore."
     }
   ]
 }

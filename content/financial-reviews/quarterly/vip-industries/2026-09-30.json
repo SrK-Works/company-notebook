@@ -1,0 +1,31 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
+  "basis": "Consolidated",
+  "assurance": "Unaudited",
+  "coverage": "Whole group",
+  "sourceUnit": "crore",
+  "metrics": [
+    {
+      "label": "Revenue from operations",
+      "current": 468.12,
+      "previous": 406.34
+    },
+    {
+      "label": "Loss after tax",
+      "current": -30.52,
+      "previous": -143.14
+    }
+  ],
+  "change": "Luggage and bag revenue rose and the loss narrowed. The quarter also benefited from a one-off gain on selling assets outside the main business.",
+  "watch": "Compare the loss before any one-off gains with luggage sales and costs to see whether the core business is recovering.",
+  "sources": [
+    {
+      "label": "VIP Industries’ unaudited results",
+      "url": "https://vipindustries.co.in/storage/investor-presentations/November2026/Quarter%202%2C%20FY-2026-27.pdf",
+      "location": "PDF page 4, consolidated September quarter columns, rows 1(a) and 7. Notes 5 and 9 explain the asset-sale gain."
+    }
+  ]
+}

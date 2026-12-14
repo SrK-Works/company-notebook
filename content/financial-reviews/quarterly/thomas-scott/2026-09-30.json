@@ -1,0 +1,31 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
+  "basis": "Standalone",
+  "assurance": "Unaudited",
+  "coverage": "Thomas Scott (India)",
+  "sourceUnit": "lakh",
+  "metrics": [
+    {
+      "label": "Revenue from operations",
+      "current": 7892.11,
+      "previous": 5693.31
+    },
+    {
+      "label": "Profit after tax",
+      "current": 628.51,
+      "previous": 471.55
+    }
+  ],
+  "change": "Revenue and profit rose. The company also paid more in finance costs, so it is worth checking how much cash is needed to keep more stock on hand.",
+  "watch": "Check inventory and interest costs as sales grow, and see whether operating cash rises alongside profit.",
+  "sources": [
+    {
+      "label": "Thomas Scott’s NSE results filing",
+      "url": "https://nsearchives.nseindia.com/corporate/THOMASCOTT_12112026202106_IntimationOutcomeofBMTSIL12112026signed.pdf",
+      "location": "PDF page 4, standalone September quarter columns, rows I, IV and IX."
+    }
+  ]
+}

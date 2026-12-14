@@ -12,13 +12,17 @@
     "tag": "Pencils, art supplies and school kits",
     "sources": [],
     "productSource": "https://domsindia.com/all-categorys/",
-    "checked": "18 November 2026",
-    "reviewed": "18 November 2026",
+    "checked": "14 December 2026",
+    "reviewed": "14 December 2026",
     "aliases": [
       "DOMS Industries",
       "DOMS pencils",
       "DOMS stationery",
-      "Wowper"
+      "Wowper",
+      "Reynolds",
+      "Skido",
+      "Super Treads",
+      "Amariz"
     ],
     "products": [
       [
@@ -48,6 +52,22 @@
       [
         "Wowper baby diapers",
         "Baby-care products through subsidiary Uniclan Healthcare."
+      ],
+      [
+        "Reynolds pens, markers and highlighters",
+        "Writing and marking products from the stationery business assets acquired in July 2026."
+      ],
+      [
+        "School backpacks",
+        "Skido makes bags that children use to carry school supplies."
+      ],
+      [
+        "Pencil boxes",
+        "Cases keep pencils, pens and other small school supplies together."
+      ],
+      [
+        "Amariz art materials and craft kits",
+        "Materials and sets for drawing, painting and craft work."
       ]
     ]
   },
