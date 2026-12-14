@@ -1,0 +1,78 @@
+{
+  "id": "kfin-technologies",
+  "reviewKind": "business-scope",
+  "reviewedOn": "2026-12-14",
+  "scopeHash": "be55474ba4dc944e366d1239bdfaaea1424b91079f4bb59d79344027636ca20e",
+  "checkedSources": {
+    "businessDirectory": "https://www.kfintech.com/products/",
+    "groupStructure": "https://investor.kfintech.com/subsidiaries/"
+  },
+  "activities": [
+    {
+      "name": "Domestic mutual fund recordkeeping",
+      "source": "https://www.kfintech.com/products/",
+      "requiredTerms": [
+        "KFinKart",
+        "Mutual fund orders",
+        "fund managers"
+      ]
+    },
+    {
+      "name": "Share registry and share offer administration",
+      "source": "https://www.kfintech.com/products/",
+      "requiredTerms": [
+        "shareholder records",
+        "share offers"
+      ]
+    },
+    {
+      "name": "International fund administration and accounting",
+      "source": "https://investor.kfintech.com/subsidiaries/",
+      "requiredTerms": [
+        "Ascent Fund Services",
+        "fund’s accounts"
+      ]
+    },
+    {
+      "name": "Pension, private funds and wealth servicing",
+      "source": "https://nsearchives.nseindia.com/corporate/KFINTECHNSE_11122026202100_Intimation.pdf",
+      "requiredTerms": [
+        "retirement contributions",
+        "wealth managers"
+      ]
+    },
+    {
+      "name": "Fund valuation software",
+      "source": "https://kfintech.com/hexagram/",
+      "requiredTerms": [
+        "Hexagram mPower",
+        "value investments"
+      ]
+    },
+    {
+      "name": "Software design and development",
+      "source": "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_09122026165946_Intimation.pdf",
+      "requiredTerms": [
+        "WebileApps",
+        "designs and builds software"
+      ]
+    },
+    {
+      "name": "Compliance and shareholder communications tools",
+      "source": "https://www.kfintech.com/products/",
+      "requiredTerms": [
+        "InPro",
+        "AEGIX"
+      ]
+    },
+    {
+      "name": "Mutual fund self-service joint venture",
+      "source": "https://investor.kfintech.com/annual-reports/",
+      "requiredTerms": [
+        "MFCentral",
+        "jointly owned company"
+      ]
+    }
+  ],
+  "scopeNotes": "Compared the official directory, subsidiary register, FY 2025–26 annual-report group notes and current filings. Ascent is majority-controlled. MFCentral is jointly owned with CAMS. Fintech Products and Solutions was a former associate sold in July 2024. The November penalty relates to past registry work. The December merger and KFin’s own share register move are conditional. The catalogues list representative products. The Thai licence and planned Philippines company do not establish new revenue; product-level fees and profit were not verified."
+}

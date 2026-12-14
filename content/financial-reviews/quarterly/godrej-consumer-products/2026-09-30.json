@@ -2,7 +2,7 @@
   "periodEnd": "2026-09-30",
   "comparisonEnd": "2025-09-30",
   "filedOn": "2026-10-29",
-  "checkedOn": "2026-11-18",
+  "checkedOn": "2026-12-14",
   "basis": "Consolidated",
   "assurance": "Unaudited",
   "coverage": "Whole group",
@@ -10,18 +10,23 @@
   "metrics": [
     {
       "label": "Total income",
-      "current": 4464,
-      "previous": 3771
+      "current": 4463.63,
+      "previous": 3771.04
     },
     {
       "label": "Profit after tax",
-      "current": 523,
-      "previous": 459
+      "current": 522.92,
+      "previous": 459.34
     }
   ],
   "change": "Income and profit rose, with the company reporting more products sold. Sales also grew when exchange-rate movements were set aside.",
   "watch": "See whether households keep buying more soaps and insect repellents if ingredients get more expensive.",
   "sources": [
+    {
+      "label": "Company’s signed consolidated September statement",
+      "url": "https://nsearchives.nseindia.com/corporate/GODREJCP_29102026154707_SE_Outcome_of_BM.pdf#page=3",
+      "location": "Unaudited consolidated results, September 2026 and September 2025 quarters, rows 3 and 9; figures in crore."
+    },
     {
       "label": "NSE-filed Godrej group performance update",
       "url": "https://nsearchives.nseindia.com/corporate/Anupama_13112026162741_BSENSEPERFORMANCEUPDATE13112026.pdf",

@@ -38,13 +38,58 @@
       [
         "Overseas fund administration",
         "Help funds keep books and produce reports through businesses including Ascent."
+      ],
+      [
+        "Hexagram mPower",
+        "Help fund managers and insurers value investments and check rules."
+      ],
+      [
+        "WebileApps software development",
+        "Design and build software for clients."
+      ],
+      [
+        "InPro",
+        "Help portfolio managers screen for suspicious activity."
+      ],
+      [
+        "AEGIX",
+        "Help listed companies track their shareholders and organise communication with investors."
+      ],
+      [
+        "MFCentral",
+        "Jointly run with CAMS so investors can check their mutual fund holdings and submit supported requests."
+      ],
+      [
+        "Wealth account administration",
+        "Help wealth managers record client transactions and prepare reports."
       ]
     ],
-    "sources": [],
-    "productSource": "https://www.kfintech.com/about-us/",
+    "sources": [
+      [
+        "KFin company overview",
+        "https://www.kfintech.com/about-us/"
+      ],
+      [
+        "KFinKart app listing",
+        "https://play.google.com/store/apps/details?hl=en&id=com.karvy"
+      ],
+      [
+        "Official pension service",
+        "https://nps.kfintech.com/"
+      ],
+      [
+        "MFCentral joint service",
+        "https://www.amfiindia.com/online-center/download-cas"
+      ],
+      [
+        "Company announcement archive including Ascent",
+        "https://investor.kfintech.com/press-releases/"
+      ]
+    ],
+    "productSource": "https://www.kfintech.com/products/",
     "productNote": "The app image was published by the company. The other cards illustrate the steps in each service.",
-    "checked": "18 Nov 2026",
-    "reviewed": "18 November 2026",
+    "checked": "14 Dec 2026",
+    "reviewed": "14 December 2026",
     "aliases": [
       "KFintech",
       "KFinKart",

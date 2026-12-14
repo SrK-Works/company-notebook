@@ -42,18 +42,30 @@
       [
         "Shopping videos",
         "Watch a creator demonstrate something a seller offers"
+      ],
+      [
+        "Kirana Club and Retail Pulse Labs",
+        "Help small grocery shops connect with brands and distributors."
+      ],
+      [
+        "Meesho Payments",
+        "Help lending firms arrange loans and serve borrowers."
       ]
     ],
     "sources": [
       [
         "NSE equity listing",
         "https://www.nseindia.com/get-quotes/equity?symbol=MEESHO"
+      ],
+      [
+        "25 November filing on incorporation of Meesho Finance",
+        "https://nsearchives.nseindia.com/corporate/MEESHO_25112026230432_ML_Reg_30_MFPLV2.pdf"
       ]
     ],
     "productSource": "https://investor.meesho.com/",
     "productNote": "Items shown in the shopping app are examples from independent sellers. The gallery includes company photographs, app views and labelled explanations of the services.",
-    "checked": "18 Nov 2026",
-    "reviewed": "18 November 2026",
+    "checked": "14 Dec 2026",
+    "reviewed": "14 December 2026",
     "aliases": [
       "Meesho",
       "Valmo",

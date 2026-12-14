@@ -1,0 +1,31 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-10-09",
+  "checkedOn": "2026-12-14",
+  "basis": "Consolidated",
+  "assurance": "Unaudited",
+  "coverage": "Whole group",
+  "sourceUnit": "crore",
+  "metrics": [
+    {
+      "label": "Total income",
+      "current": 2624.84,
+      "previous": 1542.77
+    },
+    {
+      "label": "Profit after tax",
+      "current": 374.85,
+      "previous": 74.2
+    }
+  ],
+  "change": "The lender earned more interest and fees and kept more profit after tax. Funding costs and the amount set aside for possible loan losses also increased.",
+  "watch": "Check whether borrowers keep up with repayments as the loan book grows, alongside how much Poonawalla pays to fund the loans.",
+  "sources": [
+    {
+      "label": "Poonawalla’s NSE results filing",
+      "url": "https://nsearchives.nseindia.com/content/debt/WDM/POONAWALLA_09102026163739_PFLoutcomeofBM09102026s.pdf",
+      "location": "PDF page 7, consolidated September quarter columns, sections 1, 2 and 5."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "summary": "Thomas Scott (India) designs, makes and sells clothes such as shirts, jeans and trousers. Shoppers buy through online marketplaces, the brand site and stores.",
   "description": "A Thomas Scott shirt starts with a choice of fabric, fit and sizes. The company arranges production, holds stock, then sells through its own brand and channels such as online marketplaces. It also works with licensed brands and sells some apparel to businesses.",
-  "money": "The company collects sales income when apparel and accessories are sold under the order terms. Fabric, finished products bought from suppliers, wages, shipping, marketplace charges and promotion use up some of it. Returns can reverse a sale and add handling costs, while unsold sizes can tie up cash.",
+  "money": "The company earns revenue by delivering clothes and accessories under the terms of the sale. Buyers or marketplaces may pay later. Fabric, bought-in garments, wages, shipping, selling fees and promotion all cost money. A return can reverse a sale, and unsold sizes can tie up cash.",
   "customers": "Shoppers pay for clothes and accessories. A marketplace can pass the payment through to the company after deducting selling charges, and a business customer can pay for a bulk supply order.",
   "drivers": "Watch whether products sell at planned prices, how often orders are returned, and how much money stays tied up in cloth, finished clothes and unpaid bills.",
   "quick": [
@@ -35,13 +35,13 @@
     },
     {
       "title": "Other brands and accessories",
-      "examples": "Partner-brand clothing, including Buda Jeans Co., Nautica and FCUK, alongside accessories.",
-      "explanation": "Thomas Scott designs, sources, makes and distributes clothing for licensed brands sold through e-commerce partners. Working on these ranges does not mean it owns the global brands."
+      "examples": "Clothing for partner brands such as Buda Jeans Co., Nautica, Aeropostale and FCUK.",
+      "explanation": "Thomas Scott designs, sources, makes and distributes these clothes through online retail partners under arrangements that allow it to work with those brands."
     },
     {
-      "title": "Orders from businesses",
-      "examples": "Apparel supply orders from business buyers.",
-      "explanation": "Instead of waiting for one shopper at a time, the company can supply ordered garments to another business."
+      "title": "Contract manufacturing for businesses",
+      "examples": "Factories cut and sew clothes that other businesses order in bulk.",
+      "explanation": "Business customers pay Thomas Scott for garments it makes to their requirements. It earns from the order rather than from each purchase in the buyer’s shop."
     }
   ],
   "basics": [
@@ -80,11 +80,15 @@
     },
     {
       "title": "The reported sales mix favours consumer orders",
-      "text": "The November presentation separates sales to shoppers from sales to businesses. Small online orders have different packing and return needs from bulk orders."
+      "text": "The November presentation separates sales to shoppers from sales to businesses. Small online orders need individual packing and may generate returns, while a bulk order can fill a whole production run."
     },
     {
       "title": "More sizes create more stock choices",
       "text": "Offering a wider set of sizes gives shoppers more options. It also means the company has to predict demand for each size rather than just the total number of shirts."
+    },
+    {
+      "title": "Software supports the clothing business",
+      "text": "Thomas Scott is testing software that spots clothing trends and helps prepare online product listings. The company described a pilot for its own teams."
     }
   ],
   "watch": [
@@ -161,8 +165,8 @@
     }
   ],
   "context": [
-    "November 2026 investor presentation",
-    "The company showed its own brand, licensed brands and channels together, and separated consumer sales from business sales for the September half year."
+    "8 December 2026: shareholders asked to vote on a funding plan",
+    "The company proposes to sell shares and warrants to selected investors. A warrant gives the buyer the right to buy shares later. The filing lists plans for stock, factories, storage and shops, with a shareholder vote scheduled for 30 December."
   ],
   "sources": [
     [
@@ -184,6 +188,18 @@
     [
       "NSE filed audited annual results",
       "https://nsearchives.nseindia.com/corporate/THOMASCOTT_30052026172850_Outcome_of_BM_30052026_Final_Intimation_signed.pdf"
+    ],
+    [
+      "September company results",
+      "https://nsearchives.nseindia.com/corporate/THOMASCOTT_12112026202106_IntimationOutcomeofBMTSIL12112026signed.pdf"
+    ],
+    [
+      "5 December board decision",
+      "https://nsearchives.nseindia.com/corporate/THOMASCOTT_05122026192211_outcome_of_board_meeting__1.pdf"
+    ],
+    [
+      "8 December shareholder meeting notice",
+      "https://nsearchives.nseindia.in/corporate/THOMASCOTT_08122026175415_Notice_of_EGM_BSE_NSE_1.pdf"
     ]
   ],
   "financialNotes": [
@@ -192,6 +208,6 @@
       "text": "The audited results show whole company sales and profit. The channel sales mix is a separate disclosure and does not give profit by brand or sales channel."
     }
   ],
-  "checked": "22 November 2026",
+  "checked": "14 December 2026",
   "financialCue": "Compare the annual sales and profit totals. The filing shows the year’s unusual items before the reported profit after tax."
 }

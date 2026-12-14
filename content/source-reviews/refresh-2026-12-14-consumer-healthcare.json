@@ -1,0 +1,874 @@
+{
+  "reviewedOn": "2026-12-14",
+  "windowStart": "2026-11-22",
+  "scope": "Healthcare, homes and mobility companies not assigned to the industrial review, consumer and retail, everyday essentials, and KFin Technologies.",
+  "companyCount": 41,
+  "method": "Company-specific exchange and business-news searches, follow-up in issuer or exchange disclosures for material changes, opening checks on the recorded source links and review of available annual and September-quarter records. The quarter queue is recorded separately. Drafting and filing updates use primary sources.",
+  "limits": "A retrieved source indicates browser access. It does not establish that every figure or every earlier company claim was independently checked. Access-limited sources, unresolved operating changes and proposals are not treated as confirmation. The screen is based on indexed announcements and issuer pages, and is not a complete feed export.",
+  "companies": [
+    {
+      "id": "apollo-hospitals",
+      "ticker": "APOLLOHOSP",
+      "observation": "Completed Cradle and Fertility disposal; separately proposed Healthtech reorganisation remains subject to approval.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_04112026181106_SE_Communication_04112026_s.pdf#page=3",
+        "https://www.apollohospitals.com/investor-relations/composite-scheme-of-arrangement"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3fa98f13-d39f-4e4b-beb3-6b4b565d134d.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_04112026174756_SE_Communication_04112026_s.pdf",
+        "retrieval": "access limited"
+      },
+      "operatingReference": {
+        "source": "https://bseindia.com/xml-data/corpfiling/AttachLive/df740957-5277-4434-9808-189da93447aa.pdf",
+        "retrieval": "access limited"
+      },
+      "followUp": "The exchange asked for a September results clarification on 9 December. The signed November filing and October scope disclosures are available; check for the company’s response."
+    },
+    {
+      "id": "asian-paints",
+      "ticker": "ASIANPAINT",
+      "observation": "Harind absorbed Nova on 5 December, an internal group merger.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.in/corporate/ASIANPAINT_05122026191456_Intimation_of_effective_date_Harind_Nova.pdf#page=1"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/annual-reports/2025-2026/Consolidated-Financial-Statements.pdf",
+        "retrieval": "retrieved"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_29102026140936_OutcomeofBM29102026signed.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.asianpaints.com/content/annualreport/annual-report-25-26.html",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "avenue-supermarts",
+      "ticker": "DMART",
+      "observation": "Reviewed 3 December store-opening notice and context on inventory and cash.",
+      "disclosureSources": [
+        "https://dmartindia.com/investor-relationship"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://api.dmartindia.com/corporate/content/file/v1/2/jZtJ4gV9JIDY9CjsdXXbQxhE1777722483/Outcome%20of%20the%20Board%20Meeting%20held%20on%20May%202%2C%202026.pdf",
+        "retrieval": "retrieved"
+      },
+      "existingQuarter": {
+        "source": "https://api.dmartindia.com/corporate/content/file/v1/2/8fo19qw4DuRrXaSwTnILorFw1791626941/Outcome%20of%20the%20Board%20Meeting%20held%20on%20October%2010%2C%202026.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.dmartindia.com/about-us",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "britannia",
+      "ticker": "BRITANNIA",
+      "observation": "The December filing names a new share registrar effective 29 December. No operating change established by that notice.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/BRITANNIA1_07122026120115_Intimation_Signed.pdf#page=1"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://media.britannia.co.in/Britannia_Annual_Report_2025_26_High_Resolution_c738982760.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/BRITANNIA1_05112026182929_Outcome_of_the_Board_Meeting.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.britannia.co.in/about-us",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "cipla",
+      "ticker": "CIPLA",
+      "observation": "US regulator approval and November launch for generic Flovent in two strengths.",
+      "disclosureSources": [
+        "https://www.cipla.com/sites/default/files/Flovent-HFA-release_FINAL.pdf#page=1"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://cipla.com/sites/default/files/SignedFinancialResults13052026Signed.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://www.cipla.com/sites/default/files/Cipla_SE_20261027_FR_Signed.pdf",
+        "retrieval": "access limited"
+      },
+      "operatingReference": {
+        "source": "https://www.cipla.com/sites/default/files/Cipla-Annual-Report-FY2025-26.pdf",
+        "retrieval": "access limited"
+      }
+    },
+    {
+      "id": "cupid",
+      "ticker": "CUPID",
+      "observation": "Additional Style Baazar warrant conversion. The retailer is described as an investment.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/CUPID_11122026170823_SE_Intimation_Press_Release_Baazar_Style_Warrants.pdf#page=2"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_158054_15052026184802_iXBRL_WEB.html",
+        "retrieval": "retrieved"
+      },
+      "existingQuarter": {
+        "source": null,
+        "retrieval": "no published record at start of pass"
+      },
+      "operatingReference": {
+        "source": "https://www.cupidlimited.com/",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "divis-laboratories",
+      "ticker": "DIVISLAB",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://www.divislabs.com/wp-content/uploads/2026/11/Outcome_BoardMeeting_07-11-2026_DivisLabs.pdf",
+        "retrieval": "access limited"
+      },
+      "operatingReference": {
+        "source": "https://divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "retrieval": "access limited"
+      }
+    },
+    {
+      "id": "dlf",
+      "ticker": "DLF",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://dlf.in/pdf-copporate/July_11_Annual_Report.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/DLF_17102026143218_Letter.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://dlf.in/pdf-copporate/July_11_Annual_Report.pdf",
+        "retrieval": "access limited"
+      },
+      "followUp": "December promoter reclassification appeared in announcement screening. The recorded entity held no shares according to the indexed disclosure; no claim about the latest project launch was added."
+    },
+    {
+      "id": "doms-industries",
+      "ticker": "DOMS",
+      "observation": "September tables and Reynolds assets, bags and Seven proposal reviewed with quarter records.",
+      "disclosureSources": [
+        "https://domsindia.com/pdf/Investor_Relations/Financial_Statements/Result_Release_Q2_FY2026.pdf"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://domsindia.com/pdf/Investor_Relations/Intimation_to_Sebi/Outcome_of_Board_Meeting_held_on_May_18%2C%202026.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": null,
+        "retrieval": "no published record at start of pass"
+      },
+      "operatingReference": {
+        "source": "https://domsindia.com/all-categorys/",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "dr-reddys",
+      "ticker": "DRREDDY",
+      "observation": "Two US biosimilars approved; separately confirmed short plant stoppage after a fire and operations resumed.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/DRREDDY_05122026090321_DRL_SE_intimation_Press_release_05122026_Signed.pdf#page=2",
+        "https://nsearchives.nseindia.com/corporate/DRREDDY_11122026221431_SE_intimation_Reg30_Market_Rumour_Verification_signed.pdf#page=1"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/DRREDDY_23102026184026_SE_Intimation_Outcome_23102026_Signed.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.drreddys.com/our-business",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "eternal",
+      "ticker": "ETERNAL",
+      "observation": "Mygate minority investment completed through AdOnMo share swap. Replaced wrong-company newspaper values with official consolidated quarter comparisons.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/ZOMATO_04122026120709_signedUpdateonAcquisitionandSale.pdf#page=1",
+        "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_202852_21102026184843_iXBRL_WEB.html"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://drive.google.com/file/d/1mz_hG7RPsvni3KAPKubphgQmuq0WiTS-/view",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/ekta_maheshwari_23102026144851_IEPFNewspaperOct26.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.eternal.com/",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "fredun-pharmaceuticals",
+      "ticker": "FREDUN",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3be196be-c2ec-415f-b849-4f8308943486.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/75e1837c-1508-4408-b066-cea4a312765b.pdf",
+        "retrieval": "access limited"
+      },
+      "operatingReference": {
+        "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2dcc16c8-0163-4b42-9e8e-ffe1e1b74c2e.pdf",
+        "retrieval": "access limited"
+      },
+      "followUp": "The board proposed applying to NSE. Recent BSE material was located, but exchange admission and a current NSE commencement circular remain to be confirmed before changing the listing label."
+    },
+    {
+      "id": "godrej-consumer-products",
+      "ticker": "GODREJCP",
+      "observation": "Reviewed December board decision on chief financial officer succession effective January 2027.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/GODREJCP_08122026184139_SE_Disclosure_signed.pdf#page=1"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://godrejcp.com/uploads/336612_Godrej_Consumer_AR_2025_26_Full_File_High2_1_67ee1af55b_bc5e619767.pdf",
+        "retrieval": "not confirmed"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/Anupama_13112026162741_BSENSEPERFORMANCEUPDATE13112026.pdf",
+        "retrieval": "not confirmed"
+      },
+      "operatingReference": {
+        "source": "https://www.godrejlatam.com/uploads/Our_Company_9d40e5b3b2.pdf",
+        "retrieval": "not confirmed"
+      }
+    },
+    {
+      "id": "hcg",
+      "ticker": "HCG",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.hcgoncology.com/uploads/ir/HCG%20Annual%20Report%20FY2026.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/HCG1_05112026200746_Outcome_Results_05_November_2026.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.hcgoncology.com/annual-reports/",
+        "retrieval": "retrieved"
+      },
+      "followUp": "A December patient-website launch was reported by trade publications. Direct dated company launch evidence remains to be located."
+    },
+    {
+      "id": "hindustan-unilever",
+      "ticker": "HINDUNILVR",
+      "observation": "Reviewed the company releases and exchange index; the ice cream business was already separated.",
+      "disclosureSources": [
+        "https://www.hul.co.in/investors/shareholder-information-and-contacts/stock-exchange-filings/2026-27/",
+        "https://assets.unileversolutions.com/v1/151343696.pdf#page=17"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.hul.co.in/files/annual-report-2025-26-single-page.pdf",
+        "retrieval": "not confirmed"
+      },
+      "existingQuarter": {
+        "source": "https://www.hul.co.in/files/hul-sq-26-results.pdf",
+        "retrieval": "not confirmed"
+      },
+      "operatingReference": {
+        "source": "https://www.hul.co.in/our-company/",
+        "retrieval": "not confirmed"
+      }
+    },
+    {
+      "id": "itc",
+      "ticker": "ITC",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/590b42ae-15c9-44cf-be69-e58053128a6b.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://itcportal.com/content/dam/itc-corporate/pdfs/financial-result/quarterly-results-2026-2027/september-2026/ITC-Financial-Result-Q2-FY2027-cfs.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://itcportal.com/about-itc/our-profile.html",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "laurus-labs",
+      "ticker": "LAURUSLABS",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.lauruslabs.com/images/pdfs/Annual_Report_2025-26.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://www.lauruslabs.com/Investors/PDF/Q2/Outcome29102026.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.lauruslabs.com/images/pdfs/Annual_Report_2025-26.pdf",
+        "retrieval": "access limited"
+      }
+    },
+    {
+      "id": "lg-electronics-india",
+      "ticker": "LGEINDIA",
+      "observation": "December release describes proposed automotive entry. The 16 December shareholder vote is pending as of the review.",
+      "disclosureSources": [
+        "https://www.lg.com/content/dam/lge/in/migration/lginvestorrelations/IRPdf/2026-2027/pr/07-12-2026.pdf"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_159882_21052026202108_iXBRL_WEB.html",
+        "retrieval": "retrieved"
+      },
+      "existingQuarter": {
+        "source": null,
+        "retrieval": "no published record at start of pass"
+      },
+      "operatingReference": {
+        "source": "https://www.lg.com/in/",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "marico",
+      "ticker": "MARICO",
+      "observation": "Marico increased its controlling stake in Plix. A further instalment remains conditional.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/marico_02112026153942_Outcome.pdf#page=19"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://bseindia.com/xml-data/corpfiling/AttachHis/4d48a9a7-e7ee-4677-a18b-78ae7b5b01c7.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/marico_02112026153942_Outcome.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://marico.com/india/brands",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "max-healthcare",
+      "ticker": "MAXHEALTH",
+      "observation": "New Bengaluru lease plan and Kanpur site approval; both are development projects.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/MAXHEALTH_01122026095954_BM_Outcome.pdf#page=4"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://max-website20-images.s3.ap-south-1.amazonaws.com/FY_2025_26_Integrated_Annual_Report_ab5f34d431.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://max-website20-images.s3.ap-south-1.amazonaws.com/SE_Intimation_Reg_30_LODR_Financial_Results_30_10_2026_57c853f0e0.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://max-website20-images.s3.ap-south-1.amazonaws.com/FY_2025_26_Integrated_Annual_Report_ab5f34d431.pdf",
+        "retrieval": "access limited"
+      }
+    },
+    {
+      "id": "meesho",
+      "ticker": "MEESHO",
+      "observation": "Confirmed completed Kirana Club and Retail Pulse Labs acquisition, Meesho Payments’ lending support activity, and incorporation of Meesho Finance before commercial work commenced.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.in/annual_reports/AR_31078_MEESHO_2025_2026_A_8578643_02092026133711.pdf#page=22",
+        "https://nsearchives.nseindia.com/corporate/MEESHO_07112026173212_MLBM_Intimation_under_reg_30_-_KC_acqusition__1_.pdf",
+        "https://nsearchives.nseindia.com/corporate/MEESHO_03112026072231_MLIntimtionRightissueallotment03Nov2026.pdf#page=2",
+        "https://nsearchives.nseindia.com/corporate/MEESHO_25112026230432_ML_Reg_30_MFPLV2.pdf"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://static-assets.meesho.com/investor-relations/manual-uploads/IntimationShareholdersresult0605.pdf",
+        "retrieval": "retrieved"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/MEESHO_28102026170916_Final_MLBMOutcome28102026_-_First_half.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://investor.meesho.com/investor-web/_next/docs/ipo/meesho_limited_prospectus.pdf",
+        "retrieval": "access limited"
+      },
+      "followUp": "Check the current scope of the grocery subsidiary’s consumer offering and any later lending authorisation and operating launch."
+    },
+    {
+      "id": "milky-mist",
+      "ticker": "MILKYMIST",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.bseindia.com/corporates/download/386960/IPO%20Open/RHPSigned_20260806221222.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/MILKYMIST_29102026162324_intimationofunauditedfinancialresults29102026.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://nsearchives.nseindia.com/corporate/MILKYMIST_29102026165402_intimationoninvestorpresentation29102026.pdf",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "nestle-india",
+      "ticker": "NESTLEIND",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://bseindia.com/xml-data/corpfiling/AttachHis/65cd4ca1-41a5-4526-b920-66b4133a4e5a.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://www.nestle.in/sites/g/files/pydnoa451/files/2026-10/BSENSEOutcomeResults15102026signed.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.nestle.in/about-us/at-a-glance",
+        "retrieval": "retrieved"
+      },
+      "followUp": "Current issuer release and analyst-meeting pages opened; the archived BSE annual attachment did not open through the browser research tool."
+    },
+    {
+      "id": "parag-milk-foods",
+      "ticker": "PARAGMILK",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://nsearchives.nseindia.com/corporate/PARAGMILK_07052026225545_Intimation.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/PARAGMILK_03112026224726_Intimation.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.paragmilkfoods.com/our-brands.php",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "park-medi-world",
+      "ticker": "PARKHOSPS",
+      "observation": "Mehar Hospital acquisition completed and hospital began operating as Park from 1 December.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/PARKMEDIWORLD2025_01122026092144_intimation01122026.pdf#page=3"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.parkhospital.in/public/uploads/financial-annual-report/Annual%20Report%202025-2026.pdf",
+        "retrieval": "retrieved"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/PARKMEDIWORLD2025_13112026111643_BoardMeetingOutcome13112026SD.pdf",
+        "retrieval": "access limited"
+      },
+      "operatingReference": {
+        "source": "https://www.parkhospital.in/index.php/investor-relations",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "pidilite-industries",
+      "ticker": "PIDILITIND",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://pidilite.com/content/dam/pidilitecorporatewebsite/financial/annual-reports/annual-report-2025-26.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://www.pidilite.com/content/dam/pidilitecorporatewebsite/listing-information/stock-exchange-announcements/intimation-and-updates/fy-2026-27/se-intimation-press-release-30th-september-2026.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://pidilite.com/content/dam/pidilitecorporatewebsite/financial/annual-reports/annual-report-2025-26.pdf",
+        "retrieval": "access limited"
+      }
+    },
+    {
+      "id": "pvr-inox",
+      "ticker": "PVRINOX",
+      "observation": "The four-screen Hyderabad cinema opened on 10 December.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/PVRINOXLTD_10122026132144_PVRINOXOpeningofscreens10122026.pdf#page=1"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/929df61f-e3eb-4697-9bc2-96520da3edec.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15562952-20ba-4b3d-b289-4173014ee0c8.pdf",
+        "retrieval": "access limited"
+      },
+      "operatingReference": {
+        "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/929df61f-e3eb-4697-9bc2-96520da3edec.pdf",
+        "retrieval": "access limited"
+      }
+    },
+    {
+      "id": "rainbow-childrens-medicare",
+      "ticker": "RAINBOW",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://d31scedd5hpubp.cloudfront.net/investor_files/Audited_Finanical_Results_-_Q4FY26.pdf",
+        "retrieval": "retrieved"
+      },
+      "existingQuarter": {
+        "source": "https://d31scedd5hpubp.cloudfront.net/investor_files/Unaudited_Financial_Results_%E2%80%93_Q2_FY2027.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.rainbowhospitals.in/",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "rentomojo",
+      "ticker": "RENTOMOJO",
+      "observation": "Reviewed current rental offerings and December employee share allotment filing. The allotment relates to capital and did not establish an operating change.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/RENTMOJO_11122026212407_RentomojoLimitedESOP2026Allotment.pdf#page=2"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2026/1788501645342.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/RENTMOJO_10112026224733_BMOUTCOME.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.rentomojo.com/bangalore",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "sai-silks-kalamandir",
+      "ticker": "KALAMANDIR",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://nsearchives.nseindia.com/annual_reports/AR_29862_KALAMANDIR_2025_2026_A_17305586_17072026175907.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": null,
+        "retrieval": "no published record at start of pass"
+      },
+      "operatingReference": {
+        "source": "https://sskl.co.in/brands/",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "sun-pharma",
+      "ticker": "SUNPHARMA",
+      "observation": "11 December completion of Organon acquisition, with added women’s health, biosimilars and established medicine families. Financial periods end before the deal closed.",
+      "disclosureSources": [
+        "https://sunpharma.com/wp-content/uploads/2026/12/Sun-Pharma-Press-Release-Organon-Closure-of-Acquisition-Dec-11-2026.pdf#page=1"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://sunpharma.com/wp-content/uploads/2026/05/BMOutcome22052026.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://sunpharma.com/wp-content/uploads/2026/10/BMOutcomeFinancialoct26signed.pdf",
+        "retrieval": "access limited"
+      },
+      "operatingReference": {
+        "source": "https://sunpharma.com/products/",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "swiggy",
+      "ticker": "SWIGGY",
+      "observation": "The company confirmed that it was scaling back Instamart in selected smaller cities. Lynks remains outside its controlled group.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/SWIGGY_09122026131829_Rumour_Verification_-_Stock_Exchange_Intimation_-_IM.pdf#page=1"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf",
+        "retrieval": "retrieved"
+      },
+      "existingQuarter": {
+        "source": "https://www.swiggy.com/corporate/wp-content/uploads/2026/10/SE_intimation_Financials_Signed.pdf",
+        "retrieval": "access limited"
+      },
+      "operatingReference": {
+        "source": "https://www.swiggy.com/corporate/our-business/",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "tata-consumer-products",
+      "ticker": "TATACONSUM",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/2026-11/OUTCOME-OF-BOARD-MEETING-HELD-ON-MAY-08-2026.pdf",
+        "retrieval": "retrieved"
+      },
+      "existingQuarter": {
+        "source": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/2026-10/Sebi%20Results_Sep2026_q2.pdf",
+        "retrieval": "access limited"
+      },
+      "operatingReference": {
+        "source": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/2026-06/INTEGRATED_ANNUAL_REPORT_F_Y_2025_26.pdf",
+        "retrieval": "access limited"
+      }
+    },
+    {
+      "id": "thomas-scott",
+      "ticker": "THOMASCOTT",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://nsearchives.nseindia.com/corporate/THOMASCOTT_30052026172850_Outcome_of_BM_30052026_Final_Intimation_signed.pdf",
+        "retrieval": "retrieved"
+      },
+      "existingQuarter": {
+        "source": null,
+        "retrieval": "no published record at start of pass"
+      },
+      "operatingReference": {
+        "source": "https://thomasscott.in/",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "titan-company",
+      "ticker": "TITAN",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.titancompany.in/sites/default/files/2026-05/Q4FY26%20-%20Financial%20results%20Uploaded_0.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://www.titancompany.in/sites/default/files/2026-11/SEoutcomeQ227.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.titancompany.in/our-brands",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "torrent-pharmaceuticals",
+      "ticker": "TORNTPHARM",
+      "observation": "Signed results confirm July effectiveness and legal dissolution of JB Pharma upon merger.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/TORNTPHARM_23102026192412_Results.pdf#page=9"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.torrentpharma.com/pdf/investors/AR-2025-26.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://www.torrentpharma.com/docs/Press_Release_ceca3763b1.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://www.torrentpharma.com/pdf/investors/AR-2025-26.pdf",
+        "retrieval": "access limited"
+      }
+    },
+    {
+      "id": "trent",
+      "ticker": "TRENT",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c3f6fa4a-3c51-453e-b634-3c3ef98f7361.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://docs.trent-tata.com/Results_Q2_FY27.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://docs.trent-tata.com/Press_Release_Q2_FY27.pdf",
+        "retrieval": "access limited"
+      }
+    },
+    {
+      "id": "varun-beverages",
+      "ticker": "VBL",
+      "observation": "Verified Twizza integration and the group’s own beverage brands, and distinguished a new drinks company exploring opportunities from operating sales.",
+      "disclosureSources": [
+        "https://www.varunbeverages.com/wp-content/uploads/2026/11/Transcript.pdf#page=3",
+        "https://nsearchives.nseindia.com/corporate/VBL_19122023162200_InvestorPresentation.pdf#page=7"
+      ],
+      "existingAnnual": {
+        "period": "Calendar year 2025 · year ended 31 December 2025",
+        "source": "https://varunbeverages.com/Annual-Report-FY-2025.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/VBL_30102026120438_PressRelease.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://varunbeverages.com/Annual-Report-FY-2025.pdf",
+        "retrieval": "access limited"
+      }
+    },
+    {
+      "id": "vip-industries",
+      "ticker": "VIPIND",
+      "observation": "December rights proposal and current Carlton brand restrictions checked alongside the quarter filing.",
+      "disclosureSources": [
+        "https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03122026164322_SEUpload.pdf#page=1"
+      ],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_15052026181508_SEuploadfinancialresult_signed.pdf",
+        "retrieval": "retrieved"
+      },
+      "existingQuarter": {
+        "source": null,
+        "retrieval": "no published record at start of pass"
+      },
+      "operatingReference": {
+        "source": "https://www.vipindustries.co.in/our-brands",
+        "retrieval": "retrieved"
+      }
+    },
+    {
+      "id": "zydus-lifesciences",
+      "ticker": "ZYDUSLIFE",
+      "observation": "Search and registered-source screening completed. No additional change was substantiated for this pass.",
+      "disclosureSources": [],
+      "existingAnnual": {
+        "period": "FY 2025–26 · year ended 31 March 2026",
+        "source": "https://www.zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+        "retrieval": "access limited"
+      },
+      "existingQuarter": {
+        "source": "https://nsearchives.nseindia.com/corporate/Cadilahc_04112026121711_OutcomeofBM.pdf",
+        "retrieval": "retrieved"
+      },
+      "operatingReference": {
+        "source": "https://zyduslife.com/products.html",
+        "retrieval": "access limited"
+      }
+    },
+    {
+      "id": "kfin-technologies",
+      "ticker": "KFINTECH",
+      "observation": "Rechecked official operating activities and financial figures. Added institutional software and wealth work, group-company boundaries, proposed internal merger and share-record handover, and the regulator’s November penalty disclosure. The Annual and September totals agree with exchange records.",
+      "disclosureSources": [
+        "https://www.kfintech.com/products/",
+        "https://investor.kfintech.com/subsidiaries/",
+        "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_09122026165946_Intimation.pdf#page=1",
+        "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_154453_29042026223550_iXBRL_WEB.html",
+        "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_26102026203237_Intimation.pdf#page=43"
+      ],
+      "followUp": "Watch for final merger sanction, effective date and conditions, and implementation of the internal registrar transition."
+    }
+  ],
+  "cataloguePass": {
+    "companiesScreened": 128,
+    "lessonsUpdated": 63,
+    "quarterPeriodEnd": "2026-09-30",
+    "quartersAvailable": 127,
+    "quartersAdded": 13,
+    "existingQuarterRecordsRechecked": [
+      "apollo-hospitals",
+      "cdsl",
+      "cipla",
+      "divis-laboratories",
+      "dlf",
+      "eternal",
+      "godrej-consumer-products",
+      "hfcl",
+      "infosys",
+      "kfin-technologies",
+      "ntpc",
+      "pidilite-industries",
+      "power-finance-corporation"
+    ],
+    "halfYearInLesson": [
+      "concord-control-systems"
+    ],
+    "relatedLogs": [
+      "finance-technology-refresh-2026-12-14.json",
+      "industry-refresh-2026-12-14.json",
+      "quarterly-refresh-2026-12-14.json"
+    ],
+    "openVerification": "Indexed disclosures and accessible statements were reviewed. Independent annual line-by-line checks and some detailed business-scope re-verification remain open. See each sector log for coverage and follow-ups."
+  }
+}

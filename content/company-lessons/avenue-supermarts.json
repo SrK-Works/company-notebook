@@ -131,8 +131,8 @@
     ]
   ],
   "context": [
-    "September 2026: profit, stock and cash moved differently",
-    "DMart’s results for the quarter to 30 September 2026, approved on 10 October 2026, show the parent company’s store sales higher than a year earlier, while profit after tax rose more slowly. Over the six months, stock went up and the cash brought in by day-to-day trading was lower than a year earlier. These interim results had a limited auditor review, not a full audit."
+    "December 2026: DMart continues opening stores",
+    "DMart reported a store opening on 3 December. A new store brings in sales when people start shopping, but DMart also pays to fit out and stock it. In the half year to September, stock rose and the parent company brought in less cash from day-to-day trading than a year earlier, even as store sales rose."
   ],
   "sources": [
     [
@@ -158,6 +158,10 @@
     [
       "September 2026 quarter and half-year results · 10 October 2026",
       "https://api.dmartindia.com/corporate/content/file/v1/3/1ggMhhkLrQ4aKoc9maT3KvJT1791627050/ASL%20-%20Financial%20Results%20for%20the%20Q2%20(FY%2027).pdf"
+    ],
+    [
+      "DMart stock-exchange filings and 3 December store-opening notice",
+      "https://dmartindia.com/investor-relationship"
     ]
   ],
   "financialNotes": [
@@ -224,7 +228,7 @@
       "text": "Picking, packing and delivering DMart Ready orders add costs that store shopping does not have."
     }
   ],
-  "checked": "31 October 2026",
+  "checked": "14 December 2026",
   "photoCaption": "At stores like this, DMart makes money when shoppers buy goods at the checkout.",
   "financialCue": "Store sales and DMart Ready online sales are combined in this total."
 }

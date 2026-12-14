@@ -1,6 +1,6 @@
 {
-  "summary": "GAIL buys natural gas at home and abroad, carries it through a nationwide network of pipes, and sells it to fertiliser plants, power stations, factories and city gas companies. It also makes cooking gas and plastics.",
-  "description": "Natural gas is a fuel that comes out of the ground or arrives by ship cooled into a liquid (LNG, liquefied natural gas). GAIL buys it, turns imported LNG back into gas at coastal terminals, and sends it through about 18,700 km of steel pipes. It sells gas to fertiliser makers, power plants, factories and city gas networks. From some gas it separates cooking gas (LPG, liquefied petroleum gas), and it makes polyethylene and polypropylene, two common plastics.",
+  "summary": "GAIL buys natural gas, moves it through long steel pipes and sells it to fertiliser makers, power stations, factories and city gas suppliers. It also makes cooking gas, plastics and a chemical used to make polyester.",
+  "description": "Natural gas comes from underground wells or arrives by ship, cooled into a liquid. At coastal terminals the liquid is warmed back into gas and sent through steel pipes. Fertiliser makers, power stations, factories and city gas suppliers buy the gas. GAIL also separates cooking gas from it and makes plastic granules and chemicals for other factories.",
   "money": "GAIL earns money in four ways. It sells gas for more than it paid. It charges a fee per unit of gas carried through its pipes, and a fee for carrying LPG through its LPG pipes. It sells LPG and plastic it makes itself. The biggest cost is the gas it buys, including imported LNG paid for in foreign currency. A customer’s payment is revenue, not profit, and money billed is not always collected on time.",
   "customers": "Fertiliser makers, gas-fired power plants, factories and city gas companies pay GAIL for gas delivered. Other companies that move gas through GAIL’s pipes pay a fee set under rules from the gas regulator. The oil marketing companies that sell cooking gas in cylinders buy the LPG GAIL separates from gas. Plastic goods makers buy polymers. The report says it supplied gas to 31 of India’s 36 urea (fertiliser) factories.",
   "drivers": "The price GAIL pays for gas compared with what it sells it for, how much gas flows through its pipes, and the fee rules set by the regulator.",
@@ -16,24 +16,24 @@
       "explanation": "GAIL buys gas from Indian gas fields and from abroad as LNG, and sells it to large customers. The report says it supplied about two-thirds of the gas used in India’s fertiliser sector."
     },
     {
-      "title": "City gas",
-      "examples": "Gas piped to a kitchen, or CNG (compressed natural gas) at a petrol pump.",
-      "explanation": "GAIL and companies it owns or part-owns are authorised to build city gas networks in 72 areas. These networks supply piped gas to homes and CNG to vehicles."
+      "title": "City gas and cooking gas",
+      "examples": "Gas piped to a kitchen, compressed natural gas (CNG) at a fuel station and cooking gas in cylinders.",
+      "explanation": "GAIL and companies it controls or partly owns run city gas networks. Households and drivers pay for gas. GAIL also separates liquefied petroleum gas (LPG, sold as cooking gas) at processing plants. It moves it to cylinder-filling plants through dedicated LPG pipelines."
     },
     {
-      "title": "LPG and gas processing",
-      "examples": "Cooking gas filled into cylinders by oil marketing companies.",
-      "explanation": "GAIL has four gas processing plants that separate heavier fuels such as LPG out of natural gas. It also owns two LPG pipelines that carry cooking gas to bottling plants."
+      "title": "Liquid gas imports and terminals",
+      "examples": "Gas shipped in tankers as liquefied natural gas (LNG) and turned back into gas at the Dabhol terminal.",
+      "explanation": "GAIL hires tankers and imports gas for sale to industry. Its Konkan LNG subsidiary operates the Dabhol terminal, where gas shippers can pay to unload and warm the liquid back into gas."
     },
     {
-      "title": "LNG ships",
-      "examples": "A tanker carrying gas cooled to a liquid from the USA or Qatar.",
-      "explanation": "LNG is natural gas cooled into a liquid so that ships can carry it. The report says GAIL has seven LNG ships and has long-term deals to buy LNG from several countries."
+      "title": "Plastics and polyester ingredients",
+      "examples": "Polyethylene for pipes and packaging, G Pro polypropylene, and G-Tex polyester feedstock.",
+      "explanation": "GAIL makes plastic granules at Pata. Its Mangalore subsidiary commissioned a plant that makes purified terephthalic acid (PTA), a chemical bought by factories to make polyester fibre and plastics for bottles."
     },
     {
-      "title": "Polymers (plastics)",
-      "examples": "Plastic granules used for pipes, bags and packaging.",
-      "explanation": "At Pata in Uttar Pradesh, GAIL turns gas into polyethylene and, from February 2026, polypropylene. It sells polypropylene under the brand name G Pro."
+      "title": "Gas extraction and lower-carbon energy",
+      "examples": "Gas from wells, electricity from wind and solar, and compressed biogas made from waste.",
+      "explanation": "GAIL has stakes in projects that produce gas and operates wind and solar generation. Its October 2026 update identified one operating biogas plant in Ranchi and other projects at earlier stages. Companies can sell electricity or processed fuel. Building a project takes time and money before it earns."
     }
   ],
   "basics": [
@@ -136,8 +136,8 @@
     ]
   ],
   "context": [
-    "Polymer plant shut in March 2026",
-    "The report says Pata Petrochemicals ran at its rated capacity until February 2026, then was shut down in March 2026 under government directions, after a gas crisis triggered by the situation in the Middle East. Polymer sales for the whole year were lower than the year before."
+    "November 2026: a polyester ingredient plant finishes commissioning",
+    "On 5 November GAIL said that GAIL Mangalore Petrochemicals, which it owns outright, had brought its plant into working order. The plant makes an ingredient for polyester fibre, yarn and plastic packaging. GAIL’s release confirms commissioning. Check later filings for the first commercial sales and how much of the plant’s capacity is used."
   ],
   "sources": [
     [
@@ -147,6 +147,30 @@
     [
       "GAIL (India) Limited Investors’ and Analysts’ Presentation, 22 May 2026",
       "https://gailebank.gail.co.in/InvestorsZone/Investors_Presentation_FY_26_new.pdf"
+    ],
+    [
+      "GAIL operating businesses",
+      "https://www.gailonline.com/About.html"
+    ],
+    [
+      "GAIL group companies and interests in audited results · annexure",
+      "https://www.gailonline.com/pdf/InvestorsZone/financial_results/OutcomeReults_Signed_210526.pdf"
+    ],
+    [
+      "GAIL petrochemical product directory",
+      "https://www.gailonline.com/PetroChemical.html"
+    ],
+    [
+      "GAIL Mangalore Petrochemicals commissioning release · 5 November 2026",
+      "https://www.gailonline.com/PressRelease_05112026.html"
+    ],
+    [
+      "GAIL group-company activities and ownership directory",
+      "https://www.gailonline.com/Our%20Alliances.html"
+    ],
+    [
+      "GAIL September 2026 quarter call · 30 October 2026",
+      "https://gailebank.gail.co.in/InvestorsZone/GAIL-Earnings-Call-Q2-FY27.pdf"
     ]
   ],
   "financialNotes": [
@@ -163,19 +187,19 @@
   "quick": [
     {
       "title": "What it does",
-      "text": "GAIL buys natural gas, carries it through its nationwide pipeline network and sells it to fertiliser plants, power plants, factories and city gas companies. It also makes LPG and plastics."
+      "text": "GAIL buys, carries and sells natural gas. It also separates cooking gas, makes plastics and, through its Mangalore subsidiary, makes an ingredient for polyester."
     },
     {
       "title": "Who pays",
-      "text": "Fertiliser makers, power plants, factories and city gas companies pay for gas. Gas traders pay a fee to use the pipes. Plastic makers and cooking gas sellers buy GAIL’s own products."
+      "text": "Factories, power stations and city suppliers pay for gas. Gas traders pay to use its pipes. Cooking gas sellers and manufacturers pay for products made at its plants."
     },
     {
       "title": "How it earns",
-      "text": "It sells gas for more than it paid, charges a regulated fee per unit of gas piped, and sells LPG and plastics it makes."
+      "text": "GAIL sells gas and factory products. It also charges a fee per unit of gas carried through its pipes, at a rate set by the gas regulator."
     },
     {
       "title": "What it spends on",
-      "text": "Buying gas and LNG is the biggest cost. It also pays to run pipelines and plants, to charter LNG ships and to pay interest on loans."
+      "text": "Buying natural gas is a major cost. GAIL also pays to hire tankers, run pipes and plants, and borrow money."
     }
   ],
   "helps": [
@@ -207,40 +231,6 @@
     }
   ],
   "checked": "23 November 2026",
-  "products": [
-    [
-      "Gas pipelines",
-      "Pipes that carry natural gas across India"
-    ],
-    [
-      "City gas",
-      "Gas for vehicles and kitchens through city networks"
-    ],
-    [
-      "Gas for industry",
-      "Natural gas sold to fertiliser and power plants and factories"
-    ],
-    [
-      "Gas processing",
-      "Separating cooking gas and other fuels out of natural gas"
-    ],
-    [
-      "LNG ships",
-      "Liquefied natural gas brought in by sea"
-    ],
-    [
-      "LPG",
-      "Cooking gas sold in bulk"
-    ],
-    [
-      "LPG pipelines",
-      "Pipes that carry cooking gas to bottling plants"
-    ],
-    [
-      "Polymers",
-      "Plastic made from gas"
-    ]
-  ],
   "photoCaption": "Gas traders pay GAIL to move natural gas through pipes and valves like these.",
   "financialCue": "Find Petrochemicals, which includes plastics. See how the table marks a loss."
 }

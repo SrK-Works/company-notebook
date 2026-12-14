@@ -1,0 +1,46 @@
+{
+  "id": "thomas-scott",
+  "reviewedOn": "2026-12-14",
+  "scopeHash": "387104b7b74588bef5321136cc712607bae72925cafbe1a544cd834bf977ee14",
+  "checkedSources": {
+    "businessDirectory": "https://thomasscott.in/",
+    "groupStructure": "https://nsearchives.nseindia.com/corporate/THOMASCOTT_12112026202106_IntimationOutcomeofBMTSIL12112026signed.pdf"
+  },
+  "scopeNotes": "Compared retail catalogue with the November operating and ownership disclosures and the December shareholder notice. The company reports licensed and other brand work separately from its own retail brand and contract manufacturing. Software is an internal pilot, and initial work on export orders is not treated as a separate segment. The current Hammersmith range could not be independently confirmed.",
+  "activities": [
+    {
+      "name": "Own-brand garments",
+      "requiredTerms": [
+        "Thomas Scott",
+        "shirts",
+        "jeans",
+        "trousers"
+      ],
+      "payment": "Shoppers pay for garments through online marketplaces, the brand site or stores.",
+      "source": "https://thomasscott.in/"
+    },
+    {
+      "name": "Licensed and partner-brand clothing",
+      "requiredTerms": [
+        "Buda Jeans",
+        "Nautica",
+        "Aeropostale",
+        "FCUK"
+      ],
+      "payment": "Shoppers buy clothing sold on partner retail sites.",
+      "boundary": "These are names under partner or licensed arrangements rather than additions to the company’s owned-brand portfolio.",
+      "source": "https://nsearchives.nseindia.com/corporate/THOMASCOTT_13112026135227_Intimation_Presentation_signed.pdf"
+    },
+    {
+      "name": "Contract clothing manufacturing",
+      "requiredTerms": [
+        "contract manufacturing",
+        "clothes",
+        "business customers"
+      ],
+      "payment": "Companies pay for garments made to their bulk orders.",
+      "source": "https://nsearchives.nseindia.com/corporate/THOMASCOTT_13112026135227_Intimation_Presentation_signed.pdf"
+    }
+  ],
+  "reviewKind": "business-scope"
+}

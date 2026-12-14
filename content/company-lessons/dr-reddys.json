@@ -66,6 +66,10 @@
     {
       "title": "An announced service contract still needs delivery",
       "text": "Research or manufacturing work may be paid in stages. A milestone is an agreed condition, such as completing a task, that can trigger payment. Check what work is done rather than treating the whole announced contract value as sales already earned."
+    },
+    {
+      "title": "The company reported a short plant stoppage",
+      "text": "Dr. Reddy’s said operations resumed after a fire on 10 December at a wastewater treatment unit at its Srikakulam site. The company reported no injuries or loss of life."
     }
   ],
   "watch": [
@@ -114,8 +118,8 @@
     ]
   ],
   "context": [
-    "When one large product fades, look at the rest",
-    "Lenalidomide is Dr. Reddy’s generic version of the brand-name medicine Revlimid. The company launched it in the US in 2022 with limits on the quantity it could sell. In its 23 October 2026 results presentation, Dr. Reddy’s said total sales for July–September 2026 were slightly lower than a year earlier because lenalidomide sales fell. Sales excluding lenalidomide in North America, which the company calls its base business, grew by a double-digit percentage, meaning 10 percent or more. The same update says some batches of semaglutide, the active ingredient of a diabetes and weight-loss medicine, did not meet their required quality standard and that the company is working to resolve this. Ask whether the remaining products can replace a fading product’s sales and profit, and whether quality problems delay new ones."
+    "December 2026: US approval for two denosumab medicines",
+    "On 5 December, Dr. Reddy’s announced that the US medicines regulator approved Sybdensi and Fidoncy. These are biosimilars, medicines made to closely match treatments produced using living cells. Dr. Reddy’s said these would be the first such medicines it plans to sell directly through its own US team. Watch for launch and sales after approval."
   ],
   "sources": [
     [
@@ -137,6 +141,14 @@
     [
       "FY 2025–26 Integrated Annual Report (NSE filing)",
       "https://nsearchives.nseindia.com/corporate/DRREDDY_30062026194205_Integrated_Annual_Report_signed.pdf"
+    ],
+    [
+      "5 December exchange filing on US biosimilar approvals",
+      "https://nsearchives.nseindia.com/corporate/DRREDDY_05122026090321_DRL_SE_intimation_Press_release_05122026_Signed.pdf"
+    ],
+    [
+      "11 December clarification on fire and resumed plant operations",
+      "https://nsearchives.nseindia.com/corporate/DRREDDY_11122026221431_SE_intimation_Reg30_Market_Rumour_Verification_signed.pdf"
     ]
   ],
   "financialNotes": [
@@ -145,7 +157,7 @@
       "text": "The table follows the audited segment note prepared under International Financial Reporting Standards (IFRS) and shows external revenue with segment gross profit. Gross profit still has to cover research, selling and other later costs; it is not segment net profit. Sales between its own businesses, such as ingredients sold by its Pharmaceutical Services and Active Ingredients (PSAI) segment to its medicine business, are excluded from the displayed revenue. Geographical or therapeutic sales must not be added to it as separate businesses."
     }
   ],
-  "checked": "23 November 2026",
+  "checked": "14 December 2026",
   "stepsTitle": "From a medicine’s development to the payment.",
   "quick": [
     {

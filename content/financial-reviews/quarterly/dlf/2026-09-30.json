@@ -2,7 +2,7 @@
   "periodEnd": "2026-09-30",
   "comparisonEnd": "2025-09-30",
   "filedOn": "2026-10-17",
-  "checkedOn": "2026-11-18",
+  "checkedOn": "2026-12-14",
   "basis": "Consolidated",
   "assurance": "Unaudited",
   "coverage": "Whole group",
@@ -22,6 +22,11 @@
   "change": "Total income rose slightly and profit grew faster. The profit figure includes DLF’s share of the earnings of businesses it owns with partners.",
   "watch": "Look at how much income came from homes handed over and how much profit came from jointly owned rental property.",
   "sources": [
+    {
+      "label": "Consolidated September results extract filed with NSE",
+      "url": "https://nsearchives.nseindia.com/corporate/DLF_17102026143218_Letter.pdf#page=2",
+      "location": "PDF page 2, consolidated September quarter columns, total income and net profit after tax and share of associates and joint ventures. The results were approved on 16 October."
+    },
     {
       "label": "Company quarterly results filing",
       "url": "https://nsearchives.nseindia.com/corporate/DLF_17102026143218_Letter.pdf",

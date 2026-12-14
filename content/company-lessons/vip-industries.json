@@ -1,6 +1,6 @@
 {
   "summary": "V.I.P. Industries sells wheeled suitcases, backpacks and handbags. It sells to travellers and everyday shoppers through stores, dealers and online channels.",
-  "description": "If you buy a wheeled suitcase, the parts that make it useful include the outer shell, wheels, zips and pull handle. V.I.P. Industries designs or sources bags, manufactures some of them, then gets stock into retail and online channels. Its portfolio includes VIP, Skybags, Carlton, Aristocrat and Caprese.",
+  "description": "If you buy a wheeled suitcase, the parts that make it useful include the outer shell, wheels, zips and pull handle. V.I.P. Industries designs bags, makes some itself and buys others from suppliers. It sells under names such as VIP, Skybags, Alfa, Aristocrat and Caprese.",
   "money": "The company earns from selling bags. A dealer or marketplace order can leave a different amount per bag than a direct sale. Materials, bought-in stock, labour, shipping, store or selling fees, and advertising eat into that amount. An unsold bag uses cash and space even before the company reduces its price to sell it.",
   "customers": "Travellers, students and working shoppers use the bags. Retailers and distributors may pay V.I.P. Industries for inventory they resell. Shoppers buy directly when they use the company’s own channels.",
   "drivers": "Watch how many bags sell at normal prices, how long stock sits unsold, and whether manufacturing and selling costs fall as volumes change.",
@@ -15,7 +15,7 @@
     },
     {
       "title": "How does it earn?",
-      "text": "It earns the amount it receives when it sells a bag."
+      "text": "It earns revenue by selling bags. A retailer can pay after the bag has been delivered."
     },
     {
       "title": "What does it spend on?",
@@ -25,7 +25,7 @@
   "groups": [
     {
       "title": "Wheeled suitcases",
-      "examples": "VIP, Aristocrat and Carlton luggage, in hard or soft shells and different sizes.",
+      "examples": "VIP, Aristocrat and Alfa suitcases, in hard or soft shells and different sizes.",
       "explanation": "Travellers pick a shell, size and wheel setup to suit what they are carrying."
     },
     {
@@ -42,6 +42,11 @@
       "title": "Handbags",
       "examples": "Caprese handbags and related styles.",
       "explanation": "These are everyday accessories and can have a different season or shopper from a large suitcase."
+    },
+    {
+      "title": "Carlton luggage and the Indian trademark dispute",
+      "examples": "V.I.P. Industries retains rights to sell Carlton outside India.",
+      "explanation": "The company says it cleared its existing Carlton stock in India by 31 May 2026 and has stopped making or selling new Carlton stock in India while the court case continues."
     }
   ],
   "basics": [
@@ -161,8 +166,8 @@
     }
   ],
   "context": [
-    "May 2026 annual results",
-    "The audited filing records Multiples group taking control in September 2025. Read subsequent disclosures for specific changes to products, factories and selling channels."
+    "3 December 2026: Board approved a planned rights issue",
+    "V.I.P. Industries plans to raise money by offering new shares to eligible existing shareholders. The filing says the offer price, how many shares each shareholder can buy and the timetable are still to be set."
   ],
   "sources": [
     [
@@ -180,6 +185,14 @@
     [
       "Company results presentation for the year to March 2026",
       "https://vipindustries.co.in/storage/regulations/May2026/VIP%20-%20Presentation%20Outcome%20Final.pdf"
+    ],
+    [
+      "September results and the Carlton trademark note",
+      "https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_12112026182446_SEUpload.pdf"
+    ],
+    [
+      "December rights issue filing",
+      "https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03122026164322_SEUpload.pdf"
     ]
   ],
   "financialNotes": [
@@ -188,6 +201,6 @@
       "text": "The consolidated figures include subsidiaries. The company reports luggage and bags together, which leaves brand and model profit outside the published split."
     }
   ],
-  "checked": "22 November 2026",
+  "checked": "14 December 2026",
   "financialCue": "Compare the group’s sales and loss, then read the exceptional items note to see which gains and costs are identified separately."
 }

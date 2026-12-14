@@ -131,8 +131,8 @@
     ]
   ],
   "context": [
-    "2025-26: new towers at three hospitals",
-    "The report says three new towers were added or brought into use in 2025-26: a 160-bed tower at Mohali, a 280-bed tower at Nanavati-Max in Mumbai and a 400-bed tower at Max Smart in Saket, Delhi, the last in phases. A further 260-bed tower at Dwarka is described as a plan, not something already built."
+    "December 2026: Bengaluru and Kanpur hospital plans",
+    "Max approved plans for a hospital in Bengaluru, where a developer would build premises for Max to lease and run. In Kanpur, Max approved acquiring long-term rights to use a site after winning a public auction. The Kanpur hospital design still needs approval. Both projects are planned additions to the hospital network."
   ],
   "sources": [
     [
@@ -146,6 +146,10 @@
     [
       "Current Max hospital network and business history",
       "https://www.maxhealthcare.in/about-us"
+    ],
+    [
+      "1 December board filing on Bengaluru and Kanpur",
+      "https://nsearchives.nseindia.com/corporate/MAXHEALTH_01122026095954_BM_Outcome.pdf"
     ]
   ],
   "financialNotes": [
@@ -201,7 +205,7 @@
       "text": "The report says newly bought hospitals still need integration and a ramp-up in use before they reach target returns."
     }
   ],
-  "checked": "22 November 2026",
+  "checked": "14 December 2026",
   "photoCaption": "At hospitals like this, patients and insurers pay Max for treatment, tests and stays.",
   "financialCue": "Start with group revenue, then find healthcare services and drug sales in the notes."
 }

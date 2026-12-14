@@ -1,0 +1,31 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-11-07",
+  "checkedOn": "2026-12-14",
+  "basis": "Consolidated",
+  "assurance": "Unaudited",
+  "coverage": "Group results including its share of part-owned businesses",
+  "sourceUnit": "crore",
+  "metrics": [
+    {
+      "label": "Sales and income from operations",
+      "current": 871.56,
+      "previous": 1222.9
+    },
+    {
+      "label": "Profit after tax",
+      "current": 192.75,
+      "previous": 387.26
+    }
+  ],
+  "change": "Revenue and profit fell. The biggest sales decline across the reported business lines was in electronics, which includes train safety equipment.",
+  "watch": "Compare electronics sales in the next filing and look for HBL’s update on how it accounts for its stake in Tonbo Imaging after Tonbo’s listing.",
+  "sources": [
+    {
+      "label": "HBL’s exchange filing",
+      "url": "https://hbl.in/reports/financial_results_30092026.pdf",
+      "location": "Consolidated results, September quarter columns, rows 1(a) and 9, note 4 and the consolidated segment sales table. Row 9 includes the share of associates and joint venture results."
+    }
+  ]
+}

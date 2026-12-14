@@ -1,0 +1,36 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-11-02",
+  "checkedOn": "2026-12-14",
+  "basis": "Consolidated",
+  "assurance": "Unaudited",
+  "coverage": "Whole group",
+  "sourceUnit": "lakh",
+  "metrics": [
+    {
+      "label": "Revenue from operations",
+      "current": 66775.4,
+      "previous": 56791.06
+    },
+    {
+      "label": "Profit after tax",
+      "current": 3832.17,
+      "previous": 6085.4
+    }
+  ],
+  "change": "Revenue rose, but profit fell. Flood damage led to a one-off expense. DOMS also began paying the incoming Reynolds sales and support teams before the acquired assets contributed much revenue.",
+  "watch": "Check how much revenue the Reynolds business adds and whether DOMS records any insurance recovery for the flood damage.",
+  "sources": [
+    {
+      "label": "DOMS’s financial results",
+      "url": "https://domsindia.com/pdf/Investor_Relations/Financial_Statements/Result_Release_Q2_FY2026.pdf",
+      "location": "PDF pages 5–6, consolidated September quarter columns, revenue from operations, row IX and notes 4–5. The document title states the September 2026 period."
+    },
+    {
+      "label": "DOMS’s earnings call transcript",
+      "url": "https://domsindia.com/pdf/Investor_Relations/Investor_Presentation_and_Transcripts/Q2_FY27.pdf",
+      "location": "PDF page 3, management’s comments on flood damage and relocation of Reynolds assets."
+    }
+  ]
+}

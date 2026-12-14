@@ -12,7 +12,7 @@
     "tag": "Runs hospitals, and also pharmacies, clinics, diagnostic labs and a health app",
     "products": [
       [
-        "Multi-speciality hospitals (78 hospitals, 10,970 beds)",
+        "Multi-speciality hospitals",
         "Hospitals"
       ],
       [
@@ -20,7 +20,7 @@
         "Hospitals"
       ],
       [
-        "Apollo Pharmacy stores (7,289)",
+        "Apollo Pharmacy stores",
         "Pharmacy (Apollo HealthCo)"
       ],
       [
@@ -32,12 +32,20 @@
         "Diagnostics (Apollo Health and Lifestyle)"
       ],
       [
-        "Clinics for diabetes, dental, dialysis, women and children",
-        "Clinics (Apollo Health and Lifestyle)"
+        "Apollo Clinics and Apollo Sugar",
+        "Appointments, tests and diabetes care."
       ],
       [
         "Health checks and preventive care",
         "Prevention"
+      ],
+      [
+        "Apollo Spectra",
+        "Hospitals for planned surgery."
+      ],
+      [
+        "Apollo Dental and Apollo Dialysis Clinics",
+        "Dental care and dialysis, a treatment that filters waste from the blood."
       ]
     ],
     "sources": [
@@ -54,8 +62,8 @@
       "Apollo Hospitals"
     ],
     "productNote": "Selected services named in Apollo Hospitals Enterprise’s 2025–26 annual report. Apollo HealthCo (pharmacies and the Apollo 24|7 app) and Apollo Health and Lifestyle (clinics and diagnostics) are subsidiaries. The hospital-room picture comes from the annual report; the remaining examples are labelled illustrations.",
-    "checked": "12 November 2026",
-    "reviewed": "12 November 2026"
+    "checked": "14 Dec 2026",
+    "reviewed": "14 December 2026"
   },
   "offerings": [
     {

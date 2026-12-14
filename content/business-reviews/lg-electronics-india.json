@@ -1,0 +1,65 @@
+{
+  "id": "lg-electronics-india",
+  "reviewedOn": "2026-12-14",
+  "scopeHash": "9b71fe0ae5e5e3718aa195876d0dbd90e33de041de086138120adc24b3e4d29b",
+  "checkedSources": {
+    "businessDirectory": "https://www.lg.com/in/",
+    "groupStructure": "https://www.lg.com/in/investorrelations/"
+  },
+  "scopeNotes": "LG Electronics India’s retail catalogue and commercial directory establish its current product families. Current company results and investor relations set the listed Indian reporting boundary. Compare the December announcement against the formal ballot notice. Factory work and later sales remain plans. The global parent’s other car technologies and sales are excluded.",
+  "activities": [
+    {
+      "name": "Household appliances",
+      "requiredTerms": [
+        "refrigerators",
+        "washing machines",
+        "dishwashers",
+        "microwave ovens",
+        "water purifiers"
+      ],
+      "payment": "Retailers and households pay for appliances that cool food, wash clothes or dishes, heat food or filter water.",
+      "source": "https://www.lg.com/in/"
+    },
+    {
+      "name": "Room and commercial cooling",
+      "requiredTerms": [
+        "commercial cooling",
+        "air conditioners",
+        "compressors"
+      ],
+      "payment": "Household and business buyers pay for cooling units, and equipment manufacturers buy components.",
+      "source": "https://www.lg.com/in/business/"
+    },
+    {
+      "name": "Home entertainment",
+      "requiredTerms": [
+        "televisions",
+        "soundbars"
+      ],
+      "payment": "Retailers and households buy screens and sound systems.",
+      "source": "https://www.lg.com/in/"
+    },
+    {
+      "name": "Monitors and commercial displays",
+      "requiredTerms": [
+        "monitors",
+        "commercial displays",
+        "hotel televisions"
+      ],
+      "payment": "Business buyers pay for displays that show messages, advertisements or room information.",
+      "source": "https://www.lg.com/in/business/"
+    },
+    {
+      "name": "Proposed connected-car units",
+      "requiredTerms": [
+        "telematics control units",
+        "automakers",
+        "2028"
+      ],
+      "payment": "Automakers would pay for units that let a vehicle send and receive data.",
+      "source": "https://www.lg.com/content/dam/lge/in/migration/lginvestorrelations/IRPdf/2026-2027/pr/07-12-2026.pdf",
+      "boundary": "Board-approved proposal. Shareholder voting closes on 16 December 2026 and other approvals may apply. Commercial production and sales targeted from 2028."
+    }
+  ],
+  "reviewKind": "business-scope"
+}

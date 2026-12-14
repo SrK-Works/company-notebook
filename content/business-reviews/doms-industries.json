@@ -1,0 +1,75 @@
+{
+  "id": "doms-industries",
+  "reviewedOn": "2026-12-14",
+  "scopeHash": "194ab4b78d9881df377e2a862c3fa722e35f5893b4b352afe1aa4c70695961e9",
+  "checkedSources": {
+    "businessDirectory": "https://domsindia.com/all-categorys/",
+    "groupStructure": "https://domsindia.com/pdf/Investor_Relations/Financial_Statements/Result_Release_Q2_FY2026.pdf"
+  },
+  "scopeNotes": "Compared DOMS’s product catalogue, November product presentation, September consolidated filing and results call. The review covers main operating families, including current Skido school bags, completed acquisition of identified Reynolds assets and planned DOMS Seven partnership. Clapjoy is part-owned, and the foundation is not included as a commercial activity. No separate brand profit is inferred.",
+  "activities": [
+    {
+      "name": "Pencils and school supplies",
+      "requiredTerms": [
+        "pencils",
+        "geometry sets"
+      ],
+      "payment": "Distributors and retail shops pay for writing, measuring and drawing supplies.",
+      "source": "https://domsindia.com/all-categorys/"
+    },
+    {
+      "name": "Pens, markers and office supplies",
+      "requiredTerms": [
+        "Reynolds",
+        "highlighters",
+        "Inxon"
+      ],
+      "payment": "Stationery retailers buy pens, refills and markers for office and school shoppers.",
+      "source": "https://domsindia.com/pdf/Investor_Relations/Investor_Presentation_and_Transcripts/DOMS_Investor_Presentation_Q2FY27.pdf",
+      "boundary": "DOMS took over identified Reynolds operating assets, related liabilities and staff on 1 July 2026. The disclosure is an asset purchase and is not evidence that DOMS bought the entire legal entity."
+    },
+    {
+      "name": "Art and craft",
+      "requiredTerms": [
+        "crayons",
+        "modelling clay",
+        "art kits",
+        "Amariz"
+      ],
+      "payment": "Shops buy colour and craft materials for children, hobbyists and artists.",
+      "source": "https://domsindia.com/pdf/Investor_Relations/Investor_Presentation_and_Transcripts/DOMS_Investor_Presentation_Q2FY27.pdf"
+    },
+    {
+      "name": "Paper stationery and kits",
+      "requiredTerms": [
+        "notebooks",
+        "school kits",
+        "Super Treads"
+      ],
+      "payment": "Stationery shops buy notebooks and packs combining commonly used school items.",
+      "source": "https://domsindia.com/pdf/Investor_Relations/Investor_Presentation_and_Transcripts/DOMS_Investor_Presentation_Q2FY27.pdf"
+    },
+    {
+      "name": "School bags and pencil boxes",
+      "requiredTerms": [
+        "Skido",
+        "school backpacks",
+        "pencil boxes"
+      ],
+      "payment": "Retail buyers pay for bags and boxes that children use to carry school supplies.",
+      "source": "https://domsindia.com/pdf/Investor_Relations/Investor_Presentation_and_Transcripts/Q2_FY27.pdf",
+      "boundary": "Skido is a controlled operating company. DOMS Seven was incorporated as wholly owned in October. The plan is for Italy’s Seven to become an equal partner. New partnership trading was not established from these filings."
+    },
+    {
+      "name": "Baby diapers",
+      "requiredTerms": [
+        "Wowper",
+        "Uniclan Healthcare"
+      ],
+      "payment": "Retailers buy diapers that families replace regularly.",
+      "source": "https://uniclan.in/wowper/",
+      "boundary": "Uniclan Healthcare is a controlled company."
+    }
+  ],
+  "reviewKind": "business-scope"
+}

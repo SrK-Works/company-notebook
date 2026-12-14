@@ -46,13 +46,29 @@
       [
         "Compressors",
         "Components that move refrigerant through cooling equipment."
+      ],
+      [
+        "Dishwashers",
+        "Appliances that wash plates, cookware and cutlery."
+      ],
+      [
+        "Commercial displays and hotel televisions",
+        "Screens that show information in shops, offices and hotel rooms."
+      ],
+      [
+        "Commercial cooling",
+        "Equipment that moves heat out of shops, offices and other buildings."
+      ],
+      [
+        "Connected-car telematics control units (proposed)",
+        "LG India plans to sell boxes that let automakers connect cars to mobile networks. Production and sales are targeted from 2028."
       ]
     ],
     "sources": [],
     "productSource": "https://www.lg.com/in/",
     "productNote": "Illustrations show the type of appliance or screen. Follow each official category link for actual models.",
-    "checked": "18 Nov 2026",
-    "reviewed": "18 November 2026",
+    "checked": "14 December 2026",
+    "reviewed": "14 December 2026",
     "aliases": [
       "LG India",
       "LG Electronics",

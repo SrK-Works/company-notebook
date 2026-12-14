@@ -66,6 +66,10 @@
     {
       "title": "A profitable order does not pay every company bill",
       "text": "A measure focused on individual orders can leave out offices, technology, equipment wear, financing or other costs. Read what a headline measure includes before treating it as the profit of the whole group."
+    },
+    {
+      "title": "A restaurant can use two Eternal services",
+      "text": "A restaurant can receive meal orders through Zomato and separately buy ingredients or kitchen equipment through Hyperpure. Eternal can also earn for storing and moving goods for some restaurant chains. Each job has its own stock, storage and delivery costs."
     }
   ],
   "watch": [
@@ -114,8 +118,8 @@
     ]
   ],
   "context": [
-    "A restaurant can be a Zomato seller and a Hyperpure customer",
-    "A restaurant can receive a household’s meal order through Zomato and separately buy ingredients from Hyperpure. One transaction helps sell a meal; the other supplies the kitchen. In its 21 October 2026 shareholders’ letter, Eternal says Hyperpure now delivers within two hours in all major cities, so restaurants need not buy and store as many perishable ingredients in advance. It also says Hyperpure helps some restaurants set up complete kitchens, including equipment, and stores and moves goods for some large restaurant chains. Each is a separate paid job with its own stock, storage and transport costs."
+    "December 2026: Eternal swapped its AdOnMo investment for shares in Mygate",
+    "Eternal transferred the shares it held in AdOnMo, an advertising company, to Vivish Technologies, the company behind Mygate. In return Eternal received shares in Mygate, which sells software used to manage housing societies. The exchange of shares closed on 3 December. Mygate is a minority investment alongside the continuing operating businesses."
   ],
   "sources": [
     [
@@ -137,6 +141,10 @@
     [
       "Q2FY27 shareholders’ letter, including Hyperpure update · 21 October 2026",
       "https://www.eternal.com/blog/q2fy27/"
+    ],
+    [
+      "4 December exchange filing on completion of the AdOnMo and Mygate share swap",
+      "https://nsearchives.nseindia.com/corporate/ZOMATO_04122026120709_signedUpdateonAcquisitionandSale.pdf"
     ]
   ],
   "financialNotes": [
@@ -153,7 +161,7 @@
       "text": "The segment total is not group profit. Profit before tax was ₹615 crore and profit for the year ₹366 crore."
     }
   ],
-  "checked": "14 November 2026",
+  "checked": "14 December 2026",
   "stepsTitle": "From an order in the app to the doorstep.",
   "quick": [
     {

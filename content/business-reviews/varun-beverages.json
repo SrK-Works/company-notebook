@@ -1,0 +1,46 @@
+{
+  "id": "varun-beverages",
+  "reviewKind": "business-scope",
+  "reviewedOn": "2026-12-14",
+  "scopeHash": "d9475cba4bbed840061b04270aca9e18422ba83de05640c43dd11d420a4d02d8",
+  "checkedSources": {
+    "businessDirectory": "https://www.varunbeverages.com/financial-results/",
+    "groupStructure": "https://varunbeverages.com/Annual-Report-FY-2025.pdf"
+  },
+  "activities": [
+    {
+      "name": "PepsiCo drinks made under licence",
+      "source": "https://www.varunbeverages.com/financial-results/",
+      "requiredTerms": [
+        "Pepsi",
+        "Gatorade",
+        "Aquafina"
+      ]
+    },
+    {
+      "name": "Licensed snacks",
+      "source": "https://varunbeverages.com/Annual-Report-FY-2025.pdf",
+      "requiredTerms": [
+        "Cheetos"
+      ]
+    },
+    {
+      "name": "Drinks made and sold under group-owned brands",
+      "source": "https://nsearchives.nseindia.com/corporate/VBL_19122023162200_InvestorPresentation.pdf#page=7",
+      "requiredTerms": [
+        "Twizza",
+        "Coo-ee",
+        "Reboost"
+      ]
+    },
+    {
+      "name": "Test distribution of beer",
+      "source": "https://varunbeverages.com/Annual-Report-FY-2025.pdf",
+      "requiredTerms": [
+        "Carlsberg",
+        "test-market"
+      ]
+    }
+  ],
+  "scopeNotes": "Scope covers the main product activities and ownership differences. The BevCo product material and September results call cover the completed Twizza integration. The KIVA Spirits incorporation is covered as exploratory. The company reports on a calendar year; the 2026 full year was still in progress."
+}

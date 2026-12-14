@@ -178,8 +178,8 @@
     }
   ],
   "context": [
-    "A cinema designed for a smaller city",
-    "On the October 2026 results call, management discussed a pilot in Muzaffarpur, Bihar, with a shorter snack menu and a setup designed to cost less to build and run. Watch for results from more than one pilot site before judging whether the format can be repeated."
+    "December 2026: a new cinema in Hyderabad",
+    "PVR INOX opened a four-screen cinema in Hastinapuram, Hyderabad. It offers larger screens, laser projection and reclining seats. In Muzaffarpur, Bihar, the chain has also tested a simpler cinema with a shorter snack menu and lower building and running costs. Compare occupancy, ticket prices and food spending for the two formats."
   ],
   "sources": [
     [
@@ -205,6 +205,10 @@
     [
       "Completed sale of 4700BC subsidiary, January 2026",
       "https://nsearchives.nseindia.com/corporate/PVR_29012026174859_PVRINOXDivestmentUpdate290126.pdf"
+    ],
+    [
+      "10 December exchange filing on the Hyderabad opening",
+      "https://nsearchives.nseindia.com/corporate/PVRINOXLTD_10122026132144_PVRINOXOpeningofscreens10122026.pdf"
     ]
   ],
   "financialNotes": [
@@ -217,7 +221,7 @@
       "text": "The March 2026 statements report ongoing cinema and film business separately from the packaged snack unit the company sold. The gain on that sale appears in the discontinued business results. Cinema rent also affects the accounts through depreciation and interest, so check actual lease payments in the cash flow notes."
     }
   ],
-  "checked": "22 November 2026",
+  "checked": "14 December 2026",
   "photoCaption": "At a multiplex, each auditorium has its own screen and showtimes. The cinema can schedule different films in rooms of different sizes.",
   "financialCue": "Start with the movie exhibition and film distribution rows. Then check the note on the packaged snack business sale."
 }

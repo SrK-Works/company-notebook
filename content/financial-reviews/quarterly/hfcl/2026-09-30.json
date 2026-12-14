@@ -2,10 +2,10 @@
   "periodEnd": "2026-09-30",
   "comparisonEnd": "2025-09-30",
   "filedOn": "2026-10-19",
-  "checkedOn": "2026-11-18",
+  "checkedOn": "2026-12-14",
   "basis": "Consolidated",
   "assurance": "Unaudited",
-  "coverage": "Whole group",
+  "coverage": "Whole group · continuing operations",
   "sourceUnit": "crore",
   "metrics": [
     {
@@ -14,7 +14,7 @@
       "previous": 1043.34
     },
     {
-      "label": "Profit after tax",
+      "label": "Profit after tax from continuing operations",
       "current": 394.22,
       "previous": 71.92
     }
@@ -23,9 +23,9 @@
   "watch": "Check whether equipment orders keep turning into delivered, paid work, and whether the higher share of sales kept as profit holds.",
   "sources": [
     {
-      "label": "Company quarterly results filing",
-      "url": "https://cdn.prod.website-files.com/69e0036b695965871f0524ab/6ad5c0cfbd687f86132c602e_HFCL_UFR_30092026.pdf",
-      "location": "Company’s filed statement of consolidated unaudited financial results, September 2026 and September 2025 columns, revenue from operations and group profit after tax."
+      "label": "Signed company results refiled with NSE · 27 November 2026",
+      "url": "https://nsearchives.nseindia.com/corporate/AHMED_27112026185943_HFCL_NSE_Reply_27112026.pdf",
+      "location": "PDF page 6, consolidated quarters ended 30 September 2026 and 30 September 2025, revenue from operations and row IX (profit after tax from continuing operations, before allocating to owners). The company confirms on page 1 that the searchable refile leaves the 19 October 2026 figures unchanged."
     },
     {
       "label": "HFCL NSE-filed earnings call",

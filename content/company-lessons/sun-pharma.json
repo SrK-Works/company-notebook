@@ -24,6 +24,11 @@
       "title": "Consumer-health products",
       "examples": "Selected non-prescription and consumer-health offerings in the catalogue.",
       "explanation": "These reach consumers through relevant retail channels. The product’s label and local rules determine how it can be sold and described; a familiar brand does not by itself explain how much the business earns."
+    },
+    {
+      "title": "Women’s health, established brands and biosimilars through Organon",
+      "examples": "Contraceptives, fertility treatments and long-established branded medicines.",
+      "explanation": "Organon supplies medicines to the health systems, pharmacies and distributors that buy them. It also sells biosimilars, medicines made to closely match treatments produced using living cells. Manufacturing, licences, testing and selling costs vary by medicine."
     }
   ],
   "basics": [
@@ -114,8 +119,8 @@
     ]
   ],
   "context": [
-    "A signed purchase agreement is not yet a combined company",
-    "On 27 April 2026, Sun signed an agreement to buy all the shares of another medicine company, Organon & Co., for cash. Sun’s 30 October 2026 results say approvals from most of the required government authorities have been received, a few are still pending, and the two companies continue to operate separately until the deal closes; Sun indicates closing by the January–March 2027 quarter. Meanwhile Sun is already paying advisers, lawyers and lenders for the deal. It reported these costs, together with a US legal settlement, as exceptional items, meaning unusual charges shown separately from regular business. In that quarter, sales grew while reported net profit fell. Keep the signed agreement, the completed purchase and the later combined results as separate stages."
+    "December 2026: Sun Pharma completed its Organon acquisition",
+    "Sun bought Organon for cash. Organon gives the combined group a larger business in women’s health, including contraception and fertility treatment. It also brings long-established medicine brands and biosimilars, medicines made to closely match existing treatments produced using living cells. The September figures cover Sun before the deal closed. Future group results will reflect Organon after the acquisition date."
   ],
   "sources": [
     [
@@ -137,15 +142,23 @@
     [
       "FY 2025–26 annual report (strategy, US market and factory sections)",
       "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf"
+    ],
+    [
+      "11 December company release confirming Organon acquisition",
+      "https://sunpharma.com/wp-content/uploads/2026/12/Sun-Pharma-Press-Release-Organon-Closure-of-Acquisition-Dec-11-2026.pdf"
     ]
   ],
   "financialNotes": [
     {
       "title": "Match the profit definition to the period and scope",
       "text": "The audited group reports one Pharmaceuticals segment. The table uses revenue from operations and profit attributable to owners, including reported exceptional items. Product, geographical and therapy sales descriptions can overlap; none establishes a separately audited profit for each medicine or therapy."
+    },
+    {
+      "title": "The reporting boundary changes after September 2026",
+      "text": "The annual and September-quarter snapshots end before Sun closed the Organon purchase on 11 December. Use later results and the acquisition note to see when Organon begins to contribute to the group figures."
     }
   ],
-  "checked": "12 November 2026",
+  "checked": "14 December 2026",
   "stepsTitle": "From research to a medicine on the shelf.",
   "quick": [
     {

@@ -25,8 +25,8 @@
   "groups": [
     {
       "title": "Cold storage and laundry",
-      "examples": "Refrigerators, washing machines and washer dryers.",
-      "explanation": "These appliances cool food or handle laundry. Size and features help determine the price a household will pay."
+      "examples": "Refrigerators, washing machines, washer dryers and dishwashers.",
+      "explanation": "These appliances keep food cold or wash clothes and dishes. Size and features help determine the price a household will pay."
     },
     {
       "title": "Room and building cooling",
@@ -40,8 +40,8 @@
     },
     {
       "title": "Screens for computers and businesses",
-      "examples": "Monitors and commercial displays.",
-      "explanation": "A monitor shows what a computer sends it. Business display equipment can show information or advertising in a public space."
+      "examples": "Monitors, commercial displays and hotel televisions.",
+      "explanation": "A monitor shows a computer’s picture. Shops buy screens to show advertisements or information. Hotels buy televisions for guest rooms."
     },
     {
       "title": "Kitchen and drinking-water appliances",
@@ -95,6 +95,10 @@
     {
       "title": "This is the Indian listed company",
       "text": "Read LG Electronics India’s filings for this profile. Its figures cover the Indian company’s reported operations, including applicable export sales."
+    },
+    {
+      "title": "A proposed business would sell connected-car units",
+      "text": "LG India plans to make telematics control units, boxes that let a car send and receive data over a mobile network. Automakers would buy the units to connect the vehicles they build."
     }
   ],
   "watch": [
@@ -171,8 +175,8 @@
     }
   ],
   "context": [
-    "May 2026 annual results",
-    "The company reported higher full-year sales and lower full-year profit after tax. Read the audited division results and company expenses to see why a sales increase need not lead to higher profit."
+    "7 December 2026: LG India outlined its connected-car plan",
+    "It plans to set up a production line at Sri City and targets production and sales from 2028. The proposal is subject to shareholder and applicable regulatory approvals. The shareholder vote closes on 16 December 2026."
   ],
   "sources": [
     [
@@ -190,6 +194,22 @@
     [
       "LG Electronics India investor relations",
       "https://www.lg.com/in/investorrelations/"
+    ],
+    [
+      "LG India commercial product directory",
+      "https://www.lg.com/in/business/"
+    ],
+    [
+      "September results and November board decision",
+      "https://nsearchives.nseindia.com/corporate/LGEINDIA_05112026105734_OutcomeBM.pdf"
+    ],
+    [
+      "December connected-car announcement",
+      "https://www.lg.com/content/dam/lge/in/migration/lginvestorrelations/IRPdf/2026-2027/pr/07-12-2026.pdf"
+    ],
+    [
+      "Shareholder ballot notice",
+      "https://www.lg.com/content/dam/lge/in/migration/lginvestorrelations/IRPdf/2026/disclosures/pb/16-11-2026-Notice-of-Postal-Ballot.pdf"
     ]
   ],
   "financialNotes": [
@@ -198,7 +218,7 @@
       "text": "The two disclosed division results come before interest, head office and other unallocated costs, and tax. Read the company’s profit after tax separately."
     }
   ],
-  "checked": "23 November 2026",
+  "checked": "14 December 2026",
   "financialCue": "Compare division sales and segment results first. Use the reconciliation to see how company costs reduce the sum of those results.",
   "photoCaption": "Households buy appliances such as these washing machines; LG India also supplies screens, cooling equipment and components."
 }

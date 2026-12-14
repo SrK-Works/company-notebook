@@ -24,6 +24,52 @@
       "GAIL (India) Ltd",
       "GAIL India",
       "GAIL"
+    ],
+    "products": [
+      [
+        "Gas pipelines",
+        "Pipes that carry natural gas across India"
+      ],
+      [
+        "City gas",
+        "Gas for vehicles and kitchens through city networks"
+      ],
+      [
+        "Gas for industry",
+        "Natural gas sold to fertiliser and power plants and factories"
+      ],
+      [
+        "Gas processing",
+        "Separating cooking gas and other fuels out of natural gas"
+      ],
+      [
+        "Liquefied natural gas (LNG) shipping and Dabhol terminal",
+        "Imported liquid gas transported by ship and warmed back into gas before it enters the pipes"
+      ],
+      [
+        "LPG",
+        "Cooking gas sold in bulk"
+      ],
+      [
+        "LPG pipelines",
+        "Pipes that carry cooking gas to bottling plants"
+      ],
+      [
+        "Polymers",
+        "Plastic made from gas"
+      ],
+      [
+        "G-Tex polyester ingredient (PTA)",
+        "Chemical for polyester fibre, yarn and plastic packaging made by GAIL Mangalore Petrochemicals"
+      ],
+      [
+        "Wind and solar power",
+        "Electricity generated using wind and sunlight"
+      ],
+      [
+        "Compressed biogas",
+        "Fuel made from waste; one operating plant identified by GAIL in October 2026"
+      ]
     ]
   },
   "offerings": [

@@ -1,0 +1,31 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-11-03",
+  "checkedOn": "2026-12-14",
+  "basis": "Standalone",
+  "assurance": "Unaudited",
+  "coverage": "SEDEMAC Mechatronics",
+  "sourceUnit": "crore",
+  "metrics": [
+    {
+      "label": "Revenue from operations",
+      "current": 400.64,
+      "previous": 286.48
+    },
+    {
+      "label": "Profit after tax",
+      "current": 39.18,
+      "previous": 30.14
+    }
+  ],
+  "change": "Revenue and profit rose, but materials costs grew faster than revenue. The company’s board approved the prior-year quarter figures, which were not reviewed by its auditors.",
+  "watch": "Compare the cost of materials with revenue as SEDEMAC sells more engine and motor controllers.",
+  "sources": [
+    {
+      "label": "SEDEMAC’s NSE results filing",
+      "url": "https://nsearchives.nseindia.com/corporate/SEDEMAC2007_03112026162947_20261103-OutcomeofBoardMeeting.pdf",
+      "location": "PDF page 4, September quarter columns, rows I, IV and VII. Note 4 explains the unaudited and unreviewed September 2025 comparison."
+    }
+  ]
+}

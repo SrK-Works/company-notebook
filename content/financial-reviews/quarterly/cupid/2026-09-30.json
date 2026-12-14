@@ -1,0 +1,36 @@
+{
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "filedOn": "2026-11-11",
+  "checkedOn": "2026-12-14",
+  "basis": "Consolidated",
+  "assurance": "Unaudited",
+  "coverage": "Whole group",
+  "sourceUnit": "lakh",
+  "metrics": [
+    {
+      "label": "Revenue from operations",
+      "current": 18786.19,
+      "previous": 8444.68
+    },
+    {
+      "label": "Profit after tax",
+      "current": 5622.44,
+      "previous": 2412.98
+    }
+  ],
+  "change": "Operating revenue and profit after tax more than doubled. Other reported income also rose, so read the operating revenue line separately when judging sales growth.",
+  "watch": "Check how much the company earns from selling healthcare and personal care products as it adds retail stores that carry them.",
+  "sources": [
+    {
+      "label": "Cupid’s NSE results filing",
+      "url": "https://nsearchives.nseindia.com/corporate/CUPID_11112026183831_Outcome_of_BM_held_on_11112026.pdf",
+      "location": "Consolidated statement, September quarter columns, rows 1 and 7. Row 2 separates other income."
+    },
+    {
+      "label": "Cupid’s NSE operating update",
+      "url": "https://nsearchives.nseindia.in/corporate/CUPID_11112026190931_SE_Intimation_PR_Q2H1FY27.pdf",
+      "location": "September quarter release, consolidated results summary and consumer healthcare and retail discussion."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "sun-pharma",
+  "reviewKind": "business-scope",
+  "reviewedOn": "2026-12-14",
+  "scopeHash": "728448f6060f9862257bd753487df4072d6aeeb1eea85dadc7b59cb8a779fe68",
+  "checkedSources": {
+    "businessDirectory": "https://sunpharma.com/products/",
+    "groupStructure": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf"
+  },
+  "activities": [
+    {
+      "name": "Finished medicines and generics",
+      "source": "https://sunpharma.com/products/",
+      "requiredTerms": [
+        "finished medicines",
+        "generic"
+      ]
+    },
+    {
+      "name": "Innovative medicines",
+      "source": "https://sunpharma.com/products/",
+      "requiredTerms": [
+        "innovative medicines"
+      ]
+    },
+    {
+      "name": "Ingredients for other medicine makers",
+      "source": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+      "requiredTerms": [
+        "ingredients sold to medicine makers"
+      ]
+    },
+    {
+      "name": "Consumer health",
+      "source": "https://sunpharma.com/products/",
+      "requiredTerms": [
+        "consumer-health products"
+      ]
+    },
+    {
+      "name": "Organon women’s health, established medicines and biosimilars",
+      "source": "https://sunpharma.com/wp-content/uploads/2026/12/Sun-Pharma-Press-Release-Organon-Closure-of-Acquisition-Dec-11-2026.pdf",
+      "requiredTerms": [
+        "Organon",
+        "fertility",
+        "biosimilars"
+      ]
+    }
+  ],
+  "scopeNotes": "Reviewed the official product directory and FY 2025–26 group disclosures and applied the 11 December closing announcement. The scope is material business families. Individual licensing rights and country-specific brand approvals can vary; forecasts and Organon’s contributions to later results remain outside the current financial snapshots."
+}

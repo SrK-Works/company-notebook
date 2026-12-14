@@ -2,7 +2,7 @@
   "summary": "KFin Technologies records who owns units in mutual funds, handles requests to buy and sell them, and keeps shareholder records for companies that issue shares.",
   "description": "Imagine buying units in a mutual fund. A unit is a small share of the investments held together in that fund. The fund hires KFin to check the order, match it with the payment, and update the number of units in the investor’s account. This is the work of a registrar and transfer agent. An issuing company can also hire KFin to keep its shareholder list or handle applications for a new share sale.",
   "money": "Fund managers and companies that issue shares pay agreed fees for records, transactions and support. Some mutual fund fees move with the value of investments serviced, while a share offer can generate a separate fee. Staff, software, servers and security cost money. Profit is what remains after costs and tax. Cash arrives when customers pay their bills.",
-  "customers": "Mutual fund managers, companies issuing shares and other financial institutions hire KFin. Investors use its apps or contact it about their records.",
+  "customers": "Mutual fund managers, companies issuing shares, pension providers and other financial firms hire KFin. Investors use its apps or contact it about their records.",
   "drivers": "Watch the value of the investments KFin services, the number of share offers it works on, and whether its overseas operations earn enough to cover their costs.",
   "quick": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "title": "Who pays",
-      "text": "Fund managers and companies issuing shares pay KFin. Investors use its apps, statements and support."
+      "text": "Fund managers, companies issuing shares and other financial firms pay KFin for records, support or software."
     },
     {
       "title": "How it earns",
@@ -39,9 +39,14 @@
       "explanation": "Teams help keep a fund’s accounts current and prepare reports. This can include reconciling records, which means checking that two sets of records agree."
     },
     {
-      "title": "Pension and private fund accounts",
-      "examples": "Retirement contribution records and specialised investment funds.",
-      "explanation": "KFin records new investors and payments and prepares records for the organisations that run these accounts."
+      "title": "Pension, private fund and wealth accounts",
+      "examples": "Retirement contributions, private fund subscriptions and records for wealth managers.",
+      "explanation": "Pension providers, private fund managers and wealth managers hire KFin to check new account details, record contributions and prepare statements."
+    },
+    {
+      "title": "Software for fund managers, insurers and listed companies",
+      "examples": "Hexagram mPower, WebileApps, InPro and AEGIX (Advanced Equity Governance Intelligence Exchange).",
+      "explanation": "Hexagram mPower helps fund managers and insurers value investments and check rules. WebileApps designs and builds software. InPro helps portfolio managers screen for suspicious activity. Listed companies can use AEGIX to follow who owns their shares and organise communication with investors."
     }
   ],
   "basics": [
@@ -84,11 +89,15 @@
     },
     {
       "title": "The business has expanded overseas",
-      "text": "KFin acquired control of Ascent Fund Services in October 2025. Ascent brought fund accounting and administration for international clients into the group."
+      "text": "KFin acquired a majority stake in Ascent Fund Services in October 2025. Ascent keeps investment funds’ books and prepares reports for international fund managers."
     },
     {
       "title": "Two registrars can build a joint service",
-      "text": "KFin and Computer Age Management Services (CAMS) built MFCentral, a shared online place to view holdings and submit supported mutual fund requests."
+      "text": "KFin and Computer Age Management Services (CAMS) run MFCentral through a jointly owned company. Investors can view holdings and submit supported mutual fund requests in one place."
+    },
+    {
+      "title": "KFin plans to handle its own share records",
+      "text": "On 4 December, KFin’s board approved moving its own shareholder records from Bigshare Services to an in-house team. The switch depends on completing the formalities. The existing contract is due to end on 4 March 2027 unless both sides agree otherwise."
     }
   ],
   "watch": [
@@ -121,7 +130,7 @@
   "risks": [
     [
       "Record errors",
-      "An incorrect account entry can delay a payment or create a claim."
+      "An incorrect account entry can delay a payment or create a claim. In November 2026, India’s securities regulator fined KFin over its handling of a request to transfer ownership of shares and move them to electronic records. KFin said it was considering its legal options."
     ],
     [
       "System or data incident",
@@ -165,30 +174,10 @@
     }
   ],
   "context": [
-    "What changed by September 2026",
-    "The group’s international and other investor services brought in more revenue than a year earlier. This comparison includes Ascent in the current quarter, following the acquisition in October 2025."
+    "December 2026: KFin proposes combining three group companies",
+    "On 7 December, a Mumbai company-law tribunal accepted KFin’s proposal for review. KFin plans to fold WebileApps (India), Hexagram Fintech India and WebileApps Technology Services into the listed company. These businesses are already within the group. The plan still requires final approval and other conditions to be met."
   ],
   "sources": [
-    [
-      "KFin company overview",
-      "https://www.kfintech.com/about-us/"
-    ],
-    [
-      "KFinKart app listing",
-      "https://play.google.com/store/apps/details?hl=en&id=com.karvy"
-    ],
-    [
-      "Official pension service",
-      "https://nps.kfintech.com/"
-    ],
-    [
-      "MFCentral joint service",
-      "https://www.amfiindia.com/online-center/download-cas"
-    ],
-    [
-      "Company announcement archive including Ascent",
-      "https://investor.kfintech.com/press-releases/"
-    ],
     [
       "Filed full-year financial results",
       "https://investor.kfintech.com/wp-content/uploads/2026/04/Intimation-42-1.pdf"
@@ -196,6 +185,38 @@
     [
       "Filed September-quarter results",
       "https://www.bseindia.com/xml-data/corpfiling/AttachLive/572f541f-49b0-4ccf-96df-f6c5e584f797.pdf"
+    ],
+    [
+      "Official product directory",
+      "https://www.kfintech.com/products/"
+    ],
+    [
+      "Group companies and subsidiary accounts",
+      "https://investor.kfintech.com/subsidiaries/"
+    ],
+    [
+      "Annual reports and group accounts",
+      "https://investor.kfintech.com/annual-reports/"
+    ],
+    [
+      "Hexagram investment accounting software",
+      "https://kfintech.com/hexagram/"
+    ],
+    [
+      "9 December filing and tribunal order on proposed group merger",
+      "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_09122026165946_Intimation.pdf"
+    ],
+    [
+      "4 December filing on KFin’s own share register",
+      "https://nsearchives.nseindia.com/corporate/KFINTECHNSE_04122026190739_Intimation.pdf"
+    ],
+    [
+      "11 December filing on operating management roles",
+      "https://nsearchives.nseindia.com/corporate/KFINTECHNSE_11122026202100_Intimation.pdf"
+    ],
+    [
+      "25 November filing on share registry penalty",
+      "https://nsearchives.nseindia.com/corporate/KFINTECHNSE_25112026230044_Intimation.pdf"
     ]
   ],
   "financialNotes": [
@@ -206,9 +227,13 @@
     {
       "title": "A comparison across years",
       "text": "Ascent joined during the full year. Check whether growth came from work won by KFin’s existing business, from the acquisition, or from both. The year also includes a charge tied to new labour rules."
+    },
+    {
+      "title": "The November penalty",
+      "text": "The regulator imposed a penalty of ₹10 lakh. KFin said it had already recorded the financial impact in the year ended March 2026."
     }
   ],
   "financialCue": "Compare domestic fund servicing with issuer and international services. Then read the reconciliation to group profit.",
   "photoCaption": "The same account system that displays an investor’s holdings also helps the fund record changes when units are bought or sold.",
-  "checked": "18 November 2026"
+  "checked": "14 December 2026"
 }

@@ -2,7 +2,7 @@
   "periodEnd": "2026-09-30",
   "comparisonEnd": "2025-09-30",
   "filedOn": "2026-11-07",
-  "checkedOn": "2026-11-18",
+  "checkedOn": "2026-12-14",
   "basis": "Consolidated",
   "assurance": "Unaudited",
   "coverage": "Whole group",
@@ -22,6 +22,11 @@
   "change": "Revenue and profit rose. Profit also increased before tax even though the filing shows a smaller gain from exchange-rate changes.",
   "watch": "Check whether growth in bulk drug ingredients and work done for individual drugmakers keeps pace with materials costs.",
   "sources": [
+    {
+      "label": "Divi’s signed results filed with NSE",
+      "url": "https://nsearchives.nseindia.com/corporate/DIVISLAB_07112026115520_Outcome_BoardMeeting_07112026_DivisLabs.pdf",
+      "location": "Unaudited consolidated September 2026 and 2025 quarters, Revenue from operations and line 7 (profit for the period) in crore."
+    },
     {
       "label": "Company quarterly results filing",
       "url": "https://www.divislabs.com/wp-content/uploads/2026/11/Outcome_BoardMeeting_07-11-2026_DivisLabs.pdf",

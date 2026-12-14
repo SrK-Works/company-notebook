@@ -136,8 +136,8 @@
     ]
   ],
   "context": [
-    "April 2026: approval for a generic version of Ventolin",
-    "In April 2026 Cipla said it received approval for the first generic version of Ventolin, an asthma and COPD inhaler brand, to carry the equivalence rating that lets it be swapped for the original. This was one approval; sales will depend on launch and demand."
+    "November 2026: Cipla launched a generic asthma inhaler in the US",
+    "On 25 November, Cipla announced US regulator approval and launch of its equivalent to Flovent in two strengths. The inhaler delivers fluticasone, a medicine used to control asthma. Watch how much demand Cipla wins and how pricing changes as more suppliers enter."
   ],
   "sources": [
     [
@@ -147,6 +147,10 @@
     [
       "Cipla audited financial results for the year ended 31 March 2026 (list of subsidiaries)",
       "https://www.cipla.com/sites/default/files/SignedFinancialResults13052026Signed.pdf"
+    ],
+    [
+      "25 November company release on the US inhaler launch",
+      "https://www.cipla.com/sites/default/files/Flovent-HFA-release_FINAL.pdf"
     ]
   ],
   "financialNotes": [
@@ -202,7 +206,7 @@
       "text": "The company says wrong demand forecasts can leave too much stock that expires or cause penalties for not meeting contracted supply."
     }
   ],
-  "checked": "22 November 2026",
+  "checked": "14 December 2026",
   "photoCaption": "A patient breathes medicine into the lungs through an inhaler made by Cipla.",
   "financialCue": "Sales and net profit cover the whole group, including products besides inhalers."
 }

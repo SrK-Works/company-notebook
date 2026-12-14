@@ -1,0 +1,448 @@
+{
+  "reviewedOn": "2026-12-14",
+  "periodEnd": "2026-09-30",
+  "comparisonEnd": "2025-09-30",
+  "scope": "The September 2026 catch-up queue began with 14 existing profiles without a reviewed quarter entered for this date. The filings below resolved 13 of those gaps.",
+  "method": "Compare the September 2026 and September 2025 three-month columns, audit status, scope and units. Keep the exact source values and their signs. YES BANK’s September 2025 values are reproduced in a separate issuer disclosure and agree with the comparative column in the October 2026 board report.",
+  "limits": "This log covers the original missing-quarter cohort. It does not re-date the existing 114 results or attest that every annual financial row was reread. A September date can refer to three or six months, so a half-year report alone cannot fill a quarterly record.",
+  "records": [
+    {
+      "id": "azad-engineering",
+      "file": "content/financial-reviews/quarterly/azad-engineering/2026-09-30.json",
+      "filedOn": "2026-11-06",
+      "basis": "Consolidated",
+      "assurance": "Unaudited",
+      "coverage": "Whole group",
+      "sourceUnit": "million",
+      "metrics": [
+        {
+          "label": "Revenue from operations",
+          "current": 1909.35,
+          "previous": 1456.25
+        },
+        {
+          "label": "Profit after tax",
+          "current": 309.27,
+          "previous": 326.09
+        }
+      ],
+      "sources": [
+        {
+          "label": "Azad’s NSE results filing",
+          "url": "https://nsearchives.nseindia.com/corporate/AZAD2356_06112026182458_Covering.pdf",
+          "location": "Consolidated statement, September 2026 and September 2025 quarter columns, rows I, II, IV and VII."
+        }
+      ]
+    },
+    {
+      "id": "cupid",
+      "file": "content/financial-reviews/quarterly/cupid/2026-09-30.json",
+      "filedOn": "2026-11-11",
+      "basis": "Consolidated",
+      "assurance": "Unaudited",
+      "coverage": "Whole group",
+      "sourceUnit": "lakh",
+      "metrics": [
+        {
+          "label": "Revenue from operations",
+          "current": 18786.19,
+          "previous": 8444.68
+        },
+        {
+          "label": "Profit after tax",
+          "current": 5622.44,
+          "previous": 2412.98
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cupid’s NSE results filing",
+          "url": "https://nsearchives.nseindia.com/corporate/CUPID_11112026183831_Outcome_of_BM_held_on_11112026.pdf",
+          "location": "Consolidated statement, September quarter columns, rows 1 and 7. Row 2 separates other income."
+        },
+        {
+          "label": "Cupid’s NSE operating update",
+          "url": "https://nsearchives.nseindia.in/corporate/CUPID_11112026190931_SE_Intimation_PR_Q2H1FY27.pdf",
+          "location": "September quarter release, consolidated results summary and consumer healthcare and retail discussion."
+        }
+      ]
+    },
+    {
+      "id": "doms-industries",
+      "file": "content/financial-reviews/quarterly/doms-industries/2026-09-30.json",
+      "filedOn": "2026-11-02",
+      "basis": "Consolidated",
+      "assurance": "Unaudited",
+      "coverage": "Whole group",
+      "sourceUnit": "lakh",
+      "metrics": [
+        {
+          "label": "Revenue from operations",
+          "current": 66775.4,
+          "previous": 56791.06
+        },
+        {
+          "label": "Profit after tax",
+          "current": 3832.17,
+          "previous": 6085.4
+        }
+      ],
+      "sources": [
+        {
+          "label": "DOMS’s financial results",
+          "url": "https://domsindia.com/pdf/Investor_Relations/Financial_Statements/Result_Release_Q2_FY2026.pdf",
+          "location": "PDF pages 5–6, consolidated September quarter columns, revenue from operations, row IX and notes 4–5. The document title states the September 2026 period."
+        },
+        {
+          "label": "DOMS’s earnings call transcript",
+          "url": "https://domsindia.com/pdf/Investor_Relations/Investor_Presentation_and_Transcripts/Q2_FY27.pdf",
+          "location": "PDF page 3, management’s comments on flood damage and relocation of Reynolds assets."
+        }
+      ]
+    },
+    {
+      "id": "hbl-engineering",
+      "file": "content/financial-reviews/quarterly/hbl-engineering/2026-09-30.json",
+      "filedOn": "2026-11-07",
+      "basis": "Consolidated",
+      "assurance": "Unaudited",
+      "coverage": "Group results including its share of part-owned businesses",
+      "sourceUnit": "crore",
+      "metrics": [
+        {
+          "label": "Sales and income from operations",
+          "current": 871.56,
+          "previous": 1222.9
+        },
+        {
+          "label": "Profit after tax",
+          "current": 192.75,
+          "previous": 387.26
+        }
+      ],
+      "sources": [
+        {
+          "label": "HBL’s exchange filing",
+          "url": "https://hbl.in/reports/financial_results_30092026.pdf",
+          "location": "Consolidated results, September quarter columns, rows 1(a) and 9, note 4 and the consolidated segment sales table. Row 9 includes the share of associates and joint venture results."
+        }
+      ]
+    },
+    {
+      "id": "home-first-finance",
+      "file": "content/financial-reviews/quarterly/home-first-finance/2026-09-30.json",
+      "filedOn": "2026-10-27",
+      "basis": "Standalone",
+      "assurance": "Unaudited",
+      "coverage": "Home First Finance Company India",
+      "sourceUnit": "million",
+      "metrics": [
+        {
+          "label": "Total income",
+          "current": 5670.42,
+          "previous": 4790.47
+        },
+        {
+          "label": "Profit after tax",
+          "current": 1701.92,
+          "previous": 1318.47
+        }
+      ],
+      "sources": [
+        {
+          "label": "Home First’s exchange filing",
+          "url": "https://homefirstindia.com/files/HomeFirstQ2FY27Financials.pdf",
+          "location": "PDF page 5, reviewed September quarter columns, rows III and VII and the interest income, fees and finance costs lines. Note 9 explains reporting scope."
+        }
+      ]
+    },
+    {
+      "id": "lg-electronics-india",
+      "file": "content/financial-reviews/quarterly/lg-electronics-india/2026-09-30.json",
+      "filedOn": "2026-11-05",
+      "basis": "Standalone",
+      "assurance": "Unaudited",
+      "coverage": "LG Electronics India",
+      "sourceUnit": "million",
+      "metrics": [
+        {
+          "label": "Revenue from operations",
+          "current": 73800.45,
+          "previous": 61740.28
+        },
+        {
+          "label": "Profit after tax",
+          "current": 4893.48,
+          "previous": 3894.34
+        }
+      ],
+      "sources": [
+        {
+          "label": "LG Electronics India’s NSE results filing",
+          "url": "https://nsearchives.nseindia.com/corporate/LGEINDIA_05112026105734_OutcomeBM.pdf",
+          "location": "PDF page 7, September quarter columns, Revenue from operations and Profit for the period/year. Segment revenue is in the following table."
+        },
+        {
+          "label": "LG Electronics India’s results release",
+          "url": "https://www.lg.com/content/dam/lge/in/migration/lginvestorrelations/IRPdf/advertisement/Press-Release-dated-05-11-2026.pdf",
+          "location": "PDF page 2, operating performance and the cost of imports."
+        }
+      ]
+    },
+    {
+      "id": "mahindra-logistics",
+      "file": "content/financial-reviews/quarterly/mahindra-logistics/2026-09-30.json",
+      "filedOn": "2026-10-23",
+      "basis": "Consolidated",
+      "assurance": "Unaudited",
+      "coverage": "Group results after outside shareholders’ share",
+      "sourceUnit": "crore",
+      "metrics": [
+        {
+          "label": "Revenue from operations",
+          "current": 2095.43,
+          "previous": 1685.27
+        },
+        {
+          "label": "Profit attributable to the company’s shareholders",
+          "current": 26.25,
+          "previous": -10.35
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mahindra Logistics’ NSE results filing",
+          "url": "https://nsearchives.nseindia.com/corporate/MAHLOG24_23102026213305_OutcomeofBMQ2FY27FinancialResultsSigned.pdf",
+          "location": "Consolidated September quarter columns, rows 1(a) and 12(a). Row 12(a) excludes profit belonging to outside shareholders."
+        },
+        {
+          "label": "Mahindra Logistics’ operating update",
+          "url": "https://mahindralogistics.com/tabs/cms/files/Press-Release-for-Q2-FY27.pdf",
+          "location": "PDF pages 2–3, contract logistics and express parcel operating discussion."
+        }
+      ]
+    },
+    {
+      "id": "poonawalla-fincorp",
+      "file": "content/financial-reviews/quarterly/poonawalla-fincorp/2026-09-30.json",
+      "filedOn": "2026-10-09",
+      "basis": "Consolidated",
+      "assurance": "Unaudited",
+      "coverage": "Whole group",
+      "sourceUnit": "crore",
+      "metrics": [
+        {
+          "label": "Total income",
+          "current": 2624.84,
+          "previous": 1542.77
+        },
+        {
+          "label": "Profit after tax",
+          "current": 374.85,
+          "previous": 74.2
+        }
+      ],
+      "sources": [
+        {
+          "label": "Poonawalla’s NSE results filing",
+          "url": "https://nsearchives.nseindia.com/content/debt/WDM/POONAWALLA_09102026163739_PFLoutcomeofBM09102026s.pdf",
+          "location": "PDF page 7, consolidated September quarter columns, sections 1, 2 and 5."
+        }
+      ]
+    },
+    {
+      "id": "sai-silks-kalamandir",
+      "file": "content/financial-reviews/quarterly/sai-silks-kalamandir/2026-09-30.json",
+      "filedOn": "2026-11-03",
+      "basis": "Standalone",
+      "assurance": "Unaudited",
+      "coverage": "Sai Silks (Kalamandir)",
+      "sourceUnit": "crore",
+      "metrics": [
+        {
+          "label": "Revenue from operations",
+          "current": 434.05,
+          "previous": 444.33
+        },
+        {
+          "label": "Profit after tax",
+          "current": 31.08,
+          "previous": 40.08
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sai Silks’ NSE results filing",
+          "url": "https://nsearchives.nseindia.com/corporate/SSKL_03112026170922_Outcome_of_BM_031126.pdf",
+          "location": "PDF page 2, September quarter columns, rows I, IV(c) and IX."
+        }
+      ]
+    },
+    {
+      "id": "sedemac-mechatronics",
+      "file": "content/financial-reviews/quarterly/sedemac-mechatronics/2026-09-30.json",
+      "filedOn": "2026-11-03",
+      "basis": "Standalone",
+      "assurance": "Unaudited",
+      "coverage": "SEDEMAC Mechatronics",
+      "sourceUnit": "crore",
+      "metrics": [
+        {
+          "label": "Revenue from operations",
+          "current": 400.64,
+          "previous": 286.48
+        },
+        {
+          "label": "Profit after tax",
+          "current": 39.18,
+          "previous": 30.14
+        }
+      ],
+      "sources": [
+        {
+          "label": "SEDEMAC’s NSE results filing",
+          "url": "https://nsearchives.nseindia.com/corporate/SEDEMAC2007_03112026162947_20261103-OutcomeofBoardMeeting.pdf",
+          "location": "PDF page 4, September quarter columns, rows I, IV and VII. Note 4 explains the unaudited and unreviewed September 2025 comparison."
+        }
+      ]
+    },
+    {
+      "id": "thomas-scott",
+      "file": "content/financial-reviews/quarterly/thomas-scott/2026-09-30.json",
+      "filedOn": "2026-11-12",
+      "basis": "Standalone",
+      "assurance": "Unaudited",
+      "coverage": "Thomas Scott (India)",
+      "sourceUnit": "lakh",
+      "metrics": [
+        {
+          "label": "Revenue from operations",
+          "current": 7892.11,
+          "previous": 5693.31
+        },
+        {
+          "label": "Profit after tax",
+          "current": 628.51,
+          "previous": 471.55
+        }
+      ],
+      "sources": [
+        {
+          "label": "Thomas Scott’s NSE results filing",
+          "url": "https://nsearchives.nseindia.com/corporate/THOMASCOTT_12112026202106_IntimationOutcomeofBMTSIL12112026signed.pdf",
+          "location": "PDF page 4, standalone September quarter columns, rows I, IV and IX."
+        }
+      ]
+    },
+    {
+      "id": "vip-industries",
+      "file": "content/financial-reviews/quarterly/vip-industries/2026-09-30.json",
+      "filedOn": "2026-11-12",
+      "basis": "Consolidated",
+      "assurance": "Unaudited",
+      "coverage": "Whole group",
+      "sourceUnit": "crore",
+      "metrics": [
+        {
+          "label": "Revenue from operations",
+          "current": 468.12,
+          "previous": 406.34
+        },
+        {
+          "label": "Loss after tax",
+          "current": -30.52,
+          "previous": -143.14
+        }
+      ],
+      "sources": [
+        {
+          "label": "VIP Industries’ unaudited results",
+          "url": "https://vipindustries.co.in/storage/investor-presentations/November2026/Quarter%202%2C%20FY-2026-27.pdf",
+          "location": "PDF page 4, consolidated September quarter columns, rows 1(a) and 7. Notes 5 and 9 explain the asset-sale gain."
+        }
+      ]
+    },
+    {
+      "id": "yes-bank",
+      "file": "content/financial-reviews/quarterly/yes-bank/2026-09-30.json",
+      "filedOn": "2026-10-17",
+      "basis": "Consolidated",
+      "assurance": "Unaudited",
+      "coverage": "Group results after outside shareholders’ share",
+      "sourceUnit": "lakh",
+      "metrics": [
+        {
+          "label": "Total income",
+          "current": 1060199,
+          "previous": 911313
+        },
+        {
+          "label": "Net profit after minority interests",
+          "current": 108408,
+          "previous": 66431
+        }
+      ],
+      "sources": [
+        {
+          "label": "YES BANK’s October 2026 NSE filing",
+          "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_BANKING_202173_17102026211928_iXBRL_WEB.html",
+          "location": "Consolidated Rs lakh statement, current September quarter, rows 3 and 17."
+        },
+        {
+          "label": "YES BANK’s January 2026 statutory results",
+          "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTF298B0F30AA043E69F8F14137A04BE18/native/q3_fy26_statutory_release.pdf?download=false",
+          "location": "PDF page 13, September 2025 comparative quarter, consolidated rows 3 and 16. Also cross-checked to the comparative quarter in the October results (ref. YBL/CS/2026-27/115)."
+        },
+        {
+          "label": "YES BANK’s clarification on the auditors’ conclusion",
+          "url": "https://nsearchives.nseindia.com/corporate/YESBANK_20102026091917_YBL_SE_Intimation_Outcome_FR_Signed.pdf",
+          "location": "The 20 October clarification identifies the qualified limited review. The October results explain its cause in the auditors’ report."
+        },
+        {
+          "label": "YES BANK’s bond case update",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2fc65dce-c23d-41f1-addb-7e4b3f84f193.pdf",
+          "location": "The 13 November filing says the bank filed a review petition."
+        }
+      ]
+    }
+  ],
+  "differentReportingPeriod": {
+    "id": "concord-control-systems",
+    "filedOn": "2026-11-02",
+    "basis": "Consolidated",
+    "assurance": "Unaudited",
+    "coverage": "Consolidated results after outside shareholders’ share of profit or loss",
+    "sourceUnit": "lakh",
+    "periodLengthMonths": 6,
+    "metrics": [
+      {
+        "label": "Revenue from operations",
+        "current": 15911.05,
+        "previous": 8154.55
+      },
+      {
+        "label": "Profit attributable to Concord’s shareholders",
+        "current": 3123.37,
+        "previous": 1602.15
+      }
+    ],
+    "reason": "The November results and investor release compare six months with six months. A comparable three-month filing was not located, so no September quarter record was created.",
+    "sources": [
+      {
+        "label": "Concord’s BSE results attachment",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0d377fab-0e00-446e-92fb-a9c660d46eda.pdf",
+        "location": "Annexure A-2, unaudited consolidated statements. Direct exchange attachment could not be retrieved; the document text was checked via the indexed copy."
+      },
+      {
+        "label": "Indexed copy of Concord’s signed BSE results",
+        "url": "https://financialfilings.com/filings/concord-control-systems-limited/interim-quarterly-report/2026/75337608/",
+        "location": "Annexure A-2, six-month columns ended September 2026 and September 2025, rows I and XVIII. Row XVIII deducts the share of profit or loss belonging to outside owners of subsidiaries, as shown in row XVI."
+      },
+      {
+        "label": "Concord’s company half-year earnings release",
+        "url": "https://www.concordgroup.in/investor-documents/Final%20Press%20Release.pdf",
+        "location": "PDF page 2, company-selected half-year highlights rounded to ₹ crore. The release’s profit measure agrees to row XVIII."
+      }
+    ]
+  }
+}

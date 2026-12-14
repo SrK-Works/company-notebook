@@ -1,0 +1,52 @@
+{
+  "id": "hyundai-motor-india",
+  "reviewedOn": "2026-12-14",
+  "reviewKind": "business-scope",
+  "scopeHash": "d0cf96d4755d2e86d31e5e1cdf350963f7d4bc300731edf97076c0d6ddb81727",
+  "checkedSources": {
+    "businessDirectory": "https://www.hyundai.com/in/en",
+    "groupStructure": "https://hyundai.com/content/dam/hyundai/in/en/data/investor-relations/annual-report-fy-25-26.pdf"
+  },
+  "scopeNotes": "Compared Indian car catalogue, audited annual report and the company’s December exchange release. The Bayon is a model within the existing vehicle business. Prime HB and Prime SD are cars the company sells to taxi operators, rather than a taxi booking service. This review covers the listed Indian company and its brands and activities, rather than the Korean parent’s worldwide range.",
+  "activities": [
+    {
+      "name": "Passenger car sales",
+      "requiredTerms": [
+        "Creta",
+        "Venue",
+        "Bayon",
+        "Grand i10 Nios"
+      ],
+      "payment": "Dealers and car buyers pay for vehicles.",
+      "source": "https://www.hyundai.com/in/en"
+    },
+    {
+      "name": "Battery-electric passenger cars",
+      "requiredTerms": [
+        "Creta Electric",
+        "Ioniq 5"
+      ],
+      "payment": "Car buyers pay for the vehicle.",
+      "source": "https://www.hyundai.com/in/en"
+    },
+    {
+      "name": "Taxi and fleet cars",
+      "requiredTerms": [
+        "Prime HB",
+        "Prime SD"
+      ],
+      "payment": "Taxi and fleet operators buy cars.",
+      "source": "https://hyundai.com/content/dam/hyundai/in/en/data/investor-relations/annual-report-fy-25-26.pdf"
+    },
+    {
+      "name": "Export cars",
+      "requiredTerms": [
+        "Chennai",
+        "Pune",
+        "Exports"
+      ],
+      "payment": "Overseas buyers pay for cars built in India.",
+      "source": "https://hyundai.com/content/dam/hyundai/in/en/data/investor-relations/annual-report-fy-25-26.pdf"
+    }
+  ]
+}
